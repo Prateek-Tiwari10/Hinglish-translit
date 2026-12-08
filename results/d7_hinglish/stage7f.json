@@ -1,0 +1,6937 @@
+{
+ "config": {
+  "seed": 1337,
+  "groups": {
+   "pita": {
+    "senses": {
+     "पिता": [
+      "पिता"
+     ],
+     "पीता": [
+      "पीता"
+     ]
+    },
+    "gloss": {
+     "पिता": "father",
+     "पीता": "drinks"
+    }
+   },
+   "kam": {
+    "senses": {
+     "कम": [
+      "कम"
+     ],
+     "काम": [
+      "काम"
+     ]
+    },
+    "gloss": {
+     "कम": "less",
+     "काम": "work"
+    }
+   },
+   "hal": {
+    "senses": {
+     "हल": [
+      "हल"
+     ],
+     "हाल": [
+      "हाल"
+     ]
+    },
+    "gloss": {
+     "हल": "solution",
+     "हाल": "condition"
+    }
+   },
+   "kaha": {
+    "senses": {
+     "कहा": [
+      "कहा"
+     ],
+     "कहाँ": [
+      "कहाँ",
+      "कहां"
+     ]
+    },
+    "gloss": {
+     "कहा": "said",
+     "कहाँ": "where"
+    }
+   },
+   "chita": {
+    "senses": {
+     "चिता": [
+      "चिता"
+     ],
+     "चीता": [
+      "चीता"
+     ]
+    },
+    "gloss": {
+     "चिता": "funeral pyre",
+     "चीता": "cheetah"
+    }
+   },
+   "pila": {
+    "senses": {
+     "पिला": [
+      "पिला"
+     ],
+     "पीला": [
+      "पीला"
+     ]
+    },
+    "gloss": {
+     "पिला": "give to drink",
+     "पीला": "yellow"
+    }
+   },
+   "jati": {
+    "senses": {
+     "जाती": [
+      "जाती"
+     ],
+     "जाति": [
+      "जाति"
+     ]
+    },
+    "gloss": {
+     "जाती": "goes",
+     "जाति": "caste"
+    }
+   },
+   "har": {
+    "senses": {
+     "हर": [
+      "हर"
+     ],
+     "हार": [
+      "हार"
+     ]
+    },
+    "gloss": {
+     "हर": "every",
+     "हार": "defeat"
+    }
+   },
+   "man": {
+    "senses": {
+     "मन": [
+      "मन"
+     ],
+     "मान": [
+      "मान"
+     ]
+    },
+    "gloss": {
+     "मन": "mind",
+     "मान": "accept"
+    }
+   },
+   "dal": {
+    "senses": {
+     "दल": [
+      "दल"
+     ],
+     "दाल": [
+      "दाल"
+     ]
+    },
+    "gloss": {
+     "दल": "party",
+     "दाल": "lentils"
+    }
+   },
+   "mil": {
+    "senses": {
+     "मिल": [
+      "मिल"
+     ],
+     "मील": [
+      "मील"
+     ]
+    },
+    "gloss": {
+     "मिल": "meet",
+     "मील": "mile"
+    }
+   },
+   "kala": {
+    "senses": {
+     "कला": [
+      "कला"
+     ],
+     "काला": [
+      "काला"
+     ]
+    },
+    "gloss": {
+     "कला": "art",
+     "काला": "black"
+    }
+   },
+   "rakh": {
+    "senses": {
+     "रख": [
+      "रख"
+     ],
+     "राख": [
+      "राख"
+     ]
+    },
+    "gloss": {
+     "रख": "put",
+     "राख": "ash"
+    }
+   },
+   "suna": {
+    "senses": {
+     "सुना": [
+      "सुना"
+     ],
+     "सूना": [
+      "सूना"
+     ]
+    },
+    "gloss": {
+     "सुना": "heard",
+     "सूना": "empty"
+    }
+   },
+   "chor": {
+    "senses": {
+     "चोर": [
+      "चोर"
+     ],
+     "छोड़": [
+      "छोड़"
+     ]
+    },
+    "gloss": {
+     "चोर": "thief",
+     "छोड़": "leave"
+    }
+   },
+   "dar": {
+    "senses": {
+     "डर": [
+      "डर"
+     ],
+     "दर": [
+      "दर"
+     ]
+    },
+    "gloss": {
+     "डर": "fear",
+     "दर": "rate"
+    }
+   },
+   "jal": {
+    "senses": {
+     "जल": [
+      "जल"
+     ],
+     "जाल": [
+      "जाल"
+     ]
+    },
+    "gloss": {
+     "जल": "water",
+     "जाल": "net"
+    }
+   },
+   "chuna": {
+    "senses": {
+     "चुना": [
+      "चुना"
+     ],
+     "चूना": [
+      "चूना"
+     ]
+    },
+    "gloss": {
+     "चुना": "chose",
+     "चूना": "lime"
+    }
+   }
+  },
+  "regression_groups": {
+   "main": {
+    "senses": {
+     "मैं": [
+      "मैं"
+     ],
+     "में": [
+      "में"
+     ]
+    },
+    "gloss": {
+     "मैं": "I",
+     "में": "in"
+    }
+   },
+   "ki": {
+    "senses": {
+     "की": [
+      "की"
+     ],
+     "कि": [
+      "कि"
+     ]
+    },
+    "gloss": {
+     "की": "of",
+     "कि": "that"
+    }
+   }
+  },
+  "romanize": {
+   "force_p": 0.7
+  },
+  "mining": {
+   "data_repo": "Prateek-Tiwari10/hindi-lm-data",
+   "train_prefix": "final_v2/train/",
+   "per_shard_cap": 120,
+   "workers": 4
+  },
+  "build": {
+   "dev_per_sense": 50,
+   "min_dev_pool": 200,
+   "cap_per_sense": 6000,
+   "min_per_sense": 2000,
+   "repeat_max": 3,
+   "max_sense_ratio": 2.0,
+   "min_usable_per_sense": 100,
+   "replay_pairs": 200000
+  },
+  "data": {
+   "base_path": "romanize-v2.1/",
+   "base_revision": "74e39da0eb3c1c50a60826b78c1689b08edbb326",
+   "out_path": "romanize-v2.1-amb1/",
+   "amb_test": "data/hinglish/amb_test.txt"
+  },
+  "train": {
+   "init": "run:main/best",
+   "lrs": [
+    5e-05,
+    0.0001,
+    0.0002
+   ],
+   "epochs": 1,
+   "warmup_steps": 100,
+   "eval_every": 2000,
+   "save_every": 2000
+  },
+  "selection": {
+   "max_dev_cer_rel_increase": 0.03,
+   "objective": "amb_dev macro accuracy over the senses of `groups`; ties go to the lower dev CER"
+  },
+  "release_gate": {
+   "test_real_cer_abs_increase": 0.003,
+   "test_chat_cer_abs_increase": 0.005,
+   "amb_test_must_improve": true,
+   "regression_extra_errors": 1
+  },
+  "showcase": [
+   [
+    {
+     "rom": "machhli jal mein rehti hai",
+     "meaning": "A fish lives in water."
+    },
+    {
+     "rom": "machhli jal mein phans gayi",
+     "meaning": "The fish got caught in the net."
+    }
+   ],
+   [
+    {
+     "rom": "police ne chor ko pakad liya",
+     "meaning": "The police caught the thief."
+    },
+    {
+     "rom": "police ne usko chor diya",
+     "meaning": "The police let him go."
+    }
+   ],
+   [
+    {
+     "rom": "wo pita hai, isliye bachchon ke liye mehnat karta hai",
+     "meaning": "He is a father, so he works hard for his children."
+    },
+    {
+     "rom": "wo pita hai, isliye uska liver kharab hai",
+     "meaning": "He drinks, so his liver is damaged."
+    }
+   ],
+   [
+    {
+     "rom": "wo kis school jati hai",
+     "meaning": "Which school does she go to?"
+    },
+    {
+     "rom": "wo kis jati ki hai",
+     "meaning": "Which caste is she?"
+    }
+   ],
+   [
+    {
+     "rom": "mummy ne aaj dal banayi",
+     "meaning": "Mummy made lentils today."
+    },
+    {
+     "rom": "netaji ne naya dal banaya",
+     "meaning": "The politician formed a new party."
+    }
+   ],
+   [
+    {
+     "rom": "wo har baar jeet jata hai",
+     "meaning": "He wins every time."
+    },
+    {
+     "rom": "wo har baar har jata hai",
+     "meaning": "He loses every time."
+    }
+   ],
+   [
+    {
+     "rom": "boss ne naya kam diya",
+     "meaning": "The boss gave me new work."
+    },
+    {
+     "rom": "boss ne bonus kam diya",
+     "meaning": "The boss gave a smaller bonus."
+    }
+   ],
+   [
+    {
+     "rom": "usne kal kaha tha",
+     "meaning": "He said it yesterday."
+    },
+    {
+     "rom": "wo kal kaha tha",
+     "meaning": "Where was he yesterday?"
+    }
+   ],
+   [
+    {
+     "rom": "mehmaan ko chai pila do",
+     "meaning": "Give the guest some tea."
+    },
+    {
+     "rom": "mehmaan ko pila gulab do",
+     "meaning": "Give the guest a yellow rose."
+    }
+   ],
+   [
+    {
+     "rom": "maine ye gaana suna hai",
+     "meaning": "I have heard this song."
+    },
+    {
+     "rom": "uske bina ghar suna hai",
+     "meaning": "The house feels empty without her."
+    }
+   ],
+   [
+    {
+     "rom": "loan ki dar badh gayi",
+     "meaning": "The loan interest rate went up."
+    },
+    {
+     "rom": "bachche ka dar badh gaya",
+     "meaning": "The child got more scared."
+    }
+   ],
+   [
+    {
+     "rom": "sab kuch yahan rakh do",
+     "meaning": "Put everything here."
+    },
+    {
+     "rom": "sab kuch jal kar rakh ho gaya",
+     "meaning": "Everything burned to ashes."
+    }
+   ],
+   [
+    {
+     "rom": "mera man nahi kar raha",
+     "meaning": "I don't feel like it."
+    },
+    {
+     "rom": "wo meri baat nahi man raha",
+     "meaning": "He won't listen to me."
+    }
+   ],
+   [
+    {
+     "rom": "station par mujhse mil lena",
+     "meaning": "Meet me at the station."
+    },
+    {
+     "rom": "station yahan se do mil door hai",
+     "meaning": "The station is two miles from here."
+    }
+   ],
+   [
+    {
+     "rom": "uska kurta kala hai",
+     "meaning": "His kurta is black."
+    },
+    {
+     "rom": "uski kala sabko pasand hai",
+     "meaning": "Everyone likes her art."
+    }
+   ],
+   [
+    {
+     "rom": "deewar ke liye maine rang chuna",
+     "meaning": "I chose a colour for the wall."
+    },
+    {
+     "rom": "deewar par maine chuna lagaya",
+     "meaning": "I put lime wash on the wall."
+    }
+   ],
+   [
+    {
+     "rom": "is sawal ka hal batao",
+     "meaning": "Tell me the solution to this question."
+    },
+    {
+     "rom": "apni dadi ka hal batao",
+     "meaning": "Tell me how your grandmother is."
+    }
+   ],
+   [
+    {
+     "rom": "jungle mein ek chita dikha",
+     "meaning": "A cheetah was seen in the jungle."
+    },
+    {
+     "rom": "shamshan mein ek chita dikhi",
+     "meaning": "A funeral pyre was seen at the cremation ground."
+    }
+   ],
+   [
+    {
+     "rom": "naukri chali gayi, mujhe kam chahiye",
+     "meaning": "I lost my job, I need work."
+    },
+    {
+     "rom": "itna khana mat do, mujhe kam chahiye",
+     "meaning": "Don't give me so much food, I want less."
+    }
+   ],
+   [
+    {
+     "rom": "wo pita hai, uske do bachche hain",
+     "meaning": "He is a father, he has two children."
+    },
+    {
+     "rom": "wo pita hai, roz raat ko bar jata hai",
+     "meaning": "He drinks, he goes to a bar every night."
+    }
+   ]
+  ],
+  "publish": {
+   "public_repo": "Prateek-Tiwari10/hinglish-to-devanagari-61m",
+   "results": "d7/stage7f_results"
+  }
+ },
+ "config_hash": "3a72d508b3af",
+ "data": {
+  "config_hash": "3a72d508b3af",
+  "base": "romanize-v2.1/@74e39da0eb3c1c50a60826b78c1689b08edbb326",
+  "amb_test": {
+   "sentences": 258,
+   "by_group": {
+    "pita": 17,
+    "kam": 18,
+    "hal": 18,
+    "kaha": 18,
+    "chita": 18,
+    "pila": 12,
+    "jati": 12,
+    "har": 14,
+    "man": 12,
+    "dal": 12,
+    "mil": 12,
+    "kala": 12,
+    "rakh": 12,
+    "suna": 12,
+    "chor": 12,
+    "dar": 12,
+    "jal": 12,
+    "chuna": 12,
+    "main": 6,
+    "ki": 5
+   }
+  },
+  "mining": {
+   "shards": 113,
+   "candidates": 4283832,
+   "found_per_sense": {
+    "har|हर": 357841,
+    "kaha|कहा": 1216199,
+    "man|मान": 64933,
+    "jati|जाती": 365731,
+    "jal|जाल": 12336,
+    "mil|मिल": 229137,
+    "dal|दल": 66905,
+    "kam|कम": 350390,
+    "chuna|चुना": 27023,
+    "kaha|कहाँ": 86575,
+    "kam|काम": 564934,
+    "jal|जल": 95443,
+    "dal|दाल": 13493,
+    "pita|पिता": 184046,
+    "man|मन": 181411,
+    "hal|हाल": 119999,
+    "chor|चोर": 20269,
+    "rakh|रख": 69574,
+    "dar|दर": 46886,
+    "chor|छोड़": 94577,
+    "har|हार": 56986,
+    "suna|सुना": 31338,
+    "kala|कला": 55347,
+    "hal|हल": 25004,
+    "kala|काला": 18587,
+    "dar|डर": 44315,
+    "pila|पिला": 2000,
+    "jati|जाति": 54374,
+    "mil|मील": 20664,
+    "rakh|राख": 7286,
+    "pila|पीला": 7264,
+    "chuna|चूना": 3002,
+    "chita|चीता": 2247,
+    "pita|पीता": 2613,
+    "chita|चिता": 3928,
+    "suna|सूना": 1207
+   },
+   "kept_per_sense_before_dedup": {
+    "chita|चिता": 3928,
+    "chita|चीता": 2247,
+    "chor|चोर": 13483,
+    "chor|छोड़": 13560,
+    "chuna|चुना": 13548,
+    "chuna|चूना": 2983,
+    "dal|दल": 13560,
+    "dal|दाल": 12165,
+    "dar|डर": 13551,
+    "dar|दर": 13560,
+    "hal|हल": 13190,
+    "hal|हाल": 13560,
+    "har|हर": 13560,
+    "har|हार": 13560,
+    "jal|जल": 13560,
+    "jal|जाल": 11844,
+    "jati|जाति": 13469,
+    "jati|जाती": 13560,
+    "kaha|कहा": 13560,
+    "kaha|कहाँ": 13557,
+    "kala|कला": 13548,
+    "kala|काला": 13064,
+    "kam|कम": 13560,
+    "kam|काम": 13560,
+    "man|मन": 13560,
+    "man|मान": 13506,
+    "mil|मिल": 13560,
+    "mil|मील": 12740,
+    "pila|पिला": 2000,
+    "pila|पीला": 7148,
+    "pita|पिता": 13560,
+    "pita|पीता": 2613,
+    "rakh|रख": 13560,
+    "rakh|राख": 7286,
+    "suna|सुना": 13156,
+    "suna|सूना": 1207
+   }
+  },
+  "leakage_removed": 53,
+  "groups_kept": [
+   "chita",
+   "chor",
+   "chuna",
+   "dal",
+   "dar",
+   "hal",
+   "har",
+   "jal",
+   "jati",
+   "kaha",
+   "kala",
+   "kam",
+   "man",
+   "mil",
+   "pila",
+   "pita",
+   "rakh",
+   "suna"
+  ],
+  "groups_dropped": {},
+  "plan": {
+   "chita|चिता": {
+    "available": 3816,
+    "dev": 50,
+    "unique_train": 3760,
+    "repeats": 1,
+    "train_draws": 3760
+   },
+   "chita|चीता": {
+    "available": 2072,
+    "dev": 50,
+    "unique_train": 2017,
+    "repeats": 1,
+    "train_draws": 2017
+   },
+   "chor|चोर": {
+    "available": 13225,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "chor|छोड़": {
+    "available": 13389,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "chuna|चुना": {
+    "available": 12451,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 5272
+   },
+   "chuna|चूना": {
+    "available": 2712,
+    "dev": 50,
+    "unique_train": 2636,
+    "repeats": 1,
+    "train_draws": 2636
+   },
+   "dal|दल": {
+    "available": 13176,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "dal|दाल": {
+    "available": 11668,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "dar|डर": {
+    "available": 13306,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "dar|दर": {
+    "available": 13144,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "hal|हल": {
+    "available": 12694,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "hal|हाल": {
+    "available": 13277,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "har|हर": {
+    "available": 12583,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "har|हार": {
+    "available": 13281,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "jal|जल": {
+    "available": 13222,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "jal|जाल": {
+    "available": 11334,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "jati|जाति": {
+    "available": 12812,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "jati|जाती": {
+    "available": 12399,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "kaha|कहा": {
+    "available": 13495,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "kaha|कहाँ": {
+    "available": 13330,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "kala|कला": {
+    "available": 12538,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "kala|काला": {
+    "available": 12425,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "kam|कम": {
+    "available": 13455,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "kam|काम": {
+    "available": 13379,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "man|मन": {
+    "available": 13407,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "man|मान": {
+    "available": 13149,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "mil|मिल": {
+    "available": 13397,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "mil|मील": {
+    "available": 11061,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "pila|पिला": {
+    "available": 1945,
+    "dev": 50,
+    "unique_train": 1887,
+    "repeats": 2,
+    "train_draws": 2000
+   },
+   "pila|पीला": {
+    "available": 6114,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 4000
+   },
+   "pita|पिता": {
+    "available": 13377,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 4936
+   },
+   "pita|पीता": {
+    "available": 2518,
+    "dev": 50,
+    "unique_train": 2468,
+    "repeats": 1,
+    "train_draws": 2468
+   },
+   "rakh|रख": {
+    "available": 13383,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "rakh|राख": {
+    "available": 7091,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 6000
+   },
+   "suna|सुना": {
+    "available": 12748,
+    "dev": 50,
+    "unique_train": 6000,
+    "repeats": 1,
+    "train_draws": 4000
+   },
+   "suna|सूना": {
+    "available": 1174,
+    "dev": 50,
+    "unique_train": 1121,
+    "repeats": 2,
+    "train_draws": 2000
+   }
+  },
+  "pairs": {
+   "amb_train": 189087,
+   "amb_dev": 1800,
+   "skipped": {
+    "train": 2
+   }
+  },
+  "shared_spelling_occurrences_in_amb_train": {
+   "chita": 6048,
+   "chor": 11186,
+   "chuna": 8281,
+   "dal": 11679,
+   "dar": 11606,
+   "hal": 11836,
+   "har": 12098,
+   "jal": 11162,
+   "jati": 10411,
+   "kaha": 10587,
+   "kala": 11220,
+   "kam": 13030,
+   "man": 10799,
+   "mil": 12837,
+   "pila": 5331,
+   "pita": 6790,
+   "rakh": 11570,
+   "suna": 5932
+  },
+  "train": {
+   "pairs": 389087,
+   "replay": 200000,
+   "amb": 189087,
+   "amb_share": 0.486
+  },
+  "leakage_recheck": {
+   "hits": {
+    "amb_train": {
+     "exact": 0,
+     "near": 0
+    },
+    "amb_dev": {
+     "exact": 0,
+     "near": 0
+    }
+   },
+   "amb_train_amb_dev_overlap": 0
+  },
+  "samples_amb_train": {
+   "chita|चिता": [
+    {
+     "rom": "sita ka to roop hi aisa h ki raavan chita par se uthkar bhi akash tak chhalang laga sakta hai.",
+     "dev": "सीता का तो रूप ही ऐसा है कि रावण चिता पर से उठकर भी आकाश तक छलांग लगा सकता है।"
+    },
+    {
+     "rom": "satlaj nadi k is taraph ke kinare par, rail k pul k niche, tinon saheedon ki ikatthi chita banai gayi.",
+     "dev": "सतलज नदी के इस तरफ के किनारे पर, रेल के पुल के नीचे, तीनों शहीदों की इकट्ठी चिता बनाई गई।"
+    },
+    {
+     "rom": "na koi use chita-dan :de saka.",
+     "dev": "न कोई उसे चिता-दान :दे सका।"
+    },
+    {
+     "rom": "kumar ki chita ke samne, purva gagnaabhimukh ho kr yoga dhyaan men magn hue",
+     "dev": "कुमार की चिता के सामने, पूर्व गगनाभिमुख हो कर योग ध्यान में मग्न हुए।"
+    },
+    {
+     "rom": "unhen chadani men kaphan dikhaai dene lage aur dhoop men preyasi ki chita ki jwaalaaen.",
+     "dev": "उन्हें चाँदनी में कफन दिखाई देने लगे और धूप में प्रेयसी की चिता की ज्वालाएँ।"
+    }
+   ],
+   "chita|चीता": [
+    {
+     "rom": "aur agar vah usake samne samarpan kar de tab bhi chita use maar kr kha jaayega.",
+     "dev": "और अगर वह उसके सामने समर्पण कर दे तब भी चीता उसे मार कर खा जाएगा।"
+    },
+    {
+     "rom": "chita prati ghante lagbhag 75 mil tak pahunch sakti he.",
+     "dev": "चीता प्रति घंटे लगभग 75 मील तक पहुंच सकती है।"
+    },
+    {
+     "rom": "ek anya pheemel chita ka naam siyaya h.",
+     "dev": "एक अन्य फीमेल चीता का नाम सियाया है।"
+    },
+    {
+     "rom": "unhone yeh bhi kaha ki is jungal se gaindon k alava hiran, cheeta or bagh ko bhi laya jayegaa.",
+     "dev": "उन्होंने यह भी कहा कि इस जंगल से गैंडों के अलावा हिरण, चीता और बाघ को भी लाया जाएगा।"
+    },
+    {
+     "rom": "jahan se chita mobile sahit puliskurmi aur adhikari mauke par pahunch gaye.",
+     "dev": "जहां से चीता मोबाइल सहित पुलिसकर्मी और अधिकारी मौके पर पहुंच गए।"
+    }
+   ],
+   "chor|चोर": [
+    {
+     "rom": "jab vo ghar phunche toh unhone bahar nikaalte chor ko dekha jo maukey se bhag gaya.",
+     "dev": "जब वह घर पहुंचे तो उन्होंने बाहर निकलते चोर को देखा जो मौके से भाग गया।"
+    },
+    {
+     "rom": "girftar chor k pass se chori ki ek bike bhi baraamad hui hai.",
+     "dev": "गिरफ्तार चोर के पास से चोरी की एक बाइक भी बरामद हुई है।"
+    },
+    {
+     "rom": "- tum surat se to koi chor ya daku nahi lagte ho balki kisi achchhe pariwar k lagte ho ?",
+     "dev": "- तुम सूरत से तो कोई चोर या डाकू नही लगते हो बल्कि किसी अच्छे परिवार के लगते हो ?"
+    },
+    {
+     "rom": "team takniki maadhyam wahan chor ki pahachan kar lee",
+     "dev": "टीम तकनीकी माध्यम वाहन चोर की पहचान कर ली।"
+    },
+    {
+     "rom": "yahan grenaait kating k liye ki badi motor lagaee gyi hai, jiski keble chor katkar le gaye.",
+     "dev": "यहां ग्रेनाइट कटिंग के लिए की बड़ी मोटर लगाई गई है, जिसकी केबल चोर काटकर ले गए।"
+    }
+   ],
+   "chor|छोड़": [
+    {
+     "rom": "'haan, praur aise hi nirthav ataddh dva ne shma ko ek dusrey raste par chor diya .",
+     "dev": "'हाँ, प्रौर ऐसे ही निरथव अतद्ध द्व ने शमा को एक दूसरे रास्ते पर छोड़ दिया ।"
+    },
+    {
+     "rom": "10 lakh vidyarthi bhawnatmak samasyaon ke karan schul or college chhod dete hain.",
+     "dev": "१० लाख विद्यार्थी भावनात्मक समस्याओं के कारण स्कूल और कॉलेज छोड़ देते हैं।"
+    },
+    {
+     "rom": "george floyad: kia mjhe apne naslwadi phesbuk dost ko chhod dena chahiye?",
+     "dev": "जॉर्ज फ़्लॉयड: क्या मुझे अपने नस्लवादी फे़सबुक दोस्त को छोड़ देना चाहिए?"
+    },
+    {
+     "rom": "ips paateedaar rangadaaree vasul karne wale gali ke gunadon ko bhi pichhe chor gaye!",
+     "dev": "आईपीएस पाटीदार रंगदारी वसूल करने वाले गली के गुण्डों को भी पीछे छोड़ गये!"
+    },
+    {
+     "rom": "isake baad unhen jurmana bharne ke bad chetavani dekar chor diya gaya.",
+     "dev": "इसके बाद उन्हें जुर्माना भरने के बाद चेतावनी देकर छोड़ दिया गया।"
+    }
+   ],
+   "chuna|चुना": [
+    {
+     "rom": "sneekars kharidne aise chuna jana chaahie jab aasaani se ek kapade dhone ki machine sahit, dhoya ja sakta hai ki.",
+     "dev": "स्नीकर्स खरीदने ऐसे चुना जाना चाहिए जब आसानी से एक कपड़े धोने की मशीन सहित, धोया जा सकता है कि।"
+    },
+    {
+     "rom": "teerath sinh rawat ne kaha, 'mai chhah mahine ke andar dobara nahi chuna ja sakta.",
+     "dev": "तीरथ सिंह रावत ने कहा, 'मैं छह महीने के अंदर दोबारा नहीं चुना जा सकता।"
+    },
+    {
+     "rom": "unke ek chhote bhai hain jinhonne ek enginir ka pesa chunaa.",
+     "dev": "उनके एक छोटे भाई हैं जिन्होंने एक इंजीनियर का पेशा चुना।"
+    },
+    {
+     "rom": "guru club ke kaptaan kalpeshs luhach ko main off da match chuna gaya.",
+     "dev": "गुरु क्लब के कप्तान कल्पेश लुहाच को मैन ऑफ द मैच चुना गया।"
+    },
+    {
+     "rom": "kor ko chheni ke sath chuna ja skta hai.",
+     "dev": "कोर को छेनी के साथ चुना जा सकता है।"
+    }
+   ],
+   "chuna|चूना": [
+    {
+     "rom": "taaja mamala ek hotel sanchalak ko chuna lagane ka aaya he.",
+     "dev": "ताजा मामला एक होटल संचालक को चूना लगाने का आया है।"
+    },
+    {
+     "rom": "police k mutaabik pakda gaya yuvak bhagalpur sahit sahar ke kayi kaarobaariyon ko lakhon rupaye ka chuna laga chuka hai.",
+     "dev": "पुलिस के मुताबिक पकड़ा गया युवक भागलपुर सहित शहर के कई कारोबारियों को लाखों रुपये का चूना लगा चुका है।"
+    },
+    {
+     "rom": "is ghotale k chalte 14 mah ki avdhi mein raajya ke kardataon ko 1800 karor rupaye ka chuna laga hai.",
+     "dev": "इस घोटाले के चलते 14 माह की अवधि में राज्य के करदाताओं को 1800 करोड़ रुपये का चूना लगा है।"
+    },
+    {
+     "rom": "isase naa sirph sarkaar ko lakhon ka chuna lagta he balki adalton main bhi vivad badhate hai.",
+     "dev": "इससे न सिर्फ सरकार को लाखों का चूना लगता है बल्कि अदालतों में भी विवाद बढ़ते हैं।"
+    },
+    {
+     "rom": "khanij prakriti mein anek roopon main paye jate hain jismein kathor hira va naram chuna tak sammilit hain.",
+     "dev": "खनिज प्रकृति में अनेक रूपों में पाए जाते हैं जिसमें कठोर हीरा व नरम चूना तक सम्मिलित हैं।"
+    }
+   ],
+   "dal|दल": [
+    {
+     "rom": "is dal ka pratyek sadasy pasubali ko mitane ke liye prabal prachar kar rha tha .",
+     "dev": "इस दल का प्रत्येक सदस्य पशुबलि को मिटाने के लिये प्रबल प्रचार कर रहा था ।"
+    },
+    {
+     "rom": "yoopi widhansabha chunav mein prachand jeet k bad bharteey janata party vidhayak dal ke neta ka chunav karengi.",
+     "dev": "यूपी विधानसभा चुनाव में प्रचंड जीत के बाद भारतीय जनता पार्टी विधायक दल के नेता का चुनाव करेंगी।"
+    },
+    {
+     "rom": "halanki,panjaab mein siromani akali dal ke ek vidhayak ne to rashtrapati chunav ka hi bahishkar kar diya.",
+     "dev": "हालांकि,पंजाब में शिरोमणि अकाली दल के एक विधायक ने तो राष्ट्रपति चुनाव का ही बहिष्कार कर दिया।"
+    },
+    {
+     "rom": "upchunav mein sattadhari gathbandhan aur vipakshi dal samajvadi party k bich seedha muqabla hai.",
+     "dev": "उपचुनाव में सत्ताधारी गठबंधन और विपक्षी दल समाजवादी पार्टी के बीच सीधा मुकाबला है।"
+    },
+    {
+     "rom": "lekin manmandal ke nirman men unke dal ke or bhi kai log unse asatusht ho gaye.",
+     "dev": "लेकिन मनमण्डल के निर्माण में उनके दल के और भी कई लोग उनसे असतुष्ट हो गये।"
+    }
+   ],
+   "dal|दाल": [
+    {
+     "rom": "paaramprik rup se kulthi dal ka upyog gurde ki samasyaon ke upchar mein kiya jata he.",
+     "dev": "पारंपरिक रूप से कुलथी दाल का उपयोग गुर्दे की समस्याओं के उपचार में किया जाता है।"
+    },
+    {
+     "rom": "is avsar par sindhee paak kala ki mashoor dish dal pakwaan ke prasad ka vitaran kiya gya.",
+     "dev": "इस अवसर पर सिन्धी पाक कला की मशहूर डिश दाल पकवान के प्रसाद का वितरण किया गया।"
+    },
+    {
+     "rom": "yadi heengte dal chhonki gai h to kachche haangke tukde idhar udhar tair rahe hai.",
+     "dev": "यदि हींगते दाल छोंकी गई हैं तो कच्चे हाँगके टुकड़े इधर उधर तैर रहे हैं।"
+    },
+    {
+     "rom": "jismein udad ki dal, saaboodaana or aalu ke paapad khas hai.",
+     "dev": "जिसमें उड़द की दाल, साबूदाना और आलू के पापड़ खास है।"
+    },
+    {
+     "rom": "is bar vo sapaa se ticket chahthe the, lekin dal nhi gali",
+     "dev": "इस बार वह सपा से टिकट चाहते थे, लेकिन दाल नहीं गली।"
+    }
+   ],
+   "dar|डर": [
+    {
+     "rom": "kya yatra ko shadayantrakari batakar ve apne dar ka pradarsan kr rahe hain?",
+     "dev": "क्या यात्रा को षड़यंत्रकारी बताकर वे अपने डर का प्रदर्शन कर रहे हैं?"
+    },
+    {
+     "rom": "ise dekhte hue graameen kshetron ke logon men kafi darr bna hua hai.",
+     "dev": "इसे देखते हुए ग्रामीण क्षेत्रों के लोगों में काफी डर बना हुआ है।"
+    },
+    {
+     "rom": "mahine bhar ke bheetar bhukamp ke jhatake turkiye ke logon me dar paida kar rhi h.",
+     "dev": "महीने भर के भीतर भूकंप के झटके तुर्किये के लोगों में डर पैदा कर रही है।"
+    },
+    {
+     "rom": "kuchh bik gaye, kuchh dar gaye aur kuchh kinare laga die gaye.",
+     "dev": "कुछ बिक गए, कुछ डर गए और कुछ किनारे लगा दिए गए।"
+    },
+    {
+     "rom": "woh mere saath bahut achchhe se pesh aate hain lekin iske baawajood mjhe unse darr lagta hai.",
+     "dev": "वो मेरे साथ बहुत अच्छे से पेश आते हैं लेकिन इसके बावजूद मुझे उनसे डर लगता है।"
+    }
+   ],
+   "dar|दर": [
+    {
+     "rom": "varsh 2021 tak bharat ki aarthik vridhi dar cheen ke 6 pratishat ki tulna mein dedh pratishat adhik rahegi.",
+     "dev": "वर्ष 2021 तक भारत की आर्थिक वृद्धि दर चीन के 6 प्रतिशत की तुलना में डेढ़ प्रतिशत अधिक रहेगी।"
+    },
+    {
+     "rom": "ye bank de rahe hain buzurg nagrikon ko 9 fisadi byaj dar. (fotoh nevs18)",
+     "dev": "ये बैंक दे रहे हैं बुजुर्ग नागरिकों को 9 फीसदी ब्याज दर. (फ़ोटोः न्यूज18)"
+    },
+    {
+     "rom": "pahli, doosri aur tisari timaahi ka vikas dar kramash 7.2, 7.4 aur 7.0 raha.",
+     "dev": "पहली, दूसरी और तीसरी तिमाही का विकास दर क्रमश 7.2%, 7.4% और 7.0% रहा।"
+    },
+    {
+     "rom": "lekin guruwar ko jari buletin ke anusar marijon ke thik hone ki dar ab mahaj 77 pratishat rah gai h.",
+     "dev": "लेकिन गुरुवार को जारी बुलेटिन के अनुसार मरीजों के ठीक होने की दर अब महज 77 प्रतिशत रह गई है।"
+    },
+    {
+     "rom": "20) maheena 45 dar 1 ) sae0 masik .",
+     "dev": "२०) महीना ४५ दर १ ) सै० मासिक ।"
+    }
+   ],
+   "hal|हल": [
+    {
+     "rom": "mujhe yakeen h k takniki samasyaen is kshan tak hal ho jaenagi, \"akhbaar ne unhen yeh kahate hue uddadhat kiya.",
+     "dev": "मुझे यकीन है कि तकनीकी समस्याएं इस क्षण तक हल हो जाएंगी, \"अखबार ने उन्हें यह कहते हुए उद्धृत किया।"
+    },
+    {
+     "rom": "unhone donon vibhagon ko deputey seeyem ke saath baithak kar hal nikaalne ko kaha.",
+     "dev": "उन्होंने दोनों विभागों को डिप्टी सीएम के साथ बैठक कर हल निकालने को कहा।"
+    },
+    {
+     "rom": "kisi ko koi aisa hal ab tak nahi soojha hai ki badhati maut ke aankadon ko roka ja sake.",
+     "dev": "किसी को कोई ऐसा हल अब तक नहीं सूझा है कि बढ़ती मौत के आंकड़ों को रोका जा सके।"
+    },
+    {
+     "rom": "graameenon ne suraksha ki chinta ko lekar shikayten ki, lekin samasya hal nahin hui",
+     "dev": "ग्रामीणों ने सुरक्षा की चिंता को लेकर शिकायतें की, लेकिन समस्या हल नहीं हुई।"
+    },
+    {
+     "rom": "gyat man darj karen aur vi eph k liye hal karen.",
+     "dev": "ज्ञात मान दर्ज करें और वी एफ के लिए हल करें।"
+    }
+   ],
+   "hal|हाल": [
+    {
+     "rom": "unke anusar, shuruaati vasant main aur hal tak, keev ne gambhirta se purva se aakraman ki aashanka jatae.",
+     "dev": "उनके अनुसार, शुरुआती वसंत में और हाल तक, कीव ने गंभीरता से पूर्व से आक्रमण की आशंका जताई।"
+    },
+    {
+     "rom": "hal hi men, ek naya shabd epmi mein aaya hai - \"outsourcing\"",
+     "dev": "हाल ही में, एक नया शब्द एपमी में आया है - \"आउटसोर्सिंग\"।"
+    },
+    {
+     "rom": "hal hi men koroneshan hospital ke cms daa.",
+     "dev": "हाल ही में कोरोनेशन हॉस्पिटल के सीएमएस डा।"
+    },
+    {
+     "rom": "maine karnavas pahunchakar unhein sab hal sunaya .",
+     "dev": "मैने कर्णवास पहुँचकर उन्हें सब हाल सुनाया ।"
+    },
+    {
+     "rom": "hal hi me is hotel ko sabse achchhe hotel ke taur par list kiya gya he.",
+     "dev": "हाल ही में इस होटल को सबसे अच्छे होटल के तौर पर लिस्ट किया गया है।"
+    }
+   ],
+   "har|हर": [
+    {
+     "rom": "- seeyem har gareeb ko ilaaj ka hak dena chahate hain.",
+     "dev": "- सीएम हर गरीब को इलाज का हक देना चाहते हैं।"
+    },
+    {
+     "rom": "har ek vyakti kewal apna kam kr sakata hai.",
+     "dev": "हर एक व्यक्ति केवल अपना काम कर सकता है।"
+    },
+    {
+     "rom": "unhone kaha ki aaj pradesh mein har rose kall ho rahe h.",
+     "dev": "उन्होंने कहा कि आज प्रदेश में हर रोज कत्ल हो रहे हैं।"
+    },
+    {
+     "rom": "kabhi fashion show to kabhi dance se har kisi ka dhyaan apni or khicha.",
+     "dev": "कभी फैशन शो तो कभी डांस से हर किसी का ध्यान अपनी ओर खींचा।"
+    },
+    {
+     "rom": "har koi mukhya charitr potter ke bare main jaantaa hai, lekin uske bare mendoston ke pass paryapt jaankaari he.",
+     "dev": "हर कोई मुख्य चरित्र पॉटर के बारे में जानता है, लेकिन उसके बारे मेंदोस्तों के पास पर्याप्त जानकारी है।"
+    }
+   ],
+   "har|हार": [
+    {
+     "rom": "ameriki tairak michael phelps great white shark ke khilaf muqqabla har gaye hai.",
+     "dev": "अमरीकी तैराक माइकल फेल्प्स ग्रेट व्हाइट शार्क के ख़िलाफ़ मुक़ाबला हार गए हैं."
+    },
+    {
+     "rom": "atah is naitik chaal mein hestingjaki har hi rahi .",
+     "dev": "अतः इस नैतिक चाल में हेस्टिंग्जकी हार ही रही ।"
+    },
+    {
+     "rom": "rajiw bcci ke koshadhyaksh pad k liye chunav men khade the, lekin unhen aniruddh chaudhari ke hathon haar mili thi.",
+     "dev": "राजीव बीसीसीआई के कोषाध्यक्ष पद के लिए चुनाव में खड़े थे, लेकिन उन्हें अनिरुद्ध चौधरी के हाथों हार मिली थी।"
+    },
+    {
+     "rom": "elizabeth ka har record qimat men niilaam",
+     "dev": "एलिज़ाबेथ का हार रिकॉर्ड क़ीमत में नीलाम"
+    },
+    {
+     "rom": "kabhi pachaas rupaye tak jeet liye kabhi sath-sattar tak har die .",
+     "dev": "कभी पचास रुपये तक जीत लिए कभी साठ-सत्तर तक हार दिए ।"
+    }
+   ],
+   "jal|जल": [
+    {
+     "rom": "aap samadhyaman hone se jal ka ish hote hai .",
+     "dev": "आप सामध्यमान होने से जल का ईश होते हैं ।"
+    },
+    {
+     "rom": "we jal-ilektrolait santulan ko punarsthapit karne ke uddeshy hai, hriday rog aur maayokaardiyam ki uttejana ko kam karate hain.",
+     "dev": "वे जल-इलेक्ट्रोलाइट संतुलन को पुनर्स्थापित करने के उद्देश्य हैं, हृदय रोग और मायोकार्डियम की उत्तेजना को कम करते हैं।"
+    },
+    {
+     "rom": "govind ballabh pant krishi vishwavidyalaya ke pro. do. arpi tripathi ne jal sanrakshan k mahatwa par prakash daala.",
+     "dev": "गोविंद बल्लभ पंत कृषि विश्वविद्यालय के प्रो. डॉ. आरपी त्रिपाठी ने जल संरक्षण के महत्व पर प्रकाश डाला।"
+    },
+    {
+     "rom": "tanke bheetar rakha jal samaypar apne kam aata, use nijse bhi priy apne gajko wo de daalti hai.",
+     "dev": "तनके भीतर रखा जल समयपर अपने काम आता, उसे निजसे भी प्रिय अपने गजको वह दे डालती है।"
+    },
+    {
+     "rom": "surya chandrama mujh chaitanyadevke mandirmen deepak jal rahehain .",
+     "dev": "सूर्य चन्द्रमा मुझ चैतन्यदेवके मन्दिरमें दीपक जल रहेहैं ।"
+    }
+   ],
+   "jal|जाल": [
+    {
+     "rom": "4. jal (network siddhant)",
+     "dev": "4. जाल (नेटवर्क सिद्धांत)"
+    },
+    {
+     "rom": "vi aajam jer jal mashval kar.",
+     "dev": "वी आजम जेर जाल मश्वल कर।"
+    },
+    {
+     "rom": "liye jal failata hai, usi prakar kapatii aurangjeb ne. shivaji ko bandi karne ko kapat jaal bichhaaya hai !",
+     "dev": "लिये जाल फैलाता है, उसी प्रकार कपटी औरंगजेब ने. शिवाजी को बन्दी करने को कपट जाल बिछाया है !"
+    },
+    {
+     "rom": "kisi tarah tum mujhe is jal men padne se bacha sako, to mai tumhara bada bhari hoonga .",
+     "dev": "किसी तरह तुम मुझे इस जाल में पड़ने से बचा सको, तो मै तुम्हारा बड़ा भारी हूँगा ।"
+    },
+    {
+     "rom": "isake alava logon ko bachane k liye jaal ko upstream or daaunastreem main rakha gaya he.",
+     "dev": "इसके अलावा लोगों को बचाने के लिए जाल को अपस्ट्रीम और डाउनस्ट्रीम में रखा गया है।"
+    }
+   ],
+   "jati|जाति": [
+    {
+     "rom": "inme smriti, jti-smriti, pratyabhigya, tark, anuman -yeh visuddh gyan ki dasaaye h.",
+     "dev": "इनमे स्मृति, जाति-स्मृति, प्रत्यभिज्ञा, तर्क, अनुमान -ये विशुद्ध ज्ञान की दशाए हैं।"
+    },
+    {
+     "rom": "ye jti k kayasth jahaangeer ke samay me vartamaan the .",
+     "dev": "ये जाति के कायस्थ जहाँगीर के समय मे वर्तमान थे ।"
+    },
+    {
+     "rom": "ladka doosri jati ka he - brahman.",
+     "dev": "लड़का दूसरी जाति का है - ब्राह्मण।"
+    },
+    {
+     "rom": "niche ki teh ke mukhaaren to mangoliyan jati ke logon k se lagtey h.",
+     "dev": "नीचे की तह के मुखारें तो मंगोलियन जाति के लोगों के से लगते हैं।"
+    },
+    {
+     "rom": "bharat men jo jati jitani ucch hoti hai uske utne hi badhik bandhan bhi hote hain.",
+     "dev": "भारत में जो जाति जितनी उच्च होती है उसके उतने ही बधिक बन्धन भी होते हैं।"
+    }
+   ],
+   "jati|जाती": [
+    {
+     "rom": "navratri mein ma durga ke nau rupon ki puja ki jati h.",
+     "dev": "नवरात्रि में मां दुर्गा के नौ रूपों की पूजा की जाती है।"
+    },
+    {
+     "rom": "qunan parabaingani prakas sanvedee hoti hai, va surya ke prakas se sidhe sampark men fluorez ho jaatee he.",
+     "dev": "कुनैन पराबैंगनी प्रकाश संवेदी होती है, व सूर्य के प्रकाश से सीधे संपर्क में फ़्लुओरेज़ हो जाती है।"
+    },
+    {
+     "rom": "is khas parv par maa lakshmi aur dhan ke dewta kuber ki aradhna ki jaatee he.",
+     "dev": "इस खास पर्व पर मां लक्ष्मी और धन के देवता कुबेर की अराधना की जाती है।"
+    },
+    {
+     "rom": "rog ki ek hi naydanik tasvir hai, lekin samay k saath soojan ki abhivyakti dhundhla ho jati h",
+     "dev": "रोग की एक ही नैदानिक तस्वीर है, लेकिन समय के साथ सूजन की अभिव्यक्ति धुंधला हो जाती है।"
+    },
+    {
+     "rom": "aaj bhi priti us vaqt ko yad kr sihar jti h.",
+     "dev": "आज भी प्रीति उस वक्त को याद कर सिहर जाती हैं।"
+    }
+   ],
+   "kaha|कहा": [
+    {
+     "rom": "chaudhari ne kaha, \". . . iska obc se koi lena-dena nahi hai.",
+     "dev": "चौधरी ने कहा, \". . . इसका ओबीसी से कोई लेना-देना नहीं है।"
+    },
+    {
+     "rom": "phaatima ko parde ki pari kaha jaaye to kuchh galat nahi hoga.",
+     "dev": "फातिमा को पर्दे की परी कहा जाए तो कुछ गलत नहीं होगा।"
+    },
+    {
+     "rom": "inko ubhyabhaasha kavi chakraborty bhi kaha gaya hai.",
+     "dev": "इनको उभ्यभाषा कवि चक्रवर्ती भी कहा गया है।"
+    },
+    {
+     "rom": "bairva ne kaha ki gahlot sarvmanya neta hai.",
+     "dev": "बैरवा ने कहा कि गहलोत सर्वमान्य नेता हैं।"
+    },
+    {
+     "rom": "naa mainne kabhi nahi kaha he, naa kabhi haan kaha hai.",
+     "dev": "न मैंने कभी नहीं कहा है, न कभी हाँ कहा है।"
+    }
+   ],
+   "kaha|कहाँ": [
+    {
+     "rom": "chandni khaatoon se poochhi ki hamari putri kaha hai tab boli ki hum nahi jaante hain.",
+     "dev": "चांदनी खातून से पूछी की हमारी पुत्री कहां है तब बोली कि हम नहीं जानते हैं।"
+    },
+    {
+     "rom": "hello jaan kaha ho kya kar rhe ho, a jaao na intjaar kar rha hun.",
+     "dev": "हेलो जान कहां हो क्या कर रहे हो, आ जाओ ना इंतजार कर रहा हूं।"
+    },
+    {
+     "rom": "lekin ye pata naa chal saka ki bihari gya kahan- shayad hi wo fir laute",
+     "dev": "लेकिन यह पता न चल सका कि बिहारी गया कहाँ- शायद ही वह फिर लौटे।"
+    },
+    {
+     "rom": "ye drishtaant vaarshganya ke vichar ki kaha tak pushti karta h, iske vivechan ki avashyakta nhi .",
+     "dev": "यह दृष्टान्त वार्षगण्य के विचार की कहाँ तक पुष्टि करता है, इसके विवेचन की आवश्यकता नहीं ।"
+    },
+    {
+     "rom": "pitaaji ki test se hamara test kaha milegaa ?",
+     "dev": "पिताजी की टेस्ट से हमारा टेस्ट कहां मिलेगा ?"
+    }
+   ],
+   "kala|कला": [
+    {
+     "rom": "adhikatam shakti par tin minute ke liye paak kala.",
+     "dev": "अधिकतम शक्ति पर तीन मिनट के लिए पाक कला।"
+    },
+    {
+     "rom": "use sultanon ke kaal ki bani imaraten sudar nahi lagi, kintu woh gvalior ki sthapatya kala se prabhavit hua tha.",
+     "dev": "उसे सुलतानों के काल की बनी इमारतें सुदर नही लगी, किंतु वह ग्वालियर की स्थापत्य कला से प्रभावित हुआ था।"
+    },
+    {
+     "rom": "karyshala ke dauraan bachchon men kala aur deshbhakti ko lekar khasa utsaah dekha gaya.",
+     "dev": "कार्यशाला के दौरान बच्चों में कला और देशभक्ति को लेकर खासा उत्साह देखा गया।"
+    },
+    {
+     "rom": "is vidhi kala ki vartamaan sthiti par do faayade hain.",
+     "dev": "इस विधि कला की वर्तमान स्थिति पर दो फायदे हैं।"
+    },
+    {
+     "rom": "- kala vishyon ke prati samman;",
+     "dev": "- कला विषयों के प्रति सम्मान;"
+    }
+   ],
+   "kala|काला": [
+    {
+     "rom": "is single spid wali hero cycle ka colour kala hai.",
+     "dev": "इस सिंगल स्पीड वाली हीरो साइकिल का कलर काला है।"
+    },
+    {
+     "rom": "itihaas ka kala din :",
+     "dev": "इतिहास का काला दिन :"
+    },
+    {
+     "rom": "shyam kala .",
+     "dev": "श्याम = काला ।"
+    },
+    {
+     "rom": "agar ima wale kaala din mana rahe h to ayurved jagat me ayurvedacharya bhagva day mana rahe hain.",
+     "dev": "अगर आईएमए वाले काला दिन मना रहे हैं तो आयुर्वेद जगत में आयुर्वेदाचार्य भगवा डे मना रहे हैं।"
+    },
+    {
+     "rom": "is pratima ka rang bhi kaala hai",
+     "dev": "इस प्रतिमा का रंग भी काला है।"
+    }
+   ],
+   "kam|कम": [
+    {
+     "rom": "pratinidhimandal ne aaptti jatate hue kha ki kam se kam 2 suraksha karmachari niyukt kie jaen.",
+     "dev": "प्रतिनिधिमंडल ने आपत्ति जताते हुए कहा कि कम से कम 2 सुरक्षा कर्मचारी नियुक्त किए जाएं।"
+    },
+    {
+     "rom": "justice dhuliya ne kaha, \"yeh (hijabs pahnana) pasand ka mamla hai, naa jyada aur naa hi kam.",
+     "dev": "जस्टिस धूलिया ने कहा, \"यह (हिजाब पहनना) पसंद का मामला है, न ज्यादा और न ही कम।"
+    },
+    {
+     "rom": "rajdhani mein pradushan ko kam krne ke liye sarkaar har sambhav prayas kar rahi hai.",
+     "dev": "राजधानी में प्रदूषण को कम करने के लिए सरकार हर संभव प्रयास कर रही है।"
+    },
+    {
+     "rom": "agar hum 5 k ankde ko lekar bhi chlte hain to bhi ye 11 varshon me sabse kam baithati hai.",
+     "dev": "अगर हम 5% के आँकड़े को लेकर भी चलते हैं तो भी यह 11 वर्षों में सबसे कम बैठती है।"
+    },
+    {
+     "rom": "ausatan ausat se kam ausat hai.",
+     "dev": "औसतन औसत से कम औसत है।"
+    }
+   ],
+   "kam|काम": [
+    {
+     "rom": "som ne kaha ki ve party ke sachhe sipahi hain or hamesha uske liye kam karenge.",
+     "dev": "सोम ने कहा कि वे पार्टी के सच्चे सिपाही हैं और हमेशा उसके लिए काम करेंगे।"
+    },
+    {
+     "rom": "kisi kaam se kataraane ki jaane-anjane koi chesta nahi karunga .",
+     "dev": "किसी काम से कतराने की जाने-अनजाने कोई चेष्टा नहीं करूंगा ।"
+    },
+    {
+     "rom": "- sapt pavitra puri aadi tirth isi hetu se tirth theen, ki ve uttam vidyapith ka kam deti thi .",
+     "dev": "- सप्त पवित्र पुरी आदि तीर्थ इसी हेतु से तीर्थ थीं, कि वे उत्तम विद्यापीठ का काम देती थी ।"
+    },
+    {
+     "rom": "bharat k supreme court ki bhumika or kam nyaay denaa he.",
+     "dev": "भारत के सुप्रीम कोर्ट की भूमिका और काम न्याय देना है।"
+    },
+    {
+     "rom": "kanya raasi valon ke kafi samay se ruke kaam kal ke din purey ho sakte hain.",
+     "dev": "कन्या राशि वालों के काफी समय से रुके काम कल के दिन पूरे हो सकते हैं।"
+    }
+   ],
+   "man|मन": [
+    {
+     "rom": "te man kahhin dekhi je aaye ..",
+     "dev": "ते मन कहहिं देखि जे आये ।।"
+    },
+    {
+     "rom": "man company ke praarambhik varson me bangal sena me jatigat wisheshaadhikaaron aur reetiriwaajon ko mahatwa diya jaata tha.",
+     "dev": "मन कंपनी के प्रारम्भिक वर्षों में बंगाल सेना में जातिगत विशेषाधिकारों और रीतिरिवाजों को महत्व दिया जाता था।"
+    },
+    {
+     "rom": "man par puraane vichar chadhen, toh uska asar bechaini aur halki thkaan me dikh sakta h.",
+     "dev": "मन पर पुराने विचार चढ़ें, तो उसका असर बेचैनी और हल्की थकान में दिख सकता है।"
+    },
+    {
+     "rom": "yeh savaal hamare man men kabhi-kbhi aata hi hai.",
+     "dev": "यह सवाल हमारे मन में कभी-कभी आता ही है।"
+    },
+    {
+     "rom": "bhay ne apana man bhar lia, maansik bimari viksit ki.",
+     "dev": "भय ने अपना मन भर लिया, मानसिक बीमारी विकसित की।"
+    }
+   ],
+   "man|मान": [
+    {
+     "rom": "mai toh aisa nahi man sakta .",
+     "dev": "मै तो ऐसा नहीं मान सकता ।"
+    },
+    {
+     "rom": "us samay to rajbhar man gae the lekin hfta bhi nhi bita aur raajya sarkaar par fir hamlaawar ho gye.",
+     "dev": "उस समय तो राजभर मान गाए थे लेकिन हफ़्ता भी नहीं बीता और राज्य सरकार पर फिर हमलावर हो गए."
+    },
+    {
+     "rom": "atishay man liya gaya .",
+     "dev": "अतिशय मान लिया गया ।"
+    },
+    {
+     "rom": "is report men aapko tathyon ke saath bataayenge seeyem bhagvant man ke daon ki sachhai.",
+     "dev": "इस रिपोर्ट में आपको तथ्यों के साथ बताएंगे सीएम भगवंत मान के दावों की सच्चाई."
+    },
+    {
+     "rom": "bhratiya shastriya sangeet me apka naam badi shraddha or man se liya jata hai.",
+     "dev": "भारतीय शास्त्रीय संगीत में आपका नाम बड़ी श्रद्धा और मान से लिया जाता है।"
+    }
+   ],
+   "mil|मिल": [
+    {
+     "rom": "jaipal ko kaadarchauk ke bhoodaa bhadraul sthit ucch praathmik school men sahayak adhyapak pad par tainati mil gai.",
+     "dev": "जयपाल को कादरचौक के भूड़ा भदरौल स्थित उच्च प्राथमिक स्कूल में सहायक अध्यापक पद पर तैनाती मिल गई।"
+    },
+    {
+     "rom": "uttari bhago men wartamaan kal ki sabse mahatvapurn kagaj mil ranigaj men hai .",
+     "dev": "उत्तरी भागो में वर्तमान काल की सबसे महत्त्वपूर्ण कागज मिल रानीगज में है ।"
+    },
+    {
+     "rom": "sana ne kaha ki prachar me unhen logon se badhiya response mil raha hai.",
+     "dev": "सना ने कहा कि प्रचार में उन्हें लोगों से बढ़िया रिस्पांस मिल रहा है।"
+    },
+    {
+     "rom": "ab niveshkon ko adhikatam 7. 75 pratishat ki byaaj mil rahi he.",
+     "dev": "अब निवेशकों को अधिकतम 7. 75 प्रतिशत की ब्याज मिल रही है।"
+    },
+    {
+     "rom": "yahan rani ne salman khan ke saath mil jamkar hansi-majak kiya.",
+     "dev": "यहां रानी ने सलमान खान के साथ मिल जमकर हंसी-मजाक किया।"
+    }
+   ],
+   "mil|मील": [
+    {
+     "rom": "aids ke kshetra men kam karnewale kai jaankaaron ne ise ek aitihasik mil ka patthar bataayaa hai.",
+     "dev": "एड्स के क्षेत्र में काम करनेवाले कई जानकारों ने इसे एक ऐतिहासिक मील का पत्थर बताया है."
+    },
+    {
+     "rom": "wilay ke samay raajya ka kshetrafal 183 varg mil or jansnkhyaa (1941) 13,996 thi.",
+     "dev": "विलय के समय राज्य का क्षेत्रफल 183 वर्ग मील और जनसंख्या (1941) 13,996 थी।"
+    },
+    {
+     "rom": "jayasi ki kabra amethi ke raja ke vartamaan mahal se lagbhag teen-chaithai mil ke lagbhag hai.",
+     "dev": "जायसी की कब्र अमेठी के राजा के वर्तमान महल से लगभग तीन-चैथाई मील के लगभग है।"
+    },
+    {
+     "rom": "in logon ko bhratiya kost guards ke gorniyar viman ne kochchi port se 117 nautical mil door dekhaa tha.",
+     "dev": "इन लोगों को भारतीय कोस्ट गार्ड्स के गोर्नियर विमान ने कोच्चि पोर्ट से 117 नॉटिकल मील दूर देखा था।"
+    },
+    {
+     "rom": "bata den, vajan ko kam karne k liye aapko sham ke samaya holsam mil lena chaahie.",
+     "dev": "बता दें, वजन को कम करने के लिए आपको शाम के समय होलसम मील लेना चाहिए।"
+    }
+   ],
+   "pila|पिला": [
+    {
+     "rom": "rambha ki aakhiri bollywood film 'dukaan-pila house' thi.",
+     "dev": "रंभा की आखिरी बॉलीवुड फिल्म 'दुकान-पिला हाउस' थी।"
+    },
+    {
+     "rom": "khaatoon ko jyo tyo aashwasan dekar, need aane ki dava pila kar daaktar apne bistar par ja leta .",
+     "dev": "खातून को ज्यो त्यो आश्वासन देकर, नीद आने की दवा पिला कर डाक्टर अपने बिस्तर पर जा लेटा ।"
+    },
+    {
+     "rom": "mahila ka kahna he ki shakhs ne kisi tarah vahan, koi nashila pay pila diya aur uska rep kiya.",
+     "dev": "महिला का कहना है कि शख्स ने किसी तरह वहां, कोई नशीला पेय पिला दिया और उसका रेप किया।"
+    },
+    {
+     "rom": "jab samudra manthan me amrit nikalaa to woh devtaon ko amrit pila rhi theen.",
+     "dev": "जब समुद्र मंथन में अमृत निकला तो वह देवताओं को अमृत पिला रही थीं।"
+    },
+    {
+     "rom": "manthan hone k bad jo amrit milega use devtaon ko pila diya jaega !",
+     "dev": "मंथन होने के बाद जो अमृत मिलेगा उसे देवताओं को पिला दिया जाएगा !"
+    }
+   ],
+   "pila|पीला": [
+    {
+     "rom": "hum bahr aae, toh peela-sa anhdhera ghir aya tha.",
+     "dev": "हम बाहर आए, तो पीला-सा अँधेरा घिर आया था।"
+    },
+    {
+     "rom": "yadi aapko lagta he ki nimbu ke ras se chaval khatta or pila nazar aega toh aisa bilakul nahi hai.",
+     "dev": "यदि आपको लगता है कि नींबू के रस से चावल खट्टा और पीला नज़र आएगा तो ऐसा बिलकुल नहीं है।"
+    },
+    {
+     "rom": "uske baal bohot ulajh hue hain aur uska rang bahut pila pad gaya hai.",
+     "dev": "उसके बाल बहुत उलझ हुए हैं और उसका रंग बहुत पीला पड़ गया है।"
+    },
+    {
+     "rom": "patjhad main, sor patch par ek narangi-pila swar praapt kar sakte h",
+     "dev": "पतझड़ में, सौर पैच पर एक नारंगी-पीला स्वर प्राप्त कर सकते हैं।"
+    },
+    {
+     "rom": "bhojanke bad 3-4 ghantey tak peshab pila hota h or uspar ghrit tail tairta huaasa bhas hota hai .",
+     "dev": "भोजनके बाद ३-४ घण्टे तक पेशाब पीला होता है और उसपर घृत तैल तैरता हुआासा भास होता है ।"
+    }
+   ],
+   "pita|पिता": [
+    {
+     "rom": "shahid ke pita panjaab rodvej se retired karmchari hai.",
+     "dev": "शहीद के पिता पंजाब रोडवेज से रिटायर्ड कर्मचारी हैं।"
+    },
+    {
+     "rom": "unke pita balam ram chandel bhi sena mein bataur captain sevaen de chuke hain aur mata vimlaa devi grihini h",
+     "dev": "उनके पिता बालम राम चंदेल भी सेना में बतौर कैप्टन सेवाएं दे चुके हैं और माता विमला देवी गृहिणी हैं।"
+    },
+    {
+     "rom": "ek bacche ko jhukav ya mata-pita ke liye ek niji mamala nahin h.",
+     "dev": "एक बच्चे को झुकाव या माता-पिता के लिए एक निजी मामला नहीं है।"
+    },
+    {
+     "rom": "kishori ke pita ne pchhale varsh ek june ko mahila thane mein ephaaaeeaar karai thi.",
+     "dev": "किशोरी के पिता ने पिछले वर्ष एक जून को महिला थाने में एफआईआर कराई थी।"
+    },
+    {
+     "rom": "uski mot se unke teen bacche anshika (12), kajal (8), ankur (3) ke sir se pita ka saya uth gaya.",
+     "dev": "उसकी मौत से उनके तीन बच्चे अंशिका (12), काजल (8), अंकुर (3) के सिर से पिता का साया उठ गया।"
+    }
+   ],
+   "pita|पीता": [
+    {
+     "rom": "jo giri apni gehen gufaon se hai tamko pita, nisha samaya me bhi akhad vidhu saddash deepti ki geeta .",
+     "dev": "जो गिरि अपनी गहन गुफाओं से है तमको पीता, निशा समय में भी अखड विधु सद्दश दीप्ति की गीता ॥"
+    },
+    {
+     "rom": "dudh ka jalaa toh chhaachh bhi phoonk-phoonk kar pita hai.",
+     "dev": "दूध का जला तो छाछ भी फूँक-फूँक कर पीता है।"
+    },
+    {
+     "rom": "gadayen chraata, dudh pita, kesrat krta, kushti ldta aur saare din baansuree bajata har me vicharta tha .",
+     "dev": "गदएँ चराता, दूध पीता, केसरत करता, कुश्ती लड़ता और सारे दिन बाँसुरी बजाता हार में विचरता था ।"
+    },
+    {
+     "rom": "aapah pita stredha vidheeyante; taasaan yah sthavishtho dhaatu stanmritran bhavti, yo madhyam stallohitan, yonishthah s praanah .",
+     "dev": "आपः पीता स्त्रेधा विधीयन्ते; तासां यः स्थविष्ठो धातु स्तन्मृत्रं भवति, यो मध्यम स्तल्लोहितं, योऽणिष्ठः स प्राणः ॥"
+    },
+    {
+     "rom": "dudh nahi pita raatko kap dedh kap ovel teen ke saath bas pita hun .",
+     "dev": "दूध नहीं पीता रातको कप डेढ कप ओवल टीन के साथ बस पीता हूँ ।"
+    }
+   ],
+   "rakh|रख": [
+    {
+     "rom": "is baat ko dhyan men rakh kar sarkar ne komat bdha do .",
+     "dev": "इस बात को ध्यान में रख कर सरकार ने कोमत बढा दो ।"
+    },
+    {
+     "rom": "bhale aadami ki tarah hamare 150) ru0 laakar bhi rakh do nahi toh abhi or pareeshaan karuungi .",
+     "dev": "भले आदमी की तरह हमारे १५०) रु० लाकर भी रख दो नहीं तो अभी और परीशान करूँगी ।"
+    },
+    {
+     "rom": "19. phirni ki marmaamat va rakh-rakhav (jahan peedablyoodi ya echayesayeyembi dwara road nirmit na ho)",
+     "dev": "19. फिरनी की मरम्मत व रख-रखाव (जहां पीडब्ल्यूडी या एचएसएएमबी द्वारा रोड निर्मित ना हो)"
+    },
+    {
+     "rom": "halanki badhi hui kimaton ke karan adhikansh mahilaen jarurat ke saman tak hi kharidaari seemit rakh rahi h.",
+     "dev": "हालांकि बढ़ी हुई कीमतों के कारण अधिकांश महिलाएं जरूरत के सामान तक ही खरीदारी सीमित रख रही हैं।"
+    },
+    {
+     "rom": "kaarobaariyon ka kahana hai k agami vaivahik seejan k chalte donon dhaatuon mein badhotri ka rakh rahega.",
+     "dev": "कारोबारियों का कहना है कि आगामी वैवाहिक सीजन के चलते दोनों धातुओं में बढ़ोतरी का रख रहेगा।"
+    }
+   ],
+   "rakh|राख": [
+    {
+     "rom": "iske alawa, parvat rakh mein tainin, sukroj aur glookoj, calcium, poteshiyam, tanba, zinc, phosphorus, lauh aur sharbik acid hote hai.",
+     "dev": "इसके अलावा, पर्वत राख में टैनिन, सुक्रोज और ग्लूकोज, कैल्शियम, पोटेशियम, तांबा, जिंक, फॉस्फोरस, लौह और शर्बिक एसिड होते हैं।"
+    },
+    {
+     "rom": "ek jwala ke binaa men rakh ka ghar hun !",
+     "dev": "एक ज्वाला के बिना में राख का घर हूँ !"
+    },
+    {
+     "rom": "anek gharon main ek or rasoee bna karti he aur doosri or rakh aadi kuda karkat laga rahata hai .",
+     "dev": "अनेक घरों में एक ओर रसोई बना करती है और दूसरी ओर राख आदि कूड़ा करकट लगा रहता है ।"
+    },
+    {
+     "rom": "isane aag pakad lee aur rakh ko dho diya.",
+     "dev": "इसने आग पकड़ ली और राख को धो दिया।"
+    },
+    {
+     "rom": "karan raakh pain mein ho sakta h, yeh hai ki, rakh gaddhe bahut bada aayaam ho sakte hain.",
+     "dev": "कारण राख पैन में हो सकता है, यह है कि, राख गड्ढे बहुत बड़ा आयाम हो सकते हैं।"
+    }
+   ],
+   "suna|सुना": [
+    {
+     "rom": "\"suna he guroudev aaj raat khas aayojan karne wale hai",
+     "dev": "\"सुना है गुरूदेव आज रात खास आयोजन करने वाले है ।"
+    },
+    {
+     "rom": "mjhe naa suna !",
+     "dev": "मुझे न सुना !"
+    },
+    {
+     "rom": "jo shrotra se nahi suna jata or jisse shrotra sunta he, useeko tu braham jaan or usiki upasana kar",
+     "dev": "जो श्रोत्र से नहीं सुना जाता और जिससे श्रोत्र सुनता है, उसीको तू ब्रह्म जान और उसीकी उपासना कर।"
+    },
+    {
+     "rom": "tumne kya jaana, 'chhu' dekha ya suna h ki tum ghar se beghar ho gaye?",
+     "dev": "तुमने क्या जाना, 'छू' देखा या सुना है कि तुम घर से बेघर हो गये?"
+    },
+    {
+     "rom": "ai se bahut pahle genetic engineering k manav par prayog k khilaf bohot kuchh kaha, suna aur likha gya tha.",
+     "dev": "एआई से बहुत पहले जेनेटिक इंजीनियरिंग के मानव पर प्रयोग के खिलाफ बहुत कुछ कहा, सुना और लिखा गया था।"
+    }
+   ],
+   "suna|सूना": [
+    {
+     "rom": "yeh sahityik vivechan ka ek pradhan angakreeb-kareeb soona pada hai.",
+     "dev": "यह साहित्यिक विवेचन का एक प्रधान अङ्गकरीब-करीब सूना पड़ा है।"
+    },
+    {
+     "rom": "kitne taazzub ki baat thi, ki hame yeh puraa rasta soona or sannate se bhara mila tha .",
+     "dev": "कितने ताज़्ज़ुब की बात थी, कि हमे यह पूरा रास्ता सूना और सन्नाटे से भरा मिला था ।"
+    },
+    {
+     "rom": "sham ke vakt ghar ko soona pakar usne phaansi laga kar jaan de di.",
+     "dev": "शाम के वक्त घर को सूना पाकर उसने फांसी लगा कर जान दे दी।"
+    },
+    {
+     "rom": "sara sansar ho suna he.",
+     "dev": "सारा संसार हो सूना है।"
+    },
+    {
+     "rom": "ganga ka vaksh bilakul soona tha .",
+     "dev": "गंगा का वक्ष बिलकुल सूना था ।"
+    }
+   ]
+  },
+  "wall_s": 521
+ },
+ "data_revision": "1f391b2bca308fb01b4c409791b00194d52b6d45",
+ "selection": {
+  "v1_dev_cer": 0.083715,
+  "dev_cer_limit": 0.086226,
+  "v1_amb_dev": {
+   "sentences": 1800,
+   "unaligned": 1,
+   "occurrences": 1976,
+   "correct": 1433,
+   "errors": 543,
+   "micro": 0.7252,
+   "macro": 0.706,
+   "groups": {
+    "pita": {
+     "n": 91,
+     "correct": 71,
+     "errors": 20,
+     "acc": 0.7802,
+     "senses": {
+      "पिता": {
+       "n": 43,
+       "correct": 43,
+       "acc": 1.0,
+       "gloss": "father"
+      },
+      "पीता": {
+       "n": 48,
+       "correct": 28,
+       "acc": 0.5833,
+       "gloss": "drinks"
+      }
+     }
+    },
+    "kam": {
+     "n": 149,
+     "correct": 142,
+     "errors": 7,
+     "acc": 0.953,
+     "senses": {
+      "कम": {
+       "n": 75,
+       "correct": 70,
+       "acc": 0.9333,
+       "gloss": "less"
+      },
+      "काम": {
+       "n": 74,
+       "correct": 72,
+       "acc": 0.973,
+       "gloss": "work"
+      }
+     }
+    },
+    "hal": {
+     "n": 104,
+     "correct": 91,
+     "errors": 13,
+     "acc": 0.875,
+     "senses": {
+      "हल": {
+       "n": 50,
+       "correct": 49,
+       "acc": 0.98,
+       "gloss": "solution"
+      },
+      "हाल": {
+       "n": 54,
+       "correct": 42,
+       "acc": 0.7778,
+       "gloss": "condition"
+      }
+     }
+    },
+    "kaha": {
+     "n": 142,
+     "correct": 95,
+     "errors": 47,
+     "acc": 0.669,
+     "senses": {
+      "कहा": {
+       "n": 95,
+       "correct": 95,
+       "acc": 1.0,
+       "gloss": "said"
+      },
+      "कहाँ": {
+       "n": 47,
+       "correct": 0,
+       "acc": 0.0,
+       "gloss": "where"
+      }
+     }
+    },
+    "chita": {
+     "n": 103,
+     "correct": 52,
+     "errors": 51,
+     "acc": 0.5049,
+     "senses": {
+      "चिता": {
+       "n": 52,
+       "correct": 52,
+       "acc": 1.0,
+       "gloss": "funeral pyre"
+      },
+      "चीता": {
+       "n": 51,
+       "correct": 0,
+       "acc": 0.0,
+       "gloss": "cheetah"
+      }
+     }
+    },
+    "pila": {
+     "n": 101,
+     "correct": 85,
+     "errors": 16,
+     "acc": 0.8416,
+     "senses": {
+      "पिला": {
+       "n": 49,
+       "correct": 45,
+       "acc": 0.9184,
+       "gloss": "give to drink"
+      },
+      "पीला": {
+       "n": 52,
+       "correct": 40,
+       "acc": 0.7692,
+       "gloss": "yellow"
+      }
+     }
+    },
+    "jati": {
+     "n": 103,
+     "correct": 101,
+     "errors": 2,
+     "acc": 0.9806,
+     "senses": {
+      "जाती": {
+       "n": 64,
+       "correct": 62,
+       "acc": 0.9688,
+       "gloss": "goes"
+      },
+      "जाति": {
+       "n": 39,
+       "correct": 39,
+       "acc": 1.0,
+       "gloss": "caste"
+      }
+     }
+    },
+    "har": {
+     "n": 116,
+     "correct": 97,
+     "errors": 19,
+     "acc": 0.8362,
+     "senses": {
+      "हर": {
+       "n": 64,
+       "correct": 64,
+       "acc": 1.0,
+       "gloss": "every"
+      },
+      "हार": {
+       "n": 52,
+       "correct": 33,
+       "acc": 0.6346,
+       "gloss": "defeat"
+      }
+     }
+    },
+    "man": {
+     "n": 114,
+     "correct": 90,
+     "errors": 24,
+     "acc": 0.7895,
+     "senses": {
+      "मन": {
+       "n": 65,
+       "correct": 62,
+       "acc": 0.9538,
+       "gloss": "mind"
+      },
+      "मान": {
+       "n": 49,
+       "correct": 28,
+       "acc": 0.5714,
+       "gloss": "accept"
+      }
+     }
+    },
+    "dal": {
+     "n": 102,
+     "correct": 64,
+     "errors": 38,
+     "acc": 0.6275,
+     "senses": {
+      "दल": {
+       "n": 53,
+       "correct": 52,
+       "acc": 0.9811,
+       "gloss": "party"
+      },
+      "दाल": {
+       "n": 49,
+       "correct": 12,
+       "acc": 0.2449,
+       "gloss": "lentils"
+      }
+     }
+    },
+    "mil": {
+     "n": 113,
+     "correct": 108,
+     "errors": 5,
+     "acc": 0.9558,
+     "senses": {
+      "मिल": {
+       "n": 60,
+       "correct": 60,
+       "acc": 1.0,
+       "gloss": "meet"
+      },
+      "मील": {
+       "n": 53,
+       "correct": 48,
+       "acc": 0.9057,
+       "gloss": "mile"
+      }
+     }
+    },
+    "kala": {
+     "n": 110,
+     "correct": 53,
+     "errors": 57,
+     "acc": 0.4818,
+     "senses": {
+      "कला": {
+       "n": 50,
+       "correct": 50,
+       "acc": 1.0,
+       "gloss": "art"
+      },
+      "काला": {
+       "n": 60,
+       "correct": 3,
+       "acc": 0.05,
+       "gloss": "black"
+      }
+     }
+    },
+    "rakh": {
+     "n": 104,
+     "correct": 54,
+     "errors": 50,
+     "acc": 0.5192,
+     "senses": {
+      "रख": {
+       "n": 54,
+       "correct": 54,
+       "acc": 1.0,
+       "gloss": "put"
+      },
+      "राख": {
+       "n": 50,
+       "correct": 0,
+       "acc": 0.0,
+       "gloss": "ash"
+      }
+     }
+    },
+    "suna": {
+     "n": 102,
+     "correct": 53,
+     "errors": 49,
+     "acc": 0.5196,
+     "senses": {
+      "सुना": {
+       "n": 53,
+       "correct": 53,
+       "acc": 1.0,
+       "gloss": "heard"
+      },
+      "सूना": {
+       "n": 49,
+       "correct": 0,
+       "acc": 0.0,
+       "gloss": "empty"
+      }
+     }
+    },
+    "chor": {
+     "n": 104,
+     "correct": 50,
+     "errors": 54,
+     "acc": 0.4808,
+     "senses": {
+      "चोर": {
+       "n": 50,
+       "correct": 50,
+       "acc": 1.0,
+       "gloss": "thief"
+      },
+      "छोड़": {
+       "n": 54,
+       "correct": 0,
+       "acc": 0.0,
+       "gloss": "leave"
+      }
+     }
+    },
+    "dar": {
+     "n": 101,
+     "correct": 59,
+     "errors": 42,
+     "acc": 0.5842,
+     "senses": {
+      "डर": {
+       "n": 52,
+       "correct": 10,
+       "acc": 0.1923,
+       "gloss": "fear"
+      },
+      "दर": {
+       "n": 49,
+       "correct": 49,
+       "acc": 1.0,
+       "gloss": "rate"
+      }
+     }
+    },
+    "jal": {
+     "n": 116,
+     "correct": 68,
+     "errors": 48,
+     "acc": 0.5862,
+     "senses": {
+      "जल": {
+       "n": 68,
+       "correct": 68,
+       "acc": 1.0,
+       "gloss": "water"
+      },
+      "जाल": {
+       "n": 48,
+       "correct": 0,
+       "acc": 0.0,
+       "gloss": "net"
+      }
+     }
+    },
+    "chuna": {
+     "n": 101,
+     "correct": 100,
+     "errors": 1,
+     "acc": 0.9901,
+     "senses": {
+      "चुना": {
+       "n": 52,
+       "correct": 52,
+       "acc": 1.0,
+       "gloss": "chose"
+      },
+      "चूना": {
+       "n": 49,
+       "correct": 48,
+       "acc": 0.9796,
+       "gloss": "lime"
+      }
+     }
+    }
+   }
+  },
+  "candidates": [
+   {
+    "run": "amb_5e-5",
+    "lr": 5e-05,
+    "step": 6079,
+    "dev_cer": 0.080716,
+    "dev_wer": 0.206471,
+    "val_syn_loss": 0.125968,
+    "dev_cer_by_step": {
+     "0": 0.083715,
+     "2000": 0.085526,
+     "4000": 0.084479,
+     "6000": 0.080858,
+     "6079": 0.080716
+    },
+    "amb_dev_macro": 0.9407,
+    "amb_dev_micro": 0.9433,
+    "amb_dev": {
+     "sentences": 1800,
+     "unaligned": 1,
+     "occurrences": 1976,
+     "correct": 1864,
+     "errors": 112,
+     "micro": 0.9433,
+     "macro": 0.9407,
+     "groups": {
+      "pita": {
+       "n": 91,
+       "correct": 86,
+       "errors": 5,
+       "acc": 0.9451,
+       "senses": {
+        "पिता": {
+         "n": 43,
+         "correct": 42,
+         "acc": 0.9767,
+         "gloss": "father"
+        },
+        "पीता": {
+         "n": 48,
+         "correct": 44,
+         "acc": 0.9167,
+         "gloss": "drinks"
+        }
+       }
+      },
+      "kam": {
+       "n": 149,
+       "correct": 143,
+       "errors": 6,
+       "acc": 0.9597,
+       "senses": {
+        "कम": {
+         "n": 75,
+         "correct": 72,
+         "acc": 0.96,
+         "gloss": "less"
+        },
+        "काम": {
+         "n": 74,
+         "correct": 71,
+         "acc": 0.9595,
+         "gloss": "work"
+        }
+       }
+      },
+      "hal": {
+       "n": 104,
+       "correct": 101,
+       "errors": 3,
+       "acc": 0.9712,
+       "senses": {
+        "हल": {
+         "n": 50,
+         "correct": 48,
+         "acc": 0.96,
+         "gloss": "solution"
+        },
+        "हाल": {
+         "n": 54,
+         "correct": 53,
+         "acc": 0.9815,
+         "gloss": "condition"
+        }
+       }
+      },
+      "kaha": {
+       "n": 142,
+       "correct": 137,
+       "errors": 5,
+       "acc": 0.9648,
+       "senses": {
+        "कहा": {
+         "n": 95,
+         "correct": 94,
+         "acc": 0.9895,
+         "gloss": "said"
+        },
+        "कहाँ": {
+         "n": 47,
+         "correct": 43,
+         "acc": 0.9149,
+         "gloss": "where"
+        }
+       }
+      },
+      "chita": {
+       "n": 103,
+       "correct": 86,
+       "errors": 17,
+       "acc": 0.835,
+       "senses": {
+        "चिता": {
+         "n": 52,
+         "correct": 47,
+         "acc": 0.9038,
+         "gloss": "funeral pyre"
+        },
+        "चीता": {
+         "n": 51,
+         "correct": 39,
+         "acc": 0.7647,
+         "gloss": "cheetah"
+        }
+       }
+      },
+      "pila": {
+       "n": 101,
+       "correct": 93,
+       "errors": 8,
+       "acc": 0.9208,
+       "senses": {
+        "पिला": {
+         "n": 49,
+         "correct": 43,
+         "acc": 0.8776,
+         "gloss": "give to drink"
+        },
+        "पीला": {
+         "n": 52,
+         "correct": 50,
+         "acc": 0.9615,
+         "gloss": "yellow"
+        }
+       }
+      },
+      "jati": {
+       "n": 103,
+       "correct": 103,
+       "errors": 0,
+       "acc": 1.0,
+       "senses": {
+        "जाती": {
+         "n": 64,
+         "correct": 64,
+         "acc": 1.0,
+         "gloss": "goes"
+        },
+        "जाति": {
+         "n": 39,
+         "correct": 39,
+         "acc": 1.0,
+         "gloss": "caste"
+        }
+       }
+      },
+      "har": {
+       "n": 116,
+       "correct": 110,
+       "errors": 6,
+       "acc": 0.9483,
+       "senses": {
+        "हर": {
+         "n": 64,
+         "correct": 64,
+         "acc": 1.0,
+         "gloss": "every"
+        },
+        "हार": {
+         "n": 52,
+         "correct": 46,
+         "acc": 0.8846,
+         "gloss": "defeat"
+        }
+       }
+      },
+      "man": {
+       "n": 114,
+       "correct": 100,
+       "errors": 14,
+       "acc": 0.8772,
+       "senses": {
+        "मन": {
+         "n": 65,
+         "correct": 61,
+         "acc": 0.9385,
+         "gloss": "mind"
+        },
+        "मान": {
+         "n": 49,
+         "correct": 39,
+         "acc": 0.7959,
+         "gloss": "accept"
+        }
+       }
+      },
+      "dal": {
+       "n": 102,
+       "correct": 98,
+       "errors": 4,
+       "acc": 0.9608,
+       "senses": {
+        "दल": {
+         "n": 53,
+         "correct": 51,
+         "acc": 0.9623,
+         "gloss": "party"
+        },
+        "दाल": {
+         "n": 49,
+         "correct": 47,
+         "acc": 0.9592,
+         "gloss": "lentils"
+        }
+       }
+      },
+      "mil": {
+       "n": 113,
+       "correct": 111,
+       "errors": 2,
+       "acc": 0.9823,
+       "senses": {
+        "मिल": {
+         "n": 60,
+         "correct": 59,
+         "acc": 0.9833,
+         "gloss": "meet"
+        },
+        "मील": {
+         "n": 53,
+         "correct": 52,
+         "acc": 0.9811,
+         "gloss": "mile"
+        }
+       }
+      },
+      "kala": {
+       "n": 110,
+       "correct": 103,
+       "errors": 7,
+       "acc": 0.9364,
+       "senses": {
+        "कला": {
+         "n": 50,
+         "correct": 47,
+         "acc": 0.94,
+         "gloss": "art"
+        },
+        "काला": {
+         "n": 60,
+         "correct": 56,
+         "acc": 0.9333,
+         "gloss": "black"
+        }
+       }
+      },
+      "rakh": {
+       "n": 104,
+       "correct": 99,
+       "errors": 5,
+       "acc": 0.9519,
+       "senses": {
+        "रख": {
+         "n": 54,
+         "correct": 49,
+         "acc": 0.9074,
+         "gloss": "put"
+        },
+        "राख": {
+         "n": 50,
+         "correct": 50,
+         "acc": 1.0,
+         "gloss": "ash"
+        }
+       }
+      },
+      "suna": {
+       "n": 102,
+       "correct": 92,
+       "errors": 10,
+       "acc": 0.902,
+       "senses": {
+        "सुना": {
+         "n": 53,
+         "correct": 52,
+         "acc": 0.9811,
+         "gloss": "heard"
+        },
+        "सूना": {
+         "n": 49,
+         "correct": 40,
+         "acc": 0.8163,
+         "gloss": "empty"
+        }
+       }
+      },
+      "chor": {
+       "n": 104,
+       "correct": 99,
+       "errors": 5,
+       "acc": 0.9519,
+       "senses": {
+        "चोर": {
+         "n": 50,
+         "correct": 49,
+         "acc": 0.98,
+         "gloss": "thief"
+        },
+        "छोड़": {
+         "n": 54,
+         "correct": 50,
+         "acc": 0.9259,
+         "gloss": "leave"
+        }
+       }
+      },
+      "dar": {
+       "n": 101,
+       "correct": 98,
+       "errors": 3,
+       "acc": 0.9703,
+       "senses": {
+        "डर": {
+         "n": 52,
+         "correct": 51,
+         "acc": 0.9808,
+         "gloss": "fear"
+        },
+        "दर": {
+         "n": 49,
+         "correct": 47,
+         "acc": 0.9592,
+         "gloss": "rate"
+        }
+       }
+      },
+      "jal": {
+       "n": 116,
+       "correct": 104,
+       "errors": 12,
+       "acc": 0.8966,
+       "senses": {
+        "जल": {
+         "n": 68,
+         "correct": 65,
+         "acc": 0.9559,
+         "gloss": "water"
+        },
+        "जाल": {
+         "n": 48,
+         "correct": 39,
+         "acc": 0.8125,
+         "gloss": "net"
+        }
+       }
+      },
+      "chuna": {
+       "n": 101,
+       "correct": 101,
+       "errors": 0,
+       "acc": 1.0,
+       "senses": {
+        "चुना": {
+         "n": 52,
+         "correct": 52,
+         "acc": 1.0,
+         "gloss": "chose"
+        },
+        "चूना": {
+         "n": 49,
+         "correct": 49,
+         "acc": 1.0,
+         "gloss": "lime"
+        }
+       }
+      }
+     }
+    },
+    "eligible": true
+   },
+   {
+    "run": "amb_1e-4",
+    "lr": 0.0001,
+    "step": 6079,
+    "dev_cer": 0.074464,
+    "dev_wer": 0.200301,
+    "val_syn_loss": 0.125542,
+    "dev_cer_by_step": {
+     "2000": 0.080745,
+     "4000": 0.081197,
+     "6000": 0.075567,
+     "6079": 0.074464
+    },
+    "amb_dev_macro": 0.9467,
+    "amb_dev_micro": 0.9494,
+    "amb_dev": {
+     "sentences": 1800,
+     "unaligned": 1,
+     "occurrences": 1976,
+     "correct": 1876,
+     "errors": 100,
+     "micro": 0.9494,
+     "macro": 0.9467,
+     "groups": {
+      "pita": {
+       "n": 91,
+       "correct": 86,
+       "errors": 5,
+       "acc": 0.9451,
+       "senses": {
+        "पिता": {
+         "n": 43,
+         "correct": 42,
+         "acc": 0.9767,
+         "gloss": "father"
+        },
+        "पीता": {
+         "n": 48,
+         "correct": 44,
+         "acc": 0.9167,
+         "gloss": "drinks"
+        }
+       }
+      },
+      "kam": {
+       "n": 149,
+       "correct": 144,
+       "errors": 5,
+       "acc": 0.9664,
+       "senses": {
+        "कम": {
+         "n": 75,
+         "correct": 72,
+         "acc": 0.96,
+         "gloss": "less"
+        },
+        "काम": {
+         "n": 74,
+         "correct": 72,
+         "acc": 0.973,
+         "gloss": "work"
+        }
+       }
+      },
+      "hal": {
+       "n": 104,
+       "correct": 104,
+       "errors": 0,
+       "acc": 1.0,
+       "senses": {
+        "हल": {
+         "n": 50,
+         "correct": 50,
+         "acc": 1.0,
+         "gloss": "solution"
+        },
+        "हाल": {
+         "n": 54,
+         "correct": 54,
+         "acc": 1.0,
+         "gloss": "condition"
+        }
+       }
+      },
+      "kaha": {
+       "n": 142,
+       "correct": 136,
+       "errors": 6,
+       "acc": 0.9577,
+       "senses": {
+        "कहा": {
+         "n": 95,
+         "correct": 94,
+         "acc": 0.9895,
+         "gloss": "said"
+        },
+        "कहाँ": {
+         "n": 47,
+         "correct": 42,
+         "acc": 0.8936,
+         "gloss": "where"
+        }
+       }
+      },
+      "chita": {
+       "n": 103,
+       "correct": 87,
+       "errors": 16,
+       "acc": 0.8447,
+       "senses": {
+        "चिता": {
+         "n": 52,
+         "correct": 49,
+         "acc": 0.9423,
+         "gloss": "funeral pyre"
+        },
+        "चीता": {
+         "n": 51,
+         "correct": 38,
+         "acc": 0.7451,
+         "gloss": "cheetah"
+        }
+       }
+      },
+      "pila": {
+       "n": 101,
+       "correct": 97,
+       "errors": 4,
+       "acc": 0.9604,
+       "senses": {
+        "पिला": {
+         "n": 49,
+         "correct": 47,
+         "acc": 0.9592,
+         "gloss": "give to drink"
+        },
+        "पीला": {
+         "n": 52,
+         "correct": 50,
+         "acc": 0.9615,
+         "gloss": "yellow"
+        }
+       }
+      },
+      "jati": {
+       "n": 103,
+       "correct": 102,
+       "errors": 1,
+       "acc": 0.9903,
+       "senses": {
+        "जाती": {
+         "n": 64,
+         "correct": 64,
+         "acc": 1.0,
+         "gloss": "goes"
+        },
+        "जाति": {
+         "n": 39,
+         "correct": 38,
+         "acc": 0.9744,
+         "gloss": "caste"
+        }
+       }
+      },
+      "har": {
+       "n": 116,
+       "correct": 113,
+       "errors": 3,
+       "acc": 0.9741,
+       "senses": {
+        "हर": {
+         "n": 64,
+         "correct": 64,
+         "acc": 1.0,
+         "gloss": "every"
+        },
+        "हार": {
+         "n": 52,
+         "correct": 49,
+         "acc": 0.9423,
+         "gloss": "defeat"
+        }
+       }
+      },
+      "man": {
+       "n": 114,
+       "correct": 100,
+       "errors": 14,
+       "acc": 0.8772,
+       "senses": {
+        "मन": {
+         "n": 65,
+         "correct": 61,
+         "acc": 0.9385,
+         "gloss": "mind"
+        },
+        "मान": {
+         "n": 49,
+         "correct": 39,
+         "acc": 0.7959,
+         "gloss": "accept"
+        }
+       }
+      },
+      "dal": {
+       "n": 102,
+       "correct": 98,
+       "errors": 4,
+       "acc": 0.9608,
+       "senses": {
+        "दल": {
+         "n": 53,
+         "correct": 51,
+         "acc": 0.9623,
+         "gloss": "party"
+        },
+        "दाल": {
+         "n": 49,
+         "correct": 47,
+         "acc": 0.9592,
+         "gloss": "lentils"
+        }
+       }
+      },
+      "mil": {
+       "n": 113,
+       "correct": 112,
+       "errors": 1,
+       "acc": 0.9912,
+       "senses": {
+        "मिल": {
+         "n": 60,
+         "correct": 59,
+         "acc": 0.9833,
+         "gloss": "meet"
+        },
+        "मील": {
+         "n": 53,
+         "correct": 53,
+         "acc": 1.0,
+         "gloss": "mile"
+        }
+       }
+      },
+      "kala": {
+       "n": 110,
+       "correct": 103,
+       "errors": 7,
+       "acc": 0.9364,
+       "senses": {
+        "कला": {
+         "n": 50,
+         "correct": 47,
+         "acc": 0.94,
+         "gloss": "art"
+        },
+        "काला": {
+         "n": 60,
+         "correct": 56,
+         "acc": 0.9333,
+         "gloss": "black"
+        }
+       }
+      },
+      "rakh": {
+       "n": 104,
+       "correct": 100,
+       "errors": 4,
+       "acc": 0.9615,
+       "senses": {
+        "रख": {
+         "n": 54,
+         "correct": 50,
+         "acc": 0.9259,
+         "gloss": "put"
+        },
+        "राख": {
+         "n": 50,
+         "correct": 50,
+         "acc": 1.0,
+         "gloss": "ash"
+        }
+       }
+      },
+      "suna": {
+       "n": 102,
+       "correct": 92,
+       "errors": 10,
+       "acc": 0.902,
+       "senses": {
+        "सुना": {
+         "n": 53,
+         "correct": 52,
+         "acc": 0.9811,
+         "gloss": "heard"
+        },
+        "सूना": {
+         "n": 49,
+         "correct": 40,
+         "acc": 0.8163,
+         "gloss": "empty"
+        }
+       }
+      },
+      "chor": {
+       "n": 104,
+       "correct": 99,
+       "errors": 5,
+       "acc": 0.9519,
+       "senses": {
+        "चोर": {
+         "n": 50,
+         "correct": 49,
+         "acc": 0.98,
+         "gloss": "thief"
+        },
+        "छोड़": {
+         "n": 54,
+         "correct": 50,
+         "acc": 0.9259,
+         "gloss": "leave"
+        }
+       }
+      },
+      "dar": {
+       "n": 101,
+       "correct": 98,
+       "errors": 3,
+       "acc": 0.9703,
+       "senses": {
+        "डर": {
+         "n": 52,
+         "correct": 51,
+         "acc": 0.9808,
+         "gloss": "fear"
+        },
+        "दर": {
+         "n": 49,
+         "correct": 47,
+         "acc": 0.9592,
+         "gloss": "rate"
+        }
+       }
+      },
+      "jal": {
+       "n": 116,
+       "correct": 105,
+       "errors": 11,
+       "acc": 0.9052,
+       "senses": {
+        "जल": {
+         "n": 68,
+         "correct": 66,
+         "acc": 0.9706,
+         "gloss": "water"
+        },
+        "जाल": {
+         "n": 48,
+         "correct": 39,
+         "acc": 0.8125,
+         "gloss": "net"
+        }
+       }
+      },
+      "chuna": {
+       "n": 101,
+       "correct": 100,
+       "errors": 1,
+       "acc": 0.9901,
+       "senses": {
+        "चुना": {
+         "n": 52,
+         "correct": 51,
+         "acc": 0.9808,
+         "gloss": "chose"
+        },
+        "चूना": {
+         "n": 49,
+         "correct": 49,
+         "acc": 1.0,
+         "gloss": "lime"
+        }
+       }
+      }
+     }
+    },
+    "eligible": true
+   },
+   {
+    "run": "amb_2e-4",
+    "lr": 0.0002,
+    "step": 6079,
+    "dev_cer": 0.079104,
+    "dev_wer": 0.204214,
+    "val_syn_loss": 0.12867,
+    "dev_cer_by_step": {
+     "2000": 0.091213,
+     "4000": 0.081339,
+     "6000": 0.085781,
+     "6079": 0.079104
+    },
+    "amb_dev_macro": 0.9461,
+    "amb_dev_micro": 0.9484,
+    "amb_dev": {
+     "sentences": 1800,
+     "unaligned": 1,
+     "occurrences": 1976,
+     "correct": 1874,
+     "errors": 102,
+     "micro": 0.9484,
+     "macro": 0.9461,
+     "groups": {
+      "pita": {
+       "n": 91,
+       "correct": 87,
+       "errors": 4,
+       "acc": 0.956,
+       "senses": {
+        "पिता": {
+         "n": 43,
+         "correct": 42,
+         "acc": 0.9767,
+         "gloss": "father"
+        },
+        "पीता": {
+         "n": 48,
+         "correct": 45,
+         "acc": 0.9375,
+         "gloss": "drinks"
+        }
+       }
+      },
+      "kam": {
+       "n": 149,
+       "correct": 143,
+       "errors": 6,
+       "acc": 0.9597,
+       "senses": {
+        "कम": {
+         "n": 75,
+         "correct": 71,
+         "acc": 0.9467,
+         "gloss": "less"
+        },
+        "काम": {
+         "n": 74,
+         "correct": 72,
+         "acc": 0.973,
+         "gloss": "work"
+        }
+       }
+      },
+      "hal": {
+       "n": 104,
+       "correct": 103,
+       "errors": 1,
+       "acc": 0.9904,
+       "senses": {
+        "हल": {
+         "n": 50,
+         "correct": 50,
+         "acc": 1.0,
+         "gloss": "solution"
+        },
+        "हाल": {
+         "n": 54,
+         "correct": 53,
+         "acc": 0.9815,
+         "gloss": "condition"
+        }
+       }
+      },
+      "kaha": {
+       "n": 142,
+       "correct": 135,
+       "errors": 7,
+       "acc": 0.9507,
+       "senses": {
+        "कहा": {
+         "n": 95,
+         "correct": 93,
+         "acc": 0.9789,
+         "gloss": "said"
+        },
+        "कहाँ": {
+         "n": 47,
+         "correct": 42,
+         "acc": 0.8936,
+         "gloss": "where"
+        }
+       }
+      },
+      "chita": {
+       "n": 103,
+       "correct": 89,
+       "errors": 14,
+       "acc": 0.8641,
+       "senses": {
+        "चिता": {
+         "n": 52,
+         "correct": 50,
+         "acc": 0.9615,
+         "gloss": "funeral pyre"
+        },
+        "चीता": {
+         "n": 51,
+         "correct": 39,
+         "acc": 0.7647,
+         "gloss": "cheetah"
+        }
+       }
+      },
+      "pila": {
+       "n": 101,
+       "correct": 98,
+       "errors": 3,
+       "acc": 0.9703,
+       "senses": {
+        "पिला": {
+         "n": 49,
+         "correct": 48,
+         "acc": 0.9796,
+         "gloss": "give to drink"
+        },
+        "पीला": {
+         "n": 52,
+         "correct": 50,
+         "acc": 0.9615,
+         "gloss": "yellow"
+        }
+       }
+      },
+      "jati": {
+       "n": 103,
+       "correct": 102,
+       "errors": 1,
+       "acc": 0.9903,
+       "senses": {
+        "जाती": {
+         "n": 64,
+         "correct": 64,
+         "acc": 1.0,
+         "gloss": "goes"
+        },
+        "जाति": {
+         "n": 39,
+         "correct": 38,
+         "acc": 0.9744,
+         "gloss": "caste"
+        }
+       }
+      },
+      "har": {
+       "n": 116,
+       "correct": 111,
+       "errors": 5,
+       "acc": 0.9569,
+       "senses": {
+        "हर": {
+         "n": 64,
+         "correct": 63,
+         "acc": 0.9844,
+         "gloss": "every"
+        },
+        "हार": {
+         "n": 52,
+         "correct": 48,
+         "acc": 0.9231,
+         "gloss": "defeat"
+        }
+       }
+      },
+      "man": {
+       "n": 114,
+       "correct": 100,
+       "errors": 14,
+       "acc": 0.8772,
+       "senses": {
+        "मन": {
+         "n": 65,
+         "correct": 59,
+         "acc": 0.9077,
+         "gloss": "mind"
+        },
+        "मान": {
+         "n": 49,
+         "correct": 41,
+         "acc": 0.8367,
+         "gloss": "accept"
+        }
+       }
+      },
+      "dal": {
+       "n": 102,
+       "correct": 99,
+       "errors": 3,
+       "acc": 0.9706,
+       "senses": {
+        "दल": {
+         "n": 53,
+         "correct": 51,
+         "acc": 0.9623,
+         "gloss": "party"
+        },
+        "दाल": {
+         "n": 49,
+         "correct": 48,
+         "acc": 0.9796,
+         "gloss": "lentils"
+        }
+       }
+      },
+      "mil": {
+       "n": 113,
+       "correct": 113,
+       "errors": 0,
+       "acc": 1.0,
+       "senses": {
+        "मिल": {
+         "n": 60,
+         "correct": 60,
+         "acc": 1.0,
+         "gloss": "meet"
+        },
+        "मील": {
+         "n": 53,
+         "correct": 53,
+         "acc": 1.0,
+         "gloss": "mile"
+        }
+       }
+      },
+      "kala": {
+       "n": 110,
+       "correct": 104,
+       "errors": 6,
+       "acc": 0.9455,
+       "senses": {
+        "कला": {
+         "n": 50,
+         "correct": 48,
+         "acc": 0.96,
+         "gloss": "art"
+        },
+        "काला": {
+         "n": 60,
+         "correct": 56,
+         "acc": 0.9333,
+         "gloss": "black"
+        }
+       }
+      },
+      "rakh": {
+       "n": 104,
+       "correct": 100,
+       "errors": 4,
+       "acc": 0.9615,
+       "senses": {
+        "रख": {
+         "n": 54,
+         "correct": 50,
+         "acc": 0.9259,
+         "gloss": "put"
+        },
+        "राख": {
+         "n": 50,
+         "correct": 50,
+         "acc": 1.0,
+         "gloss": "ash"
+        }
+       }
+      },
+      "suna": {
+       "n": 102,
+       "correct": 89,
+       "errors": 13,
+       "acc": 0.8725,
+       "senses": {
+        "सुना": {
+         "n": 53,
+         "correct": 51,
+         "acc": 0.9623,
+         "gloss": "heard"
+        },
+        "सूना": {
+         "n": 49,
+         "correct": 38,
+         "acc": 0.7755,
+         "gloss": "empty"
+        }
+       }
+      },
+      "chor": {
+       "n": 104,
+       "correct": 100,
+       "errors": 4,
+       "acc": 0.9615,
+       "senses": {
+        "चोर": {
+         "n": 50,
+         "correct": 49,
+         "acc": 0.98,
+         "gloss": "thief"
+        },
+        "छोड़": {
+         "n": 54,
+         "correct": 51,
+         "acc": 0.9444,
+         "gloss": "leave"
+        }
+       }
+      },
+      "dar": {
+       "n": 101,
+       "correct": 97,
+       "errors": 4,
+       "acc": 0.9604,
+       "senses": {
+        "डर": {
+         "n": 52,
+         "correct": 52,
+         "acc": 1.0,
+         "gloss": "fear"
+        },
+        "दर": {
+         "n": 49,
+         "correct": 45,
+         "acc": 0.9184,
+         "gloss": "rate"
+        }
+       }
+      },
+      "jal": {
+       "n": 116,
+       "correct": 104,
+       "errors": 12,
+       "acc": 0.8966,
+       "senses": {
+        "जल": {
+         "n": 68,
+         "correct": 67,
+         "acc": 0.9853,
+         "gloss": "water"
+        },
+        "जाल": {
+         "n": 48,
+         "correct": 37,
+         "acc": 0.7708,
+         "gloss": "net"
+        }
+       }
+      },
+      "chuna": {
+       "n": 101,
+       "correct": 100,
+       "errors": 1,
+       "acc": 0.9901,
+       "senses": {
+        "चुना": {
+         "n": 52,
+         "correct": 51,
+         "acc": 0.9808,
+         "gloss": "chose"
+        },
+        "चूना": {
+         "n": 49,
+         "correct": 49,
+         "acc": 1.0,
+         "gloss": "lime"
+        }
+       }
+      }
+     }
+    },
+    "eligible": true
+   }
+  ],
+  "rule": {
+   "max_dev_cer_rel_increase": 0.03,
+   "objective": "amb_dev macro accuracy over the senses of `groups`; ties go to the lower dev CER"
+  },
+  "pick": "amb_1e-4"
+ },
+ "pick": "amb_1e-4",
+ "test": {
+  "v1": {
+   "test_real": {
+    "all": {
+     "raw": {
+      "n": 5000,
+      "cer": 0.05964,
+      "wer": 0.17071,
+      "exact_match": 0.1522,
+      "cer_ci95": [
+       0.05792,
+       0.06149
+      ],
+      "wer_ci95": [
+       0.16665,
+       0.17489
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "n": 5000,
+      "cer": 0.05799,
+      "wer": 0.16351,
+      "exact_match": 0.17,
+      "cer_ci95": [
+       0.05626,
+       0.05986
+      ],
+      "wer_ci95": [
+       0.15943,
+       0.16773
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    },
+    "clean": {
+     "raw": {
+      "n": 1247,
+      "cer": 0.06404,
+      "wer": 0.19109,
+      "exact_match": 0.14034,
+      "cer_ci95": [
+       0.06014,
+       0.06796
+      ],
+      "wer_ci95": [
+       0.18163,
+       0.20102
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "n": 1247,
+      "cer": 0.06194,
+      "wer": 0.18233,
+      "exact_match": 0.15718,
+      "cer_ci95": [
+       0.05798,
+       0.0659
+      ],
+      "wer_ci95": [
+       0.17296,
+       0.19198
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    }
+   },
+   "test_chat": {
+    "all": {
+     "raw": {
+      "n": 180,
+      "cer": 0.07591,
+      "wer": 0.23163,
+      "exact_match": 0.18333,
+      "cer_ci95": [
+       0.06384,
+       0.09023
+      ],
+      "wer_ci95": [
+       0.20426,
+       0.26328
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "n": 180,
+      "cer": 0.04045,
+      "wer": 0.10913,
+      "exact_match": 0.58889,
+      "cer_ci95": [
+       0.02919,
+       0.05489
+      ],
+      "wer_ci95": [
+       0.08333,
+       0.14091
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    }
+   }
+  },
+  "v2": {
+   "test_real": {
+    "all": {
+     "raw": {
+      "n": 5000,
+      "cer": 0.05744,
+      "wer": 0.16583,
+      "exact_match": 0.1538,
+      "cer_ci95": [
+       0.05582,
+       0.05906
+      ],
+      "wer_ci95": [
+       0.16207,
+       0.16983
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "n": 5000,
+      "cer": 0.05559,
+      "wer": 0.15806,
+      "exact_match": 0.1748,
+      "cer_ci95": [
+       0.05392,
+       0.05719
+      ],
+      "wer_ci95": [
+       0.15428,
+       0.16209
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    },
+    "clean": {
+     "raw": {
+      "n": 1247,
+      "cer": 0.06145,
+      "wer": 0.18417,
+      "exact_match": 0.1235,
+      "cer_ci95": [
+       0.05824,
+       0.06456
+      ],
+      "wer_ci95": [
+       0.17641,
+       0.19248
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "n": 1247,
+      "cer": 0.05907,
+      "wer": 0.1744,
+      "exact_match": 0.14515,
+      "cer_ci95": [
+       0.05588,
+       0.06216
+      ],
+      "wer_ci95": [
+       0.16682,
+       0.18245
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    }
+   },
+   "test_chat": {
+    "all": {
+     "raw": {
+      "n": 180,
+      "cer": 0.07327,
+      "wer": 0.22717,
+      "exact_match": 0.19444,
+      "cer_ci95": [
+       0.06273,
+       0.08438
+      ],
+      "wer_ci95": [
+       0.202,
+       0.25341
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "n": 180,
+      "cer": 0.03646,
+      "wer": 0.098,
+      "exact_match": 0.60556,
+      "cer_ci95": [
+       0.02684,
+       0.04692
+      ],
+      "wer_ci95": [
+       0.07581,
+       0.12361
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    }
+   }
+  },
+  "lookup": {
+   "test_real": {
+    "all": {
+     "raw": {
+      "n": 5000,
+      "cer": 0.21215,
+      "wer": 0.23173,
+      "exact_match": 0.077,
+      "cer_ci95": [
+       0.2079,
+       0.21646
+      ],
+      "wer_ci95": [
+       0.2278,
+       0.23563
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "n": 5000,
+      "cer": 0.21273,
+      "wer": 0.22568,
+      "exact_match": 0.0826,
+      "cer_ci95": [
+       0.20838,
+       0.21705
+      ],
+      "wer_ci95": [
+       0.22163,
+       0.22961
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    },
+    "clean": {
+     "raw": {
+      "n": 1247,
+      "cer": 0.22007,
+      "wer": 0.25232,
+      "exact_match": 0.06415,
+      "cer_ci95": [
+       0.21156,
+       0.22889
+      ],
+      "wer_ci95": [
+       0.24396,
+       0.26094
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "n": 1247,
+      "cer": 0.22013,
+      "wer": 0.24508,
+      "exact_match": 0.07378,
+      "cer_ci95": [
+       0.21161,
+       0.22904
+      ],
+      "wer_ci95": [
+       0.23682,
+       0.25342
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    }
+   },
+   "test_chat": {
+    "all": {
+     "raw": {
+      "n": 180,
+      "cer": 0.12941,
+      "wer": 0.18708,
+      "exact_match": 0.31667,
+      "cer_ci95": [
+       0.10671,
+       0.1531
+      ],
+      "wer_ci95": [
+       0.16494,
+       0.21105
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "n": 180,
+      "cer": 0.12586,
+      "wer": 0.17372,
+      "exact_match": 0.35556,
+      "cer_ci95": [
+       0.10275,
+       0.14958
+      ],
+      "wer_ci95": [
+       0.15158,
+       0.1982
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    }
+   }
+  },
+  "v2_minus_v1_ci95": {
+   "test_real": {
+    "all": {
+     "raw": {
+      "cer_ci95": [
+       -0.00347,
+       -0.00095
+      ],
+      "wer_ci95": [
+       -0.00705,
+       -0.00289
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "cer_ci95": [
+       -0.00369,
+       -0.00118
+      ],
+      "wer_ci95": [
+       -0.00759,
+       -0.00349
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    },
+    "clean": {
+     "raw": {
+      "cer_ci95": [
+       -0.00542,
+       -0.00029
+      ],
+      "wer_ci95": [
+       -0.01339,
+       -0.00181
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "cer_ci95": [
+       -0.00564,
+       -0.00053
+      ],
+      "wer_ci95": [
+       -0.01437,
+       -0.00281
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    }
+   },
+   "test_chat": {
+    "all": {
+     "raw": {
+      "cer_ci95": [
+       -0.00977,
+       0.00403
+      ],
+      "wer_ci95": [
+       -0.0177,
+       0.0089
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     },
+     "normalized": {
+      "cer_ci95": [
+       -0.01051,
+       0.00211
+      ],
+      "wer_ci95": [
+       -0.02368,
+       0.00113
+      ],
+      "resamples": 2000,
+      "seed": 1337
+     }
+    }
+   }
+  }
+ },
+ "parts_n": {
+  "test_real": {
+   "all": 5000,
+   "clean": 1247
+  },
+  "test_chat": {
+   "all": 180
+  }
+ },
+ "lexicon": {
+  "pairs": 600000,
+  "aligned_pairs": 599910,
+  "roman_words": 282170,
+  "aligned_word_occurrences": 7437101
+ },
+ "step6_ambiguity_slices": {
+  "v1": {
+   "aligned_sentences": 5136,
+   "sentences": 5180,
+   "occurrences": 10436,
+   "accuracy": 0.84276
+  },
+  "v2": {
+   "aligned_sentences": 5136,
+   "sentences": 5180,
+   "occurrences": 10436,
+   "accuracy": 0.85033
+  },
+  "lookup": {
+   "aligned_sentences": 5136,
+   "sentences": 5180,
+   "occurrences": 10436,
+   "accuracy": 0.78488
+  }
+ },
+ "amb_test": {
+  "v1": {
+   "targets": {
+    "sentences": 258,
+    "unaligned": 0,
+    "occurrences": 264,
+    "correct": 175,
+    "errors": 89,
+    "micro": 0.6629,
+    "macro": 0.6576,
+    "groups": {
+     "pita": {
+      "n": 17,
+      "correct": 13,
+      "errors": 4,
+      "acc": 0.7647,
+      "senses": {
+       "पिता": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "father"
+       },
+       "पीता": {
+        "n": 9,
+        "correct": 5,
+        "acc": 0.5556,
+        "gloss": "drinks"
+       }
+      }
+     },
+     "kam": {
+      "n": 22,
+      "correct": 17,
+      "errors": 5,
+      "acc": 0.7727,
+      "senses": {
+       "कम": {
+        "n": 13,
+        "correct": 10,
+        "acc": 0.7692,
+        "gloss": "less"
+       },
+       "काम": {
+        "n": 9,
+        "correct": 7,
+        "acc": 0.7778,
+        "gloss": "work"
+       }
+      }
+     },
+     "hal": {
+      "n": 18,
+      "correct": 10,
+      "errors": 8,
+      "acc": 0.5556,
+      "senses": {
+       "हल": {
+        "n": 9,
+        "correct": 7,
+        "acc": 0.7778,
+        "gloss": "solution"
+       },
+       "हाल": {
+        "n": 9,
+        "correct": 3,
+        "acc": 0.3333,
+        "gloss": "condition"
+       }
+      }
+     },
+     "kaha": {
+      "n": 19,
+      "correct": 10,
+      "errors": 9,
+      "acc": 0.5263,
+      "senses": {
+       "कहा": {
+        "n": 10,
+        "correct": 10,
+        "acc": 1.0,
+        "gloss": "said"
+       },
+       "कहाँ": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "where"
+       }
+      }
+     },
+     "chita": {
+      "n": 18,
+      "correct": 9,
+      "errors": 9,
+      "acc": 0.5,
+      "senses": {
+       "चिता": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "funeral pyre"
+       },
+       "चीता": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "cheetah"
+       }
+      }
+     },
+     "pila": {
+      "n": 12,
+      "correct": 8,
+      "errors": 4,
+      "acc": 0.6667,
+      "senses": {
+       "पिला": {
+        "n": 6,
+        "correct": 4,
+        "acc": 0.6667,
+        "gloss": "give to drink"
+       },
+       "पीला": {
+        "n": 6,
+        "correct": 4,
+        "acc": 0.6667,
+        "gloss": "yellow"
+       }
+      }
+     },
+     "jati": {
+      "n": 12,
+      "correct": 10,
+      "errors": 2,
+      "acc": 0.8333,
+      "senses": {
+       "जाती": {
+        "n": 6,
+        "correct": 4,
+        "acc": 0.6667,
+        "gloss": "goes"
+       },
+       "जाति": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "caste"
+       }
+      }
+     },
+     "har": {
+      "n": 16,
+      "correct": 14,
+      "errors": 2,
+      "acc": 0.875,
+      "senses": {
+       "हर": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "every"
+       },
+       "हार": {
+        "n": 8,
+        "correct": 6,
+        "acc": 0.75,
+        "gloss": "defeat"
+       }
+      }
+     },
+     "man": {
+      "n": 12,
+      "correct": 11,
+      "errors": 1,
+      "acc": 0.9167,
+      "senses": {
+       "मन": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mind"
+       },
+       "मान": {
+        "n": 6,
+        "correct": 5,
+        "acc": 0.8333,
+        "gloss": "accept"
+       }
+      }
+     },
+     "dal": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "दल": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "party"
+       },
+       "दाल": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "lentils"
+       }
+      }
+     },
+     "mil": {
+      "n": 14,
+      "correct": 13,
+      "errors": 1,
+      "acc": 0.9286,
+      "senses": {
+       "मिल": {
+        "n": 8,
+        "correct": 7,
+        "acc": 0.875,
+        "gloss": "meet"
+       },
+       "मील": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mile"
+       }
+      }
+     },
+     "kala": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "कला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "art"
+       },
+       "काला": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "black"
+       }
+      }
+     },
+     "rakh": {
+      "n": 13,
+      "correct": 6,
+      "errors": 7,
+      "acc": 0.4615,
+      "senses": {
+       "रख": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "put"
+       },
+       "राख": {
+        "n": 7,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "ash"
+       }
+      }
+     },
+     "suna": {
+      "n": 13,
+      "correct": 6,
+      "errors": 7,
+      "acc": 0.4615,
+      "senses": {
+       "सुना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "heard"
+       },
+       "सूना": {
+        "n": 7,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "empty"
+       }
+      }
+     },
+     "chor": {
+      "n": 13,
+      "correct": 7,
+      "errors": 6,
+      "acc": 0.5385,
+      "senses": {
+       "चोर": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "thief"
+       },
+       "छोड़": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "leave"
+       }
+      }
+     },
+     "dar": {
+      "n": 12,
+      "correct": 7,
+      "errors": 5,
+      "acc": 0.5833,
+      "senses": {
+       "डर": {
+        "n": 6,
+        "correct": 1,
+        "acc": 0.1667,
+        "gloss": "fear"
+       },
+       "दर": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "rate"
+       }
+      }
+     },
+     "jal": {
+      "n": 17,
+      "correct": 11,
+      "errors": 6,
+      "acc": 0.6471,
+      "senses": {
+       "जल": {
+        "n": 11,
+        "correct": 11,
+        "acc": 1.0,
+        "gloss": "water"
+       },
+       "जाल": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "net"
+       }
+      }
+     },
+     "chuna": {
+      "n": 12,
+      "correct": 11,
+      "errors": 1,
+      "acc": 0.9167,
+      "senses": {
+       "चुना": {
+        "n": 6,
+        "correct": 5,
+        "acc": 0.8333,
+        "gloss": "chose"
+       },
+       "चूना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "lime"
+       }
+      }
+     }
+    }
+   },
+   "kept_targets": {
+    "sentences": 258,
+    "unaligned": 0,
+    "occurrences": 264,
+    "correct": 175,
+    "errors": 89,
+    "micro": 0.6629,
+    "macro": 0.6576,
+    "groups": {
+     "pita": {
+      "n": 17,
+      "correct": 13,
+      "errors": 4,
+      "acc": 0.7647,
+      "senses": {
+       "पिता": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "father"
+       },
+       "पीता": {
+        "n": 9,
+        "correct": 5,
+        "acc": 0.5556,
+        "gloss": "drinks"
+       }
+      }
+     },
+     "kam": {
+      "n": 22,
+      "correct": 17,
+      "errors": 5,
+      "acc": 0.7727,
+      "senses": {
+       "कम": {
+        "n": 13,
+        "correct": 10,
+        "acc": 0.7692,
+        "gloss": "less"
+       },
+       "काम": {
+        "n": 9,
+        "correct": 7,
+        "acc": 0.7778,
+        "gloss": "work"
+       }
+      }
+     },
+     "hal": {
+      "n": 18,
+      "correct": 10,
+      "errors": 8,
+      "acc": 0.5556,
+      "senses": {
+       "हल": {
+        "n": 9,
+        "correct": 7,
+        "acc": 0.7778,
+        "gloss": "solution"
+       },
+       "हाल": {
+        "n": 9,
+        "correct": 3,
+        "acc": 0.3333,
+        "gloss": "condition"
+       }
+      }
+     },
+     "kaha": {
+      "n": 19,
+      "correct": 10,
+      "errors": 9,
+      "acc": 0.5263,
+      "senses": {
+       "कहा": {
+        "n": 10,
+        "correct": 10,
+        "acc": 1.0,
+        "gloss": "said"
+       },
+       "कहाँ": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "where"
+       }
+      }
+     },
+     "chita": {
+      "n": 18,
+      "correct": 9,
+      "errors": 9,
+      "acc": 0.5,
+      "senses": {
+       "चिता": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "funeral pyre"
+       },
+       "चीता": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "cheetah"
+       }
+      }
+     },
+     "pila": {
+      "n": 12,
+      "correct": 8,
+      "errors": 4,
+      "acc": 0.6667,
+      "senses": {
+       "पिला": {
+        "n": 6,
+        "correct": 4,
+        "acc": 0.6667,
+        "gloss": "give to drink"
+       },
+       "पीला": {
+        "n": 6,
+        "correct": 4,
+        "acc": 0.6667,
+        "gloss": "yellow"
+       }
+      }
+     },
+     "jati": {
+      "n": 12,
+      "correct": 10,
+      "errors": 2,
+      "acc": 0.8333,
+      "senses": {
+       "जाती": {
+        "n": 6,
+        "correct": 4,
+        "acc": 0.6667,
+        "gloss": "goes"
+       },
+       "जाति": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "caste"
+       }
+      }
+     },
+     "har": {
+      "n": 16,
+      "correct": 14,
+      "errors": 2,
+      "acc": 0.875,
+      "senses": {
+       "हर": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "every"
+       },
+       "हार": {
+        "n": 8,
+        "correct": 6,
+        "acc": 0.75,
+        "gloss": "defeat"
+       }
+      }
+     },
+     "man": {
+      "n": 12,
+      "correct": 11,
+      "errors": 1,
+      "acc": 0.9167,
+      "senses": {
+       "मन": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mind"
+       },
+       "मान": {
+        "n": 6,
+        "correct": 5,
+        "acc": 0.8333,
+        "gloss": "accept"
+       }
+      }
+     },
+     "dal": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "दल": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "party"
+       },
+       "दाल": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "lentils"
+       }
+      }
+     },
+     "mil": {
+      "n": 14,
+      "correct": 13,
+      "errors": 1,
+      "acc": 0.9286,
+      "senses": {
+       "मिल": {
+        "n": 8,
+        "correct": 7,
+        "acc": 0.875,
+        "gloss": "meet"
+       },
+       "मील": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mile"
+       }
+      }
+     },
+     "kala": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "कला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "art"
+       },
+       "काला": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "black"
+       }
+      }
+     },
+     "rakh": {
+      "n": 13,
+      "correct": 6,
+      "errors": 7,
+      "acc": 0.4615,
+      "senses": {
+       "रख": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "put"
+       },
+       "राख": {
+        "n": 7,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "ash"
+       }
+      }
+     },
+     "suna": {
+      "n": 13,
+      "correct": 6,
+      "errors": 7,
+      "acc": 0.4615,
+      "senses": {
+       "सुना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "heard"
+       },
+       "सूना": {
+        "n": 7,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "empty"
+       }
+      }
+     },
+     "chor": {
+      "n": 13,
+      "correct": 7,
+      "errors": 6,
+      "acc": 0.5385,
+      "senses": {
+       "चोर": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "thief"
+       },
+       "छोड़": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "leave"
+       }
+      }
+     },
+     "dar": {
+      "n": 12,
+      "correct": 7,
+      "errors": 5,
+      "acc": 0.5833,
+      "senses": {
+       "डर": {
+        "n": 6,
+        "correct": 1,
+        "acc": 0.1667,
+        "gloss": "fear"
+       },
+       "दर": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "rate"
+       }
+      }
+     },
+     "jal": {
+      "n": 17,
+      "correct": 11,
+      "errors": 6,
+      "acc": 0.6471,
+      "senses": {
+       "जल": {
+        "n": 11,
+        "correct": 11,
+        "acc": 1.0,
+        "gloss": "water"
+       },
+       "जाल": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "net"
+       }
+      }
+     },
+     "chuna": {
+      "n": 12,
+      "correct": 11,
+      "errors": 1,
+      "acc": 0.9167,
+      "senses": {
+       "चुना": {
+        "n": 6,
+        "correct": 5,
+        "acc": 0.8333,
+        "gloss": "chose"
+       },
+       "चूना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "lime"
+       }
+      }
+     }
+    }
+   },
+   "regression": {
+    "sentences": 258,
+    "unaligned": 0,
+    "occurrences": 35,
+    "correct": 35,
+    "errors": 0,
+    "micro": 1.0,
+    "macro": 1.0,
+    "groups": {
+     "main": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "मैं": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "I"
+       },
+       "में": {
+        "n": 5,
+        "correct": 5,
+        "acc": 1.0,
+        "gloss": "in"
+       }
+      }
+     },
+     "ki": {
+      "n": 23,
+      "correct": 23,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "की": {
+        "n": 17,
+        "correct": 17,
+        "acc": 1.0,
+        "gloss": "of"
+       },
+       "कि": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "that"
+       }
+      }
+     }
+    }
+   },
+   "by_clue": {
+    "before": 0.6955,
+    "after": 0.6051
+   }
+  },
+  "v2": {
+   "targets": {
+    "sentences": 258,
+    "unaligned": 0,
+    "occurrences": 264,
+    "correct": 243,
+    "errors": 21,
+    "micro": 0.9205,
+    "macro": 0.9247,
+    "groups": {
+     "pita": {
+      "n": 17,
+      "correct": 15,
+      "errors": 2,
+      "acc": 0.8824,
+      "senses": {
+       "पिता": {
+        "n": 8,
+        "correct": 6,
+        "acc": 0.75,
+        "gloss": "father"
+       },
+       "पीता": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "drinks"
+       }
+      }
+     },
+     "kam": {
+      "n": 22,
+      "correct": 19,
+      "errors": 3,
+      "acc": 0.8636,
+      "senses": {
+       "कम": {
+        "n": 13,
+        "correct": 12,
+        "acc": 0.9231,
+        "gloss": "less"
+       },
+       "काम": {
+        "n": 9,
+        "correct": 7,
+        "acc": 0.7778,
+        "gloss": "work"
+       }
+      }
+     },
+     "hal": {
+      "n": 18,
+      "correct": 16,
+      "errors": 2,
+      "acc": 0.8889,
+      "senses": {
+       "हल": {
+        "n": 9,
+        "correct": 8,
+        "acc": 0.8889,
+        "gloss": "solution"
+       },
+       "हाल": {
+        "n": 9,
+        "correct": 8,
+        "acc": 0.8889,
+        "gloss": "condition"
+       }
+      }
+     },
+     "kaha": {
+      "n": 19,
+      "correct": 18,
+      "errors": 1,
+      "acc": 0.9474,
+      "senses": {
+       "कहा": {
+        "n": 10,
+        "correct": 9,
+        "acc": 0.9,
+        "gloss": "said"
+       },
+       "कहाँ": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "where"
+       }
+      }
+     },
+     "chita": {
+      "n": 18,
+      "correct": 17,
+      "errors": 1,
+      "acc": 0.9444,
+      "senses": {
+       "चिता": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "funeral pyre"
+       },
+       "चीता": {
+        "n": 9,
+        "correct": 8,
+        "acc": 0.8889,
+        "gloss": "cheetah"
+       }
+      }
+     },
+     "pila": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "पिला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "give to drink"
+       },
+       "पीला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "yellow"
+       }
+      }
+     },
+     "jati": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "जाती": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "goes"
+       },
+       "जाति": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "caste"
+       }
+      }
+     },
+     "har": {
+      "n": 16,
+      "correct": 14,
+      "errors": 2,
+      "acc": 0.875,
+      "senses": {
+       "हर": {
+        "n": 8,
+        "correct": 7,
+        "acc": 0.875,
+        "gloss": "every"
+       },
+       "हार": {
+        "n": 8,
+        "correct": 7,
+        "acc": 0.875,
+        "gloss": "defeat"
+       }
+      }
+     },
+     "man": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "मन": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mind"
+       },
+       "मान": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "accept"
+       }
+      }
+     },
+     "dal": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "दल": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "party"
+       },
+       "दाल": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "lentils"
+       }
+      }
+     },
+     "mil": {
+      "n": 14,
+      "correct": 13,
+      "errors": 1,
+      "acc": 0.9286,
+      "senses": {
+       "मिल": {
+        "n": 8,
+        "correct": 7,
+        "acc": 0.875,
+        "gloss": "meet"
+       },
+       "मील": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mile"
+       }
+      }
+     },
+     "kala": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "कला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "art"
+       },
+       "काला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "black"
+       }
+      }
+     },
+     "rakh": {
+      "n": 13,
+      "correct": 13,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "रख": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "put"
+       },
+       "राख": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "ash"
+       }
+      }
+     },
+     "suna": {
+      "n": 13,
+      "correct": 10,
+      "errors": 3,
+      "acc": 0.7692,
+      "senses": {
+       "सुना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "heard"
+       },
+       "सूना": {
+        "n": 7,
+        "correct": 4,
+        "acc": 0.5714,
+        "gloss": "empty"
+       }
+      }
+     },
+     "chor": {
+      "n": 13,
+      "correct": 13,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "चोर": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "thief"
+       },
+       "छोड़": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "leave"
+       }
+      }
+     },
+     "dar": {
+      "n": 12,
+      "correct": 9,
+      "errors": 3,
+      "acc": 0.75,
+      "senses": {
+       "डर": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "fear"
+       },
+       "दर": {
+        "n": 6,
+        "correct": 3,
+        "acc": 0.5,
+        "gloss": "rate"
+       }
+      }
+     },
+     "jal": {
+      "n": 17,
+      "correct": 15,
+      "errors": 2,
+      "acc": 0.8824,
+      "senses": {
+       "जल": {
+        "n": 11,
+        "correct": 10,
+        "acc": 0.9091,
+        "gloss": "water"
+       },
+       "जाल": {
+        "n": 6,
+        "correct": 5,
+        "acc": 0.8333,
+        "gloss": "net"
+       }
+      }
+     },
+     "chuna": {
+      "n": 12,
+      "correct": 11,
+      "errors": 1,
+      "acc": 0.9167,
+      "senses": {
+       "चुना": {
+        "n": 6,
+        "correct": 5,
+        "acc": 0.8333,
+        "gloss": "chose"
+       },
+       "चूना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "lime"
+       }
+      }
+     }
+    }
+   },
+   "kept_targets": {
+    "sentences": 258,
+    "unaligned": 0,
+    "occurrences": 264,
+    "correct": 243,
+    "errors": 21,
+    "micro": 0.9205,
+    "macro": 0.9247,
+    "groups": {
+     "pita": {
+      "n": 17,
+      "correct": 15,
+      "errors": 2,
+      "acc": 0.8824,
+      "senses": {
+       "पिता": {
+        "n": 8,
+        "correct": 6,
+        "acc": 0.75,
+        "gloss": "father"
+       },
+       "पीता": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "drinks"
+       }
+      }
+     },
+     "kam": {
+      "n": 22,
+      "correct": 19,
+      "errors": 3,
+      "acc": 0.8636,
+      "senses": {
+       "कम": {
+        "n": 13,
+        "correct": 12,
+        "acc": 0.9231,
+        "gloss": "less"
+       },
+       "काम": {
+        "n": 9,
+        "correct": 7,
+        "acc": 0.7778,
+        "gloss": "work"
+       }
+      }
+     },
+     "hal": {
+      "n": 18,
+      "correct": 16,
+      "errors": 2,
+      "acc": 0.8889,
+      "senses": {
+       "हल": {
+        "n": 9,
+        "correct": 8,
+        "acc": 0.8889,
+        "gloss": "solution"
+       },
+       "हाल": {
+        "n": 9,
+        "correct": 8,
+        "acc": 0.8889,
+        "gloss": "condition"
+       }
+      }
+     },
+     "kaha": {
+      "n": 19,
+      "correct": 18,
+      "errors": 1,
+      "acc": 0.9474,
+      "senses": {
+       "कहा": {
+        "n": 10,
+        "correct": 9,
+        "acc": 0.9,
+        "gloss": "said"
+       },
+       "कहाँ": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "where"
+       }
+      }
+     },
+     "chita": {
+      "n": 18,
+      "correct": 17,
+      "errors": 1,
+      "acc": 0.9444,
+      "senses": {
+       "चिता": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "funeral pyre"
+       },
+       "चीता": {
+        "n": 9,
+        "correct": 8,
+        "acc": 0.8889,
+        "gloss": "cheetah"
+       }
+      }
+     },
+     "pila": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "पिला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "give to drink"
+       },
+       "पीला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "yellow"
+       }
+      }
+     },
+     "jati": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "जाती": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "goes"
+       },
+       "जाति": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "caste"
+       }
+      }
+     },
+     "har": {
+      "n": 16,
+      "correct": 14,
+      "errors": 2,
+      "acc": 0.875,
+      "senses": {
+       "हर": {
+        "n": 8,
+        "correct": 7,
+        "acc": 0.875,
+        "gloss": "every"
+       },
+       "हार": {
+        "n": 8,
+        "correct": 7,
+        "acc": 0.875,
+        "gloss": "defeat"
+       }
+      }
+     },
+     "man": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "मन": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mind"
+       },
+       "मान": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "accept"
+       }
+      }
+     },
+     "dal": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "दल": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "party"
+       },
+       "दाल": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "lentils"
+       }
+      }
+     },
+     "mil": {
+      "n": 14,
+      "correct": 13,
+      "errors": 1,
+      "acc": 0.9286,
+      "senses": {
+       "मिल": {
+        "n": 8,
+        "correct": 7,
+        "acc": 0.875,
+        "gloss": "meet"
+       },
+       "मील": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mile"
+       }
+      }
+     },
+     "kala": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "कला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "art"
+       },
+       "काला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "black"
+       }
+      }
+     },
+     "rakh": {
+      "n": 13,
+      "correct": 13,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "रख": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "put"
+       },
+       "राख": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "ash"
+       }
+      }
+     },
+     "suna": {
+      "n": 13,
+      "correct": 10,
+      "errors": 3,
+      "acc": 0.7692,
+      "senses": {
+       "सुना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "heard"
+       },
+       "सूना": {
+        "n": 7,
+        "correct": 4,
+        "acc": 0.5714,
+        "gloss": "empty"
+       }
+      }
+     },
+     "chor": {
+      "n": 13,
+      "correct": 13,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "चोर": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "thief"
+       },
+       "छोड़": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "leave"
+       }
+      }
+     },
+     "dar": {
+      "n": 12,
+      "correct": 9,
+      "errors": 3,
+      "acc": 0.75,
+      "senses": {
+       "डर": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "fear"
+       },
+       "दर": {
+        "n": 6,
+        "correct": 3,
+        "acc": 0.5,
+        "gloss": "rate"
+       }
+      }
+     },
+     "jal": {
+      "n": 17,
+      "correct": 15,
+      "errors": 2,
+      "acc": 0.8824,
+      "senses": {
+       "जल": {
+        "n": 11,
+        "correct": 10,
+        "acc": 0.9091,
+        "gloss": "water"
+       },
+       "जाल": {
+        "n": 6,
+        "correct": 5,
+        "acc": 0.8333,
+        "gloss": "net"
+       }
+      }
+     },
+     "chuna": {
+      "n": 12,
+      "correct": 11,
+      "errors": 1,
+      "acc": 0.9167,
+      "senses": {
+       "चुना": {
+        "n": 6,
+        "correct": 5,
+        "acc": 0.8333,
+        "gloss": "chose"
+       },
+       "चूना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "lime"
+       }
+      }
+     }
+    }
+   },
+   "regression": {
+    "sentences": 258,
+    "unaligned": 0,
+    "occurrences": 35,
+    "correct": 35,
+    "errors": 0,
+    "micro": 1.0,
+    "macro": 1.0,
+    "groups": {
+     "main": {
+      "n": 12,
+      "correct": 12,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "मैं": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "I"
+       },
+       "में": {
+        "n": 5,
+        "correct": 5,
+        "acc": 1.0,
+        "gloss": "in"
+       }
+      }
+     },
+     "ki": {
+      "n": 23,
+      "correct": 23,
+      "errors": 0,
+      "acc": 1.0,
+      "senses": {
+       "की": {
+        "n": 17,
+        "correct": 17,
+        "acc": 1.0,
+        "gloss": "of"
+       },
+       "कि": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "that"
+       }
+      }
+     }
+    }
+   },
+   "by_clue": {
+    "before": 0.9384,
+    "after": 0.9032
+   }
+  },
+  "lookup": {
+   "targets": {
+    "sentences": 258,
+    "unaligned": 0,
+    "occurrences": 264,
+    "correct": 137,
+    "errors": 127,
+    "micro": 0.5189,
+    "macro": 0.5,
+    "groups": {
+     "pita": {
+      "n": 17,
+      "correct": 8,
+      "errors": 9,
+      "acc": 0.4706,
+      "senses": {
+       "पिता": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "father"
+       },
+       "पीता": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "drinks"
+       }
+      }
+     },
+     "kam": {
+      "n": 22,
+      "correct": 13,
+      "errors": 9,
+      "acc": 0.5909,
+      "senses": {
+       "कम": {
+        "n": 13,
+        "correct": 13,
+        "acc": 1.0,
+        "gloss": "less"
+       },
+       "काम": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "work"
+       }
+      }
+     },
+     "hal": {
+      "n": 18,
+      "correct": 9,
+      "errors": 9,
+      "acc": 0.5,
+      "senses": {
+       "हल": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "solution"
+       },
+       "हाल": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "condition"
+       }
+      }
+     },
+     "kaha": {
+      "n": 19,
+      "correct": 10,
+      "errors": 9,
+      "acc": 0.5263,
+      "senses": {
+       "कहा": {
+        "n": 10,
+        "correct": 10,
+        "acc": 1.0,
+        "gloss": "said"
+       },
+       "कहाँ": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "where"
+       }
+      }
+     },
+     "chita": {
+      "n": 18,
+      "correct": 9,
+      "errors": 9,
+      "acc": 0.5,
+      "senses": {
+       "चिता": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "funeral pyre"
+       },
+       "चीता": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "cheetah"
+       }
+      }
+     },
+     "pila": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "पिला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "give to drink"
+       },
+       "पीला": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "yellow"
+       }
+      }
+     },
+     "jati": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "जाती": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "goes"
+       },
+       "जाति": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "caste"
+       }
+      }
+     },
+     "har": {
+      "n": 16,
+      "correct": 8,
+      "errors": 8,
+      "acc": 0.5,
+      "senses": {
+       "हर": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "every"
+       },
+       "हार": {
+        "n": 8,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "defeat"
+       }
+      }
+     },
+     "man": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "मन": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mind"
+       },
+       "मान": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "accept"
+       }
+      }
+     },
+     "dal": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "दल": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "party"
+       },
+       "दाल": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "lentils"
+       }
+      }
+     },
+     "mil": {
+      "n": 14,
+      "correct": 8,
+      "errors": 6,
+      "acc": 0.5714,
+      "senses": {
+       "मिल": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "meet"
+       },
+       "मील": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "mile"
+       }
+      }
+     },
+     "kala": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "कला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "art"
+       },
+       "काला": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "black"
+       }
+      }
+     },
+     "rakh": {
+      "n": 13,
+      "correct": 6,
+      "errors": 7,
+      "acc": 0.4615,
+      "senses": {
+       "रख": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "put"
+       },
+       "राख": {
+        "n": 7,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "ash"
+       }
+      }
+     },
+     "suna": {
+      "n": 13,
+      "correct": 6,
+      "errors": 7,
+      "acc": 0.4615,
+      "senses": {
+       "सुना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "heard"
+       },
+       "सूना": {
+        "n": 7,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "empty"
+       }
+      }
+     },
+     "chor": {
+      "n": 13,
+      "correct": 7,
+      "errors": 6,
+      "acc": 0.5385,
+      "senses": {
+       "चोर": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "thief"
+       },
+       "छोड़": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "leave"
+       }
+      }
+     },
+     "dar": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "डर": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "fear"
+       },
+       "दर": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "rate"
+       }
+      }
+     },
+     "jal": {
+      "n": 17,
+      "correct": 11,
+      "errors": 6,
+      "acc": 0.6471,
+      "senses": {
+       "जल": {
+        "n": 11,
+        "correct": 11,
+        "acc": 1.0,
+        "gloss": "water"
+       },
+       "जाल": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "net"
+       }
+      }
+     },
+     "chuna": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "चुना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "chose"
+       },
+       "चूना": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "lime"
+       }
+      }
+     }
+    }
+   },
+   "kept_targets": {
+    "sentences": 258,
+    "unaligned": 0,
+    "occurrences": 264,
+    "correct": 137,
+    "errors": 127,
+    "micro": 0.5189,
+    "macro": 0.5,
+    "groups": {
+     "pita": {
+      "n": 17,
+      "correct": 8,
+      "errors": 9,
+      "acc": 0.4706,
+      "senses": {
+       "पिता": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "father"
+       },
+       "पीता": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "drinks"
+       }
+      }
+     },
+     "kam": {
+      "n": 22,
+      "correct": 13,
+      "errors": 9,
+      "acc": 0.5909,
+      "senses": {
+       "कम": {
+        "n": 13,
+        "correct": 13,
+        "acc": 1.0,
+        "gloss": "less"
+       },
+       "काम": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "work"
+       }
+      }
+     },
+     "hal": {
+      "n": 18,
+      "correct": 9,
+      "errors": 9,
+      "acc": 0.5,
+      "senses": {
+       "हल": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "solution"
+       },
+       "हाल": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "condition"
+       }
+      }
+     },
+     "kaha": {
+      "n": 19,
+      "correct": 10,
+      "errors": 9,
+      "acc": 0.5263,
+      "senses": {
+       "कहा": {
+        "n": 10,
+        "correct": 10,
+        "acc": 1.0,
+        "gloss": "said"
+       },
+       "कहाँ": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "where"
+       }
+      }
+     },
+     "chita": {
+      "n": 18,
+      "correct": 9,
+      "errors": 9,
+      "acc": 0.5,
+      "senses": {
+       "चिता": {
+        "n": 9,
+        "correct": 9,
+        "acc": 1.0,
+        "gloss": "funeral pyre"
+       },
+       "चीता": {
+        "n": 9,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "cheetah"
+       }
+      }
+     },
+     "pila": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "पिला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "give to drink"
+       },
+       "पीला": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "yellow"
+       }
+      }
+     },
+     "jati": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "जाती": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "goes"
+       },
+       "जाति": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "caste"
+       }
+      }
+     },
+     "har": {
+      "n": 16,
+      "correct": 8,
+      "errors": 8,
+      "acc": 0.5,
+      "senses": {
+       "हर": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "every"
+       },
+       "हार": {
+        "n": 8,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "defeat"
+       }
+      }
+     },
+     "man": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "मन": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "mind"
+       },
+       "मान": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "accept"
+       }
+      }
+     },
+     "dal": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "दल": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "party"
+       },
+       "दाल": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "lentils"
+       }
+      }
+     },
+     "mil": {
+      "n": 14,
+      "correct": 8,
+      "errors": 6,
+      "acc": 0.5714,
+      "senses": {
+       "मिल": {
+        "n": 8,
+        "correct": 8,
+        "acc": 1.0,
+        "gloss": "meet"
+       },
+       "मील": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "mile"
+       }
+      }
+     },
+     "kala": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "कला": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "art"
+       },
+       "काला": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "black"
+       }
+      }
+     },
+     "rakh": {
+      "n": 13,
+      "correct": 6,
+      "errors": 7,
+      "acc": 0.4615,
+      "senses": {
+       "रख": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "put"
+       },
+       "राख": {
+        "n": 7,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "ash"
+       }
+      }
+     },
+     "suna": {
+      "n": 13,
+      "correct": 6,
+      "errors": 7,
+      "acc": 0.4615,
+      "senses": {
+       "सुना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "heard"
+       },
+       "सूना": {
+        "n": 7,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "empty"
+       }
+      }
+     },
+     "chor": {
+      "n": 13,
+      "correct": 7,
+      "errors": 6,
+      "acc": 0.5385,
+      "senses": {
+       "चोर": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "thief"
+       },
+       "छोड़": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "leave"
+       }
+      }
+     },
+     "dar": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "डर": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "fear"
+       },
+       "दर": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "rate"
+       }
+      }
+     },
+     "jal": {
+      "n": 17,
+      "correct": 11,
+      "errors": 6,
+      "acc": 0.6471,
+      "senses": {
+       "जल": {
+        "n": 11,
+        "correct": 11,
+        "acc": 1.0,
+        "gloss": "water"
+       },
+       "जाल": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "net"
+       }
+      }
+     },
+     "chuna": {
+      "n": 12,
+      "correct": 6,
+      "errors": 6,
+      "acc": 0.5,
+      "senses": {
+       "चुना": {
+        "n": 6,
+        "correct": 6,
+        "acc": 1.0,
+        "gloss": "chose"
+       },
+       "चूना": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "lime"
+       }
+      }
+     }
+    }
+   },
+   "regression": {
+    "sentences": 258,
+    "unaligned": 0,
+    "occurrences": 35,
+    "correct": 24,
+    "errors": 11,
+    "micro": 0.6857,
+    "macro": 0.5,
+    "groups": {
+     "main": {
+      "n": 12,
+      "correct": 7,
+      "errors": 5,
+      "acc": 0.5833,
+      "senses": {
+       "मैं": {
+        "n": 7,
+        "correct": 7,
+        "acc": 1.0,
+        "gloss": "I"
+       },
+       "में": {
+        "n": 5,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "in"
+       }
+      }
+     },
+     "ki": {
+      "n": 23,
+      "correct": 17,
+      "errors": 6,
+      "acc": 0.7391,
+      "senses": {
+       "की": {
+        "n": 17,
+        "correct": 17,
+        "acc": 1.0,
+        "gloss": "of"
+       },
+       "कि": {
+        "n": 6,
+        "correct": 0,
+        "acc": 0.0,
+        "gloss": "that"
+       }
+      }
+     }
+    }
+   },
+   "by_clue": {
+    "before": 0.5,
+    "after": 0.5
+   }
+  }
+ },
+ "gate": {
+  "checks": {
+   "test_real_cer": {
+    "v1": 0.05799,
+    "v2": 0.05559,
+    "ok": true
+   },
+   "test_chat_cer": {
+    "v1": 0.04045,
+    "v2": 0.03646,
+    "ok": true
+   },
+   "amb_test_macro": {
+    "v1": 0.6576,
+    "v2": 0.9247,
+    "ok": true
+   },
+   "regression_errors": {
+    "v1": 0,
+    "v2": 0,
+    "ok": true
+   }
+  },
+  "pass": true,
+  "rule": {
+   "test_real_cer_abs_increase": 0.003,
+   "test_chat_cer_abs_increase": 0.005,
+   "amb_test_must_improve": true,
+   "regression_extra_errors": 1
+  }
+ },
+ "release": {
+  "repo": "Prateek-Tiwari10/hinglish-to-devanagari-61m",
+  "status": "published",
+  "commit": "5f19aebd9bb88eda7752a36526f9f9b3a31710cd",
+  "source": {
+   "checkpoint": "hindi-lm-checkpoints/d7/amb_1e-4/final/model.pt",
+   "sha256": "bab2f301cfca81bb4206e76d2f625d3141e7a4f151b0f86fd922820a6c8d1b10",
+   "step": 6079,
+   "init": "d7/main/best (v1)",
+   "pairs": "romanize-v2.1-amb1/@1f391b2bca",
+   "stage": "D7 Stage 7f (ambiguity fix)"
+  },
+  "showcase": [
+   {
+    "category": "showcase",
+    "pair": 0,
+    "pairs_total": 20,
+    "rom": "machhli jal mein rehti hai",
+    "ref": "मछली जल में रहती है",
+    "meaning": "A fish lives in water.",
+    "word": "jal",
+    "sense": "जल",
+    "gloss": "water",
+    "hyp_cpu": "मछली जाल में रहती है।",
+    "lookup": "machhli जल में रहती है",
+    "v1": "मछली जल में रहती है।",
+    "model_ok": false,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": false
+   },
+   {
+    "category": "showcase",
+    "pair": 0,
+    "pairs_total": 20,
+    "rom": "machhli jal mein phans gayi",
+    "ref": "मछली जाल में फँस गई",
+    "meaning": "The fish got caught in the net.",
+    "word": "jal",
+    "sense": "जाल",
+    "gloss": "net",
+    "hyp_cpu": "मछली जाल में फंस गई।",
+    "lookup": "machhli जल में फंस गई",
+    "v1": "मछली जल में फंस गई।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": false
+   },
+   {
+    "category": "showcase",
+    "pair": 1,
+    "pairs_total": 20,
+    "rom": "police ne chor ko pakad liya",
+    "ref": "पुलिस ने चोर को पकड़ लिया",
+    "meaning": "The police caught the thief.",
+    "word": "chor",
+    "sense": "चोर",
+    "gloss": "thief",
+    "hyp_cpu": "पुलिस ने चोर को पकड़ लिया।",
+    "lookup": "पुलिस ने चोर को पकड़ लिया",
+    "v1": "पुलिस ने चोर को पकड़ लिया।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 1,
+    "pairs_total": 20,
+    "rom": "police ne usko chor diya",
+    "ref": "पुलिस ने उसको छोड़ दिया",
+    "meaning": "The police let him go.",
+    "word": "chor",
+    "sense": "छोड़",
+    "gloss": "leave",
+    "hyp_cpu": "पुलिस ने उसको छोड़ दिया।",
+    "lookup": "पुलिस ने उसको चोर दिया",
+    "v1": "पुलिस ने उसको चोर दिया।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 2,
+    "pairs_total": 20,
+    "rom": "wo pita hai, isliye bachchon ke liye mehnat karta hai",
+    "ref": "वह पिता है, इसलिए बच्चों के लिए मेहनत करता है",
+    "meaning": "He is a father, so he works hard for his children.",
+    "word": "pita",
+    "sense": "पिता",
+    "gloss": "father",
+    "hyp_cpu": "वह पीता है, इसलिए बच्चों के लिए मेहनत करता है।",
+    "lookup": "वह पिता है, इसलिए बच्चों के लिए मेहनत करता है",
+    "v1": "वह पिता है, इसलिए बच्चों के लिए मेहनत करता है।",
+    "model_ok": false,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": false
+   },
+   {
+    "category": "showcase",
+    "pair": 2,
+    "pairs_total": 20,
+    "rom": "wo pita hai, isliye uska liver kharab hai",
+    "ref": "वह पीता है, इसलिए उसका लिवर खराब है",
+    "meaning": "He drinks, so his liver is damaged.",
+    "word": "pita",
+    "sense": "पीता",
+    "gloss": "drinks",
+    "hyp_cpu": "वह पीता है, इसलिए उसका लिवर खराब है।",
+    "lookup": "वह पिता है, इसलिए उसका लिवर खराब है",
+    "v1": "वह पिता है, इसलिए उसका लिवर खराब है।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": false
+   },
+   {
+    "category": "showcase",
+    "pair": 3,
+    "pairs_total": 20,
+    "rom": "wo kis school jati hai",
+    "ref": "वह किस स्कूल जाती है",
+    "meaning": "Which school does she go to?",
+    "word": "jati",
+    "sense": "जाती",
+    "gloss": "goes",
+    "hyp_cpu": "वह किस स्कूल जाती है।",
+    "lookup": "वह किस स्कूल जाती है",
+    "v1": "वह किस स्कूल जाती है।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 3,
+    "pairs_total": 20,
+    "rom": "wo kis jati ki hai",
+    "ref": "वह किस जाति की है",
+    "meaning": "Which caste is she?",
+    "word": "jati",
+    "sense": "जाति",
+    "gloss": "caste",
+    "hyp_cpu": "वह किस जाति की है",
+    "lookup": "वह किस जाती की है",
+    "v1": "वह किस जाति की है।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 4,
+    "pairs_total": 20,
+    "rom": "mummy ne aaj dal banayi",
+    "ref": "मम्मी ने आज दाल बनाई",
+    "meaning": "Mummy made lentils today.",
+    "word": "dal",
+    "sense": "दाल",
+    "gloss": "lentils",
+    "hyp_cpu": "मुम्मी ने आज दाल बनायी।",
+    "lookup": "mummy ने आज दल बनाई",
+    "v1": "मुम्मी ने आज दल बनाई",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 4,
+    "pairs_total": 20,
+    "rom": "netaji ne naya dal banaya",
+    "ref": "नेताजी ने नया दल बनाया",
+    "meaning": "The politician formed a new party.",
+    "word": "dal",
+    "sense": "दल",
+    "gloss": "party",
+    "hyp_cpu": "नेताजी ने नया दल बनाया।",
+    "lookup": "नेताजी ने नया दल बनाया",
+    "v1": "नेताजी ने नया दल बनाया",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 5,
+    "pairs_total": 20,
+    "rom": "wo har baar jeet jata hai",
+    "ref": "वह हर बार जीत जाता है",
+    "meaning": "He wins every time.",
+    "word": "har",
+    "sense": "हर",
+    "gloss": "every",
+    "hyp_cpu": "वह हर बार जीत जाता है।",
+    "lookup": "वह हर बार जीत जाता है",
+    "v1": "वह हर बार जीत जाता है।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 5,
+    "pairs_total": 20,
+    "rom": "wo har baar har jata hai",
+    "ref": "वह हर बार हार जाता है",
+    "meaning": "He loses every time.",
+    "word": "har",
+    "sense": "mixed",
+    "gloss": null,
+    "hyp_cpu": "वह हर बार हार जाता है।",
+    "lookup": "वह हर बार हर जाता है",
+    "v1": "वह हर बार हार जाता है।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 6,
+    "pairs_total": 20,
+    "rom": "boss ne naya kam diya",
+    "ref": "बॉस ने नया काम दिया",
+    "meaning": "The boss gave me new work.",
+    "word": "kam",
+    "sense": "काम",
+    "gloss": "work",
+    "hyp_cpu": "बॉस ने नया काम दिया।",
+    "lookup": "बॉस ने नया कम दिया",
+    "v1": "बॉस ने नया काम दिया",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 6,
+    "pairs_total": 20,
+    "rom": "boss ne bonus kam diya",
+    "ref": "बॉस ने बोनस कम दिया",
+    "meaning": "The boss gave a smaller bonus.",
+    "word": "kam",
+    "sense": "कम",
+    "gloss": "less",
+    "hyp_cpu": "बोस ने बोनस कम दिया",
+    "lookup": "बॉस ने बोनस कम दिया",
+    "v1": "बॉस ने बोनस काम दिया",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 7,
+    "pairs_total": 20,
+    "rom": "usne kal kaha tha",
+    "ref": "उसने कल कहा था",
+    "meaning": "He said it yesterday.",
+    "word": "kaha",
+    "sense": "कहा",
+    "gloss": "said",
+    "hyp_cpu": "उसने कल कहाँ था",
+    "lookup": "उसने कल कहा था",
+    "v1": "उसने कल कहा था ।",
+    "model_ok": false,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": false
+   },
+   {
+    "category": "showcase",
+    "pair": 7,
+    "pairs_total": 20,
+    "rom": "wo kal kaha tha",
+    "ref": "वह कल कहाँ था",
+    "meaning": "Where was he yesterday?",
+    "word": "kaha",
+    "sense": "कहाँ",
+    "gloss": "where",
+    "hyp_cpu": "वह कल कहाँ था ।",
+    "lookup": "वह कल कहा था",
+    "v1": "वह कल कहा था ।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": false
+   },
+   {
+    "category": "showcase",
+    "pair": 8,
+    "pairs_total": 20,
+    "rom": "mehmaan ko chai pila do",
+    "ref": "मेहमान को चाय पिला दो",
+    "meaning": "Give the guest some tea.",
+    "word": "pila",
+    "sense": "पिला",
+    "gloss": "give to drink",
+    "hyp_cpu": "मेहमान को चाय पिला दो।",
+    "lookup": "मेहमान को चाय पिला दो",
+    "v1": "मेहमान को चाय पिला दो",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 8,
+    "pairs_total": 20,
+    "rom": "mehmaan ko pila gulab do",
+    "ref": "मेहमान को पीला गुलाब दो",
+    "meaning": "Give the guest a yellow rose.",
+    "word": "pila",
+    "sense": "पीला",
+    "gloss": "yellow",
+    "hyp_cpu": "मेहमान को पीला गुलाब दो।",
+    "lookup": "मेहमान को पिला गुलाब दो",
+    "v1": "मेहमान को पिला गुलाब दो",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 9,
+    "pairs_total": 20,
+    "rom": "maine ye gaana suna hai",
+    "ref": "मैंने ये गाना सुना है",
+    "meaning": "I have heard this song.",
+    "word": "suna",
+    "sense": "सुना",
+    "gloss": "heard",
+    "hyp_cpu": "मैने यह गाना सुना है।",
+    "lookup": "मैने यह गाना सुना है",
+    "v1": "मैने यह गाना सुना है।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 9,
+    "pairs_total": 20,
+    "rom": "uske bina ghar suna hai",
+    "ref": "उसके बिना घर सूना है",
+    "meaning": "The house feels empty without her.",
+    "word": "suna",
+    "sense": "सूना",
+    "gloss": "empty",
+    "hyp_cpu": "उसके बिना घर सूना है।",
+    "lookup": "उसके बिना घर सुना है",
+    "v1": "उसके बिना घर सुना है।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 10,
+    "pairs_total": 20,
+    "rom": "loan ki dar badh gayi",
+    "ref": "लोन की दर बढ़ गई",
+    "meaning": "The loan interest rate went up.",
+    "word": "dar",
+    "sense": "दर",
+    "gloss": "rate",
+    "hyp_cpu": "लोन की दर बढ़ गई।",
+    "lookup": "लोन की दर बढ़ गई",
+    "v1": "लोन की दर बढ़ गई।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 10,
+    "pairs_total": 20,
+    "rom": "bachche ka dar badh gaya",
+    "ref": "बच्चे का डर बढ़ गया",
+    "meaning": "The child got more scared.",
+    "word": "dar",
+    "sense": "डर",
+    "gloss": "fear",
+    "hyp_cpu": "बच्चे का डर बढ़ गया।",
+    "lookup": "बच्चे का दर बढ़ गया",
+    "v1": "बच्चे का दर बढ़ गया।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 11,
+    "pairs_total": 20,
+    "rom": "sab kuch yahan rakh do",
+    "ref": "सब कुछ यहाँ रख दो",
+    "meaning": "Put everything here.",
+    "word": "rakh",
+    "sense": "रख",
+    "gloss": "put",
+    "hyp_cpu": "सब कुछ यहाँ रख दो।",
+    "lookup": "सब कुछ यहां रख दो",
+    "v1": "सब कुछ यहाँ रख दो।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 11,
+    "pairs_total": 20,
+    "rom": "sab kuch jal kar rakh ho gaya",
+    "ref": "सब कुछ जल कर राख हो गया",
+    "meaning": "Everything burned to ashes.",
+    "word": "rakh",
+    "sense": "राख",
+    "gloss": "ash",
+    "hyp_cpu": "सब कुछ जल कर राख हो गया।",
+    "lookup": "सब कुछ जल कर रख हो गया",
+    "v1": "सब कुछ जल कर रख हो गया।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 12,
+    "pairs_total": 20,
+    "rom": "mera man nahi kar raha",
+    "ref": "मेरा मन नहीं कर रहा",
+    "meaning": "I don't feel like it.",
+    "word": "man",
+    "sense": "मन",
+    "gloss": "mind",
+    "hyp_cpu": "मेरा मन नहीं कर रहा।",
+    "lookup": "मेरा मन नहीं कर रहा",
+    "v1": "मेरा मन नहीं कर रहा।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 12,
+    "pairs_total": 20,
+    "rom": "wo meri baat nahi man raha",
+    "ref": "वह मेरी बात नहीं मान रहा",
+    "meaning": "He won't listen to me.",
+    "word": "man",
+    "sense": "मान",
+    "gloss": "accept",
+    "hyp_cpu": "वह मेरी बात नहीं मान रहा।",
+    "lookup": "वह मेरी बात नहीं मन रहा",
+    "v1": "वह मेरी बात नहीं मान रहा।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 13,
+    "pairs_total": 20,
+    "rom": "station par mujhse mil lena",
+    "ref": "स्टेशन पर मुझसे मिल लेना",
+    "meaning": "Meet me at the station.",
+    "word": "mil",
+    "sense": "मिल",
+    "gloss": "meet",
+    "hyp_cpu": "स्टेशन पर मुझसे मिल लेना",
+    "lookup": "स्टेशन पर मुझसे मिल लेना",
+    "v1": "स्टेशन पर मुझसे मिल लेना",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 13,
+    "pairs_total": 20,
+    "rom": "station yahan se do mil door hai",
+    "ref": "स्टेशन यहाँ से दो मील दूर है",
+    "meaning": "The station is two miles from here.",
+    "word": "mil",
+    "sense": "मील",
+    "gloss": "mile",
+    "hyp_cpu": "स्टेशन यहां से दो मील दूर है।",
+    "lookup": "स्टेशन यहां से दो मिल दूर है",
+    "v1": "स्टेशन यहां से दो मील दूर हैं।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 14,
+    "pairs_total": 20,
+    "rom": "uska kurta kala hai",
+    "ref": "उसका कुर्ता काला है",
+    "meaning": "His kurta is black.",
+    "word": "kala",
+    "sense": "काला",
+    "gloss": "black",
+    "hyp_cpu": "उसका कुर्ता काला है।",
+    "lookup": "उसका कुर्ता कला है",
+    "v1": "उसका कुर्ता कला है।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 14,
+    "pairs_total": 20,
+    "rom": "uski kala sabko pasand hai",
+    "ref": "उसकी कला सबको पसंद है",
+    "meaning": "Everyone likes her art.",
+    "word": "kala",
+    "sense": "कला",
+    "gloss": "art",
+    "hyp_cpu": "उसकी कला सबको पसंद है।",
+    "lookup": "उसकी कला सबको पसंद है",
+    "v1": "उसकी कला सबको पसन्द है।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 15,
+    "pairs_total": 20,
+    "rom": "deewar ke liye maine rang chuna",
+    "ref": "दीवार के लिए मैंने रंग चुना",
+    "meaning": "I chose a colour for the wall.",
+    "word": "chuna",
+    "sense": "चुना",
+    "gloss": "chose",
+    "hyp_cpu": "दीवार के लिए मैने रंग चुना।",
+    "lookup": "दीवार के लिए मैने रंग चुना",
+    "v1": "दीवार के लिए मैने रंग चुना",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 15,
+    "pairs_total": 20,
+    "rom": "deewar par maine chuna lagaya",
+    "ref": "दीवार पर मैंने चूना लगाया",
+    "meaning": "I put lime wash on the wall.",
+    "word": "chuna",
+    "sense": "चूना",
+    "gloss": "lime",
+    "hyp_cpu": "दीवार पर मैने चूना लगाया।",
+    "lookup": "दीवार पर मैने चुना लगाया",
+    "v1": "दीवार पर मैने चूना लगाया।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 16,
+    "pairs_total": 20,
+    "rom": "is sawal ka hal batao",
+    "ref": "इस सवाल का हल बताओ",
+    "meaning": "Tell me the solution to this question.",
+    "word": "hal",
+    "sense": "हल",
+    "gloss": "solution",
+    "hyp_cpu": "इस सवाल का हल बताओ।",
+    "lookup": "इस सवल का हल बताओ",
+    "v1": "इस सवाल का हल बताओ।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 16,
+    "pairs_total": 20,
+    "rom": "apni dadi ka hal batao",
+    "ref": "अपनी दादी का हाल बताओ",
+    "meaning": "Tell me how your grandmother is.",
+    "word": "hal",
+    "sense": "हाल",
+    "gloss": "condition",
+    "hyp_cpu": "अपनी दादी का हाल बताओ।",
+    "lookup": "अपनी दादी का हल बताओ",
+    "v1": "अपनी दादी का हल बताओ।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 17,
+    "pairs_total": 20,
+    "rom": "jungle mein ek chita dikha",
+    "ref": "जंगल में एक चीता दिखा",
+    "meaning": "A cheetah was seen in the jungle.",
+    "word": "chita",
+    "sense": "चीता",
+    "gloss": "cheetah",
+    "hyp_cpu": "जंगल में एक चीता दिखा।",
+    "lookup": "जंगल में एक चिता दिखा",
+    "v1": "जंगल में एक चिता दिखा",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 17,
+    "pairs_total": 20,
+    "rom": "shamshan mein ek chita dikhi",
+    "ref": "शमशान में एक चिता दिखी",
+    "meaning": "A funeral pyre was seen at the cremation ground.",
+    "word": "chita",
+    "sense": "चिता",
+    "gloss": "funeral pyre",
+    "hyp_cpu": "शमशान में एक चिता दिखी ।",
+    "lookup": "shamshan में एक चिता दिखी",
+    "v1": "शमशन में एक चिता दिखी।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 18,
+    "pairs_total": 20,
+    "rom": "naukri chali gayi, mujhe kam chahiye",
+    "ref": "नौकरी चली गई, मुझे काम चाहिए",
+    "meaning": "I lost my job, I need work.",
+    "word": "kam",
+    "sense": "काम",
+    "gloss": "work",
+    "hyp_cpu": "नौकरी चली गई, मुझे काम चाहिए।",
+    "lookup": "नौकरी चली गई, मुझे कम चाहिए",
+    "v1": "नौकरी चली गई, मुझे काम चाहिए।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": true,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 18,
+    "pairs_total": 20,
+    "rom": "itna khana mat do, mujhe kam chahiye",
+    "ref": "इतना खाना मत दो, मुझे कम चाहिए",
+    "meaning": "Don't give me so much food, I want less.",
+    "word": "kam",
+    "sense": "कम",
+    "gloss": "less",
+    "hyp_cpu": "इतना खाना मत दो, मुझे कम चाहिए।",
+    "lookup": "इतना खाना मत दो, मुझे कम चाहिए",
+    "v1": "इतना खाना मत दो, मुझे काम चाहिए।",
+    "model_ok": true,
+    "lookup_ok": true,
+    "v1_ok": false,
+    "pair_ok": true
+   },
+   {
+    "category": "showcase",
+    "pair": 19,
+    "pairs_total": 20,
+    "rom": "wo pita hai, uske do bachche hain",
+    "ref": "वह पिता है, उसके दो बच्चे हैं",
+    "meaning": "He is a father, he has two children.",
+    "word": "pita",
+    "sense": "पिता",
+    "gloss": "father",
+    "hyp_cpu": "वह पीता है, उसके दो बच्चे हैं।",
+    "lookup": "वह पिता है, उसके दो बच्चे हैं",
+    "v1": "वह पिता है, उसके दो बच्चे हैं।",
+    "model_ok": false,
+    "lookup_ok": true,
+    "v1_ok": true,
+    "pair_ok": false
+   },
+   {
+    "category": "showcase",
+    "pair": 19,
+    "pairs_total": 20,
+    "rom": "wo pita hai, roz raat ko bar jata hai",
+    "ref": "वह पीता है, रोज़ रात को बार जाता है",
+    "meaning": "He drinks, he goes to a bar every night.",
+    "word": "pita",
+    "sense": "पीता",
+    "gloss": "drinks",
+    "hyp_cpu": "वह पीता है, रोज़ रात को बार जाता है।",
+    "lookup": "वह पिता है, रोज़ रात को बार जाता है",
+    "v1": "वह पिता है, रोज़ रात को बार जाता है।",
+    "model_ok": true,
+    "lookup_ok": false,
+    "v1_ok": false,
+    "pair_ok": false
+   }
+  ],
+  "files": [
+   "README.md",
+   "config.json",
+   "examples.json",
+   "hi_unigram_10240.model",
+   "model.safetensors",
+   "tokenizer_ext.json"
+  ]
+ }
+}
