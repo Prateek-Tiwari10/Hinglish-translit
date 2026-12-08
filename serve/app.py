@@ -142,16 +142,17 @@ def examples(request: Request) -> list[dict]:
     """Step 6 test examples (Dakshina test, clean part): best + ambiguous.
 
     v2 releases add "showcase" minimal pairs (Stage 7f amb_test): one Roman spelling, two Hindi words, with
-    the word-lookup output and the meaning. A pair is listed only if the released model gets both sentences
-    right (pair_ok); pairs_total says how many pairs were tried.
+    the word-lookup output (and whether it is right), the meaning, and the release's recorded CPU output
+    (hyp_cpu), which the page shows before a live run. A pair is listed only if the released model gets both
+    sentences right (pair_ok); pairs_total says how many pairs were tried.
     """
     out = []
     for e in request.app.state.examples:
         if e.get("category") in ("best", "ambiguous"):
             out.append({"rom": e["rom"], "category": e["category"]})
         elif e.get("category") == "showcase" and e.get("pair_ok"):
-            out.append({k: e.get(k) for k in ("rom", "category", "pair", "pairs_total", "word", "gloss", "meaning",
-                                              "lookup")})
+            out.append({k: e.get(k) for k in ("rom", "category", "pair", "pairs_total", "word", "sense", "gloss",
+                                              "meaning", "lookup", "lookup_ok", "hyp_cpu")})
     return out
 
 

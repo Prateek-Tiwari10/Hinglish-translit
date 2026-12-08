@@ -42,7 +42,8 @@ def test_page_and_examples(client):
     assert client.get("/").status_code == 200 and "Transliterate" in client.get("/").text
     ex = client.get("/api/examples").json()
     assert len(ex) >= 5 and all(e["category"] in ("best", "ambiguous", "showcase") for e in ex)
-    assert all(e["lookup"] and e["meaning"] for e in ex if e["category"] == "showcase")
+    assert all(e["lookup"] and e["meaning"] and e["hyp_cpu"] and e["sense"] and isinstance(e["lookup_ok"], bool)
+               for e in ex if e["category"] == "showcase")
 
 
 def test_showcase_pairs_match_release_cpu_outputs(client):
@@ -52,6 +53,7 @@ def test_showcase_pairs_match_release_cpu_outputs(client):
         pytest.skip("this release has no showcase pairs (v1)")
     listed = [e for e in client.get("/api/examples").json() if e["category"] == "showcase"]
     assert {e["rom"] for e in listed} == {e["rom"] for e in shown}
+    assert {e["rom"]: e["hyp_cpu"] for e in listed} == {e["rom"]: e["hyp_cpu"] for e in shown}
     pairs = {}
     for e in listed:
         pairs.setdefault(e["pair"], []).append(e)
