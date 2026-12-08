@@ -41,7 +41,24 @@ def test_health(client):
 def test_page_and_examples(client):
     assert client.get("/").status_code == 200 and "Transliterate" in client.get("/").text
     ex = client.get("/api/examples").json()
-    assert len(ex) >= 5 and all(e["category"] in ("best", "ambiguous") for e in ex)
+    assert len(ex) >= 5 and all(e["category"] in ("best", "ambiguous", "showcase") for e in ex)
+    assert all(e["lookup"] and e["meaning"] for e in ex if e["category"] == "showcase")
+
+
+def test_showcase_pairs_match_release_cpu_outputs(client):
+    ex = json.loads((model_dir() / "examples.json").read_text())
+    shown = [e for e in ex if e["category"] == "showcase" and e["pair_ok"]]
+    if not shown:
+        pytest.skip("this release has no showcase pairs (v1)")
+    listed = [e for e in client.get("/api/examples").json() if e["category"] == "showcase"]
+    assert {e["rom"] for e in listed} == {e["rom"] for e in shown}
+    pairs = {}
+    for e in listed:
+        pairs.setdefault(e["pair"], []).append(e)
+    assert all(len(p) == 2 and p[0]["word"] == p[1]["word"] for p in pairs.values())
+    for e in shown:
+        assert e["model_ok"], e["rom"]
+        assert post(client, e["rom"]).json()["output"] == e["hyp_cpu"], e["rom"]
 
 
 def test_known_pairs_match_step6_cpu_outputs(client):

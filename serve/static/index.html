@@ -48,6 +48,23 @@
           padding: 6px 12px; font: inherit; font-size: .9rem; cursor: pointer; text-align: left; max-width: 100%; }
   .chip:hover { border-color: var(--accent); }
   .chip small { color: var(--accent); font-weight: 600; margin-right: 6px; }
+  .lead { color: var(--muted); font-size: .9rem; margin: 0 0 12px; }
+  .pairs { display: grid; gap: 10px; }
+  .pair { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .pair .head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; flex-wrap: wrap; }
+  .pair .word { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 600; color: var(--accent); }
+  .pair .gl { color: var(--muted); font-size: .85rem; }
+  .pair .head button { margin-left: auto; background: none; border: 1px solid var(--accent); color: var(--accent);
+                       border-radius: 8px; padding: 2px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
+  .pair .item + .item { border-top: 1px dashed var(--line); margin-top: 10px; padding-top: 10px; }
+  .pair .rom { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92rem; }
+  .pair .meaning { color: var(--muted); font-size: .85rem; margin: 2px 0 8px; }
+  .pair .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .pair .cell { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; min-height: 52px; }
+  .pair .lbl { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .pair .dev { font: 1.05rem/1.5 "Noto Sans Devanagari", sans-serif; }
+  mark { background: none; color: var(--accent); font-weight: 600; }
+  @media (max-width: 520px) { .pair .cmp { grid-template-columns: 1fr; } }
   footer { margin-top: 36px; color: var(--muted); font-size: .85rem; }
   footer a { color: inherit; }
 </style>
@@ -71,6 +88,14 @@
       <button id="copy" type="button">Copy</button>
     </div>
   </div>
+
+  <section id="showcase-wrap" hidden>
+    <h2>Same spelling, different word</h2>
+    <p class="lead">The Roman word is identical in each pair. Only the rest of the sentence says which Hindi word it is,
+      so a word-by-word lookup table writes the same word both times. Press Run to ask the model.
+      <span id="showcase-count"></span></p>
+    <div class="pairs" id="showcase"></div>
+  </section>
 
   <h2>Try a test sentence</h2>
   <div class="chips" id="chips"></div>
@@ -120,9 +145,84 @@
     out.className = "out placeholder" + (isErr ? " err" : ""); out.textContent = msg; meta.hidden = true;
   }
 
+  // Showcase: words at the index of the ambiguous Roman word are marked (outputs are word-aligned when counts match).
+  const bare = (w) => w.toLowerCase().replace(/[^a-z0-9]/g, "");
+  function marked(el, text, idx) {
+    el.textContent = "";
+    text.split(" ").forEach((w, i) => {
+      if (i) el.append(" ");
+      if (idx.includes(i)) { const m = document.createElement("mark"); m.textContent = w; el.append(m); }
+      else el.append(w);
+    });
+  }
+  function cell(cls, label) {
+    const c = document.createElement("div"); c.className = "cell " + cls;
+    const l = document.createElement("span"); l.className = "lbl"; l.textContent = label;
+    const d = document.createElement("span"); d.className = "dev";
+    c.append(l, d);
+    return [c, d];
+  }
+  async function translit(rom) {
+    const res = await fetch("/api/transliterate", { method: "POST", headers: { "Content-Type": "application/json" },
+                                                    body: JSON.stringify({ text: rom }) });
+    const body = await res.json();
+    if (!res.ok) throw new Error();
+    return body.output;
+  }
+  function addPair(items) {
+    const card = document.createElement("div"); card.className = "pair";
+    const head = document.createElement("div"); head.className = "head";
+    const word = document.createElement("span"); word.className = "word"; word.textContent = items[0].word;
+    const gl = document.createElement("span"); gl.className = "gl";
+    gl.textContent = items.map((e) => e.gloss).filter(Boolean).join(" or ");
+    const b = document.createElement("button"); b.type = "button"; b.textContent = "Run";
+    head.append(word, gl, b);
+    card.append(head);
+    const models = [];
+    for (const ex of items) {
+      const romWords = ex.rom.split(" ");
+      const idx = romWords.map((w, i) => (bare(w) === ex.word ? i : -1)).filter((i) => i >= 0);
+      const item = document.createElement("div"); item.className = "item";
+      const rom = document.createElement("div"); rom.className = "rom"; marked(rom, ex.rom, idx);
+      const meaning = document.createElement("div"); meaning.className = "meaning"; meaning.textContent = `“${ex.meaning}”`;
+      const cmp = document.createElement("div"); cmp.className = "cmp";
+      const [lc, ld] = cell("lookup", "Word lookup");
+      const lw = ex.lookup.split(" ");
+      marked(ld, ex.lookup, lw.length === romWords.length ? idx : []);
+      const [mc, md] = cell("model", "This model");
+      md.textContent = "—";
+      models.push({ ex, md, idx, n: romWords.length });
+      cmp.append(lc, mc);
+      item.append(rom, meaning, cmp);
+      card.append(item);
+    }
+    b.addEventListener("click", async () => {
+      b.disabled = true; b.textContent = "…";
+      try {
+        for (const m of models) {
+          const out = await translit(m.ex.rom);
+          marked(m.md, out, out.split(" ").length === m.n ? m.idx : []);
+        }
+        b.textContent = "Run";
+      } catch (e) {
+        b.textContent = "Retry";
+      } finally {
+        b.disabled = false;
+      }
+    });
+    $("showcase").append(card);
+    $("showcase-wrap").hidden = false;
+  }
+
   fetch("/api/examples").then((r) => r.json()).then((list) => {
     const chips = $("chips");
+    const pairs = new Map();
     for (const ex of list) {
+      if (ex.category === "showcase") {
+        if (!pairs.has(ex.pair)) pairs.set(ex.pair, []);
+        pairs.get(ex.pair).push(ex);
+        continue;
+      }
       const b = document.createElement("button");
       b.className = "chip"; b.type = "button";
       const tag = document.createElement("small");
@@ -131,6 +231,11 @@
       b.addEventListener("click", () => { text.value = ex.rom; text.dispatchEvent(new Event("input")); run(); });
       chips.append(b);
     }
+    for (const items of pairs.values()) if (items.length === 2) addPair(items);
+    const first = list.find((e) => e.category === "showcase");
+    if (first) $("showcase-count").textContent =
+      `These ${pairs.size} of ${first.pairs_total} pairs come from a hand-written test set the model never trained on; `
+      + "shown are the pairs it gets right in both sentences.";
   }).catch(() => {});
 </script>
 </body>

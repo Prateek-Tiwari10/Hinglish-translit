@@ -139,9 +139,20 @@ def transliterate(body: TransliterateIn, request: Request) -> TransliterateOut:
 
 @app.get("/api/examples")
 def examples(request: Request) -> list[dict]:
-    """Step 6 test examples (Dakshina test, clean part) that the model gets right: best + ambiguous."""
-    return [{"rom": e["rom"], "category": e["category"]} for e in request.app.state.examples
-            if e.get("category") in ("best", "ambiguous")]
+    """Step 6 test examples (Dakshina test, clean part): best + ambiguous.
+
+    v2 releases add "showcase" minimal pairs (Stage 7f amb_test): one Roman spelling, two Hindi words, with
+    the word-lookup output and the meaning. A pair is listed only if the released model gets both sentences
+    right (pair_ok); pairs_total says how many pairs were tried.
+    """
+    out = []
+    for e in request.app.state.examples:
+        if e.get("category") in ("best", "ambiguous"):
+            out.append({"rom": e["rom"], "category": e["category"]})
+        elif e.get("category") == "showcase" and e.get("pair_ok"):
+            out.append({k: e.get(k) for k in ("rom", "category", "pair", "pairs_total", "word", "gloss", "meaning",
+                                              "lookup")})
+    return out
 
 
 @app.get("/health")
