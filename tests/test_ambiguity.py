@@ -110,7 +110,9 @@ def test_amb_test_file_is_consistent():
         a, b = (by_rom[s["rom"]] for s in pair)
         assert len(pair) == 2 and a["group"] == b["group"] in GROUPS and a["sense"] != b["sense"], pair
         assert all(s["meaning"] for s in pair)
-    assert 15 <= len(ACFG["showcase"]) <= 20
+    assert 15 <= len(ACFG["showcase"]) <= 24                # 20 at release + 4 added after it
+    roms = [s["rom"] for pair in ACFG["showcase"] for s in pair]
+    assert len(roms) == len(set(roms))
     bad = [{"line": 1, "rom": "wo pita hai", "dev": "वह पिता है", "group": "pita", "sense": "पीता", "clue": "after"}]
     assert check_amb_test(bad, ALL) and check_amb_test([{**bad[0], "dev": "वह पीता"}], ALL)
 

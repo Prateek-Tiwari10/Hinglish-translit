@@ -122,6 +122,16 @@ showcase:
     - {rom: "itna khana mat do, mujhe kam chahiye", meaning: "Don't give me so much food, I want less."}
   - - {rom: "wo pita hai, uske do bachche hain", meaning: "He is a father, he has two children."}
     - {rom: "wo pita hai, roz raat ko bar jata hai", meaning: "He drinks, he goes to a bar every night."}
+  # Pairs 20-23 were added after the v2 release (2026-12-08), all from amb_test, to replace the four
+  # failed pairs above on the home page; their CPU outputs come from the released v2 model.
+  - - {rom: "mera bhai ab pita ban gaya hai, uska beta hua hai", meaning: "My brother has become a father, he had a son."}
+    - {rom: "mera bhai subah sirf chai pita hai", meaning: "My brother drinks only tea in the morning."}
+  - - {rom: "pita hone ke naate wo apni beti ki fees bharta hai", meaning: "As a father, he pays his daughter's fees."}
+    - {rom: "wo pita hai aur phir sabse jhagda karta hai", meaning: "He drinks and then fights with everyone."}
+  - - {rom: "maine tumhe pehle hi kaha tha", meaning: "I had already told you."}
+    - {rom: "kaha the tum kal raat", meaning: "Where were you last night?"}
+  - - {rom: "ganga ka jal pavitra hai", meaning: "The water of the Ganga is holy."}
+    - {rom: "shikari ka jal toot gaya", meaning: "The hunter's net broke."}
 
 publish:
   public_repo: Prateek-Tiwari10/hinglish-to-devanagari-61m
