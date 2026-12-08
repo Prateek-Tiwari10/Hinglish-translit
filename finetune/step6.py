@@ -44,7 +44,7 @@ from tokenizer.hinglish import DEFAULT_EXT, HinglishTokenizer, normalize_rom
 DATA_REV = "74e39da0eb3c1c50a60826b78c1689b08edbb326"   # romanize-v2.1, the pairs Stage 7e trained on
 MODEL_PATH = "d7/main/best/model.pt"
 PUBLIC_REPO = "Prateek-Tiwari10/hinglish-to-devanagari-61m"
-GITHUB = "https://github.com/Prateek-Tiwari10/HINDI_SLM"
+GITHUB = "https://github.com/Prateek-Tiwari10/Hinglish-translit"
 SPLITS = ("test_real", "test_chat")
 FORMS = {"raw": te.raw_dev, "normalized": te.norm_dev}
 SEED = 1337
@@ -296,7 +296,7 @@ Normalized scoring (NFC, nukta ignored, a final `।` ignored); 95% bootstrap CI
 ## Use
 
 ```bash
-git clone {GITHUB} && cd HINDI_SLM
+git clone {GITHUB} && cd Hinglish-translit
 pip install torch sentencepiece safetensors huggingface_hub pyyaml numpy
 ```
 

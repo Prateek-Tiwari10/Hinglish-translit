@@ -784,7 +784,7 @@ this version gets right in both sentences. Full per-word accuracy is below.)
   fine-tuned on 600k synthetic Hinglish → Devanagari pairs (v1), then on {tr['amb']:,} pairs targeting words with one
   Roman spelling and two Hindi words, mixed with {tr['replay']:,} of the original pairs (v2, this version).
 - The tokenizer's Hindi pieces are unchanged. Latin input is one token per character; the output is masked to Devanagari.
-- Code, data pipeline, training logs and evaluation: https://github.com/Prateek-Tiwari10/HINDI_SLM
+- Code, data pipeline, training logs and evaluation: https://github.com/Prateek-Tiwari10/Hinglish-translit
 - Not a `transformers` model. Load it with `finetune/translit.py` from the GitHub repo (below).
 
 ## Same spelling, different word
@@ -822,7 +822,7 @@ Normalized scoring (NFC, nukta ignored, a final `।` ignored); 95% bootstrap CI
 ## Use
 
 ```bash
-git clone https://github.com/Prateek-Tiwari10/HINDI_SLM && cd HINDI_SLM
+git clone https://github.com/Prateek-Tiwari10/Hinglish-translit && cd Hinglish-translit
 pip install torch sentencepiece safetensors huggingface_hub pyyaml numpy
 ```
 

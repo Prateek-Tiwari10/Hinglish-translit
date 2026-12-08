@@ -87,7 +87,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="Hinglish → Devanagari", version=GIT_SHA, lifespan=lifespan,
               description="A 61M-parameter Hindi model trained from scratch, fine-tuned to turn Hindi typed in "
-                          "Latin letters into Devanagari. Code: https://github.com/Prateek-Tiwari10/HINDI_SLM")
+                          "Latin letters into Devanagari. Code: https://github.com/Prateek-Tiwari10/Hinglish-translit")
 
 
 @app.middleware("http")

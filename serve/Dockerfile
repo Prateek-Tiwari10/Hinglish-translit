@@ -36,7 +36,7 @@ COPY serve/ serve/
 
 ARG GIT_SHA=dev
 ENV GIT_SHA=${GIT_SHA}
-LABEL org.opencontainers.image.source="https://github.com/Prateek-Tiwari10/HINDI_SLM" \
+LABEL org.opencontainers.image.source="https://github.com/Prateek-Tiwari10/Hinglish-translit" \
       org.opencontainers.image.description="Hinglish to Devanagari demo (61M model, CPU)"
 
 RUN useradd --create-home --uid 10001 app && chown -R app /opt/hf

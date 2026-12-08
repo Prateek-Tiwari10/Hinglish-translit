@@ -75,9 +75,9 @@ scales to zero when idle, and the first request after a quiet period waits for a
 APP_ID=$(az ad app create --display-name gh-hinglish-deploy --query appId -o tsv)
 az ad sp create --id $APP_ID
 az ad app federated-credential create --id $APP_ID --parameters '{
-  "name": "github-main",
+  "name": "github-main-hinglish-translit",
   "issuer": "https://token.actions.githubusercontent.com",
-  "subject": "repo:Prateek-Tiwari10/HINDI_SLM:ref:refs/heads/main",
+  "subject": "repo:Prateek-Tiwari10@104898289/Hinglish-translit@1399085117:ref:refs/heads/main",
   "audiences": ["api://AzureADTokenExchange"]
 }'
 az role assignment create --assignee $APP_ID --role Contributor --scope $(az group show -n $RG --query id -o tsv)
@@ -88,6 +88,12 @@ echo "AZURE_SUBSCRIPTION_ID=$(az account show --query id -o tsv)"
 ```
 
 The role is scoped to the one resource group, so the workflow can't touch anything else in the subscription.
+
+The subject has to match what GitHub sends, character for character. This repo's tokens carry the owner and
+repo IDs (`owner@id/repo@id`), so renaming the repo breaks the login with `AADSTS700213: No matching federated
+identity record`. When that happens, copy the subject from the error message into a new federated credential.
+That happened on 2026-12-08 when the repo went from `HINDI_SLM` to `Hinglish-translit`; the credential above
+(`github-main-hinglish-translit`) is the one in use now.
 
 ### 5. GitHub repo variables
 
