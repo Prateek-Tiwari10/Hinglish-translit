@@ -1,0 +1,284 @@
+# D7 Stage 7f amb_test: hand-written ambiguity test set (never trained on; leakage-checked against the mined data).
+# Written for this test (2026-12-07); one Roman word per Hindi word, so the words align 1:1.
+# Columns:  rom | dev | group | sense | clue
+#   group: the Roman spelling under test; sense: the reference Hindi word (mixed = both senses in one sentence)
+#   clue:  where the deciding context is, relative to the ambiguous word (before / after / mixed)
+#
+# ---- pita: पिता (father) vs पीता (drinks)
+mere dost ke pita doctor hain | मेरे दोस्त के पिता डॉक्टर हैं | pita | पिता | before
+bachchon ke pita ghar aa gaye | बच्चों के पिता घर आ गए | pita | पिता | before
+uski maa aur pita dono kaam karte hain | उसकी माँ और पिता दोनों काम करते हैं | pita | पिता | before
+ram ke pita ka naam dashrath tha | राम के पिता का नाम दशरथ था | pita | पिता | before
+wo pita hai, isliye bachchon ke liye mehnat karta hai | वह पिता है, इसलिए बच्चों के लिए मेहनत करता है | pita | पिता | after
+wo pita hai, uske do bachche hain | वह पिता है, उसके दो बच्चे हैं | pita | पिता | after
+pita hone ke naate wo apni beti ki fees bharta hai | पिता होने के नाते वह अपनी बेटी की फीस भरता है | pita | पिता | after
+mera bhai ab pita ban gaya hai, uska beta hua hai | मेरा भाई अब पिता बन गया है, उसका बेटा हुआ है | pita | पिता | after
+wo roz sharab pita hai | वह रोज़ शराब पीता है | pita | पीता | before
+mera bhai subah sirf chai pita hai | मेरा भाई सुबह सिर्फ़ चाय पीता है | pita | पीता | before
+wo khana khane ke baad paani pita hai | वह खाना खाने के बाद पानी पीता है | pita | पीता | before
+raju cigarette bhi pita hai | राजू सिगरेट भी पीता है | pita | पीता | before
+wo bahut pita hai, use nasha chadh jata hai | वह बहुत पीता है, उसे नशा चढ़ जाता है | pita | पीता | before
+wo pita hai, isliye uska liver kharab hai | वह पीता है, इसलिए उसका लिवर खराब है | pita | पीता | after
+wo pita hai aur phir sabse jhagda karta hai | वह पीता है और फिर सबसे झगड़ा करता है | pita | पीता | after
+jab wo pita hai tab gaadi mat chalane dena | जब वह पीता है तब गाड़ी मत चलाने देना | pita | पीता | after
+# ---- kam: कम (less) vs काम (work)
+itna khana mat do, mujhe kam chahiye | इतना खाना मत दो, मुझे कम चाहिए | kam | कम | before
+is mahine baarish bahut kam hui | इस महीने बारिश बहुत कम हुई | kam | कम | before
+chai mein cheeni kam daalna | चाय में चीनी कम डालना | kam | कम | before
+meri salary bahut kam hai | मेरी सैलरी बहुत कम है | kam | कम | before
+ab dard kam hai, kal se behtar hoon | अब दर्द कम है, कल से बेहतर हूँ | kam | कम | before
+kam se kam ek baar phone kar dena | कम से कम एक बार फोन कर देना | kam | कम | after
+kam bolo aur zyada suno | कम बोलो और ज़्यादा सुनो | kam | कम | after
+thoda kam karo, bahut zyada ho gaya | थोड़ा कम करो, बहुत ज़्यादा हो गया | kam | कम | after
+naukri chali gayi, mujhe kam chahiye | नौकरी चली गई, मुझे काम चाहिए | kam | काम | before
+aaj office mein bahut kam pending hai | आज ऑफिस में बहुत काम पेंडिंग है | kam | काम | before
+maine apna kam khatam kar liya | मैंने अपना काम खत्म कर लिया | kam | काम | before
+ghar ka kam kaun karega | घर का काम कौन करेगा | kam | काम | before
+kam ho gaya, ab main ghar ja raha hoon | काम हो गया, अब मैं घर जा रहा हूँ | kam | काम | after
+kam karte karte thak gaya hoon | काम करते करते थक गया हूँ | kam | काम | after
+kam pe ja raha hoon, shaam ko milte hain | काम पे जा रहा हूँ, शाम को मिलते हैं | kam | काम | after
+kam kya hai tumhara, kahan naukri karte ho | काम क्या है तुम्हारा, कहाँ नौकरी करते हो | kam | काम | after
+# ---- hal: हल (solution, plough) vs हाल (condition)
+is sawal ka kya hal hai | इस सवाल का क्या हल है | hal | हल | before
+is samasya ka hal nikalna padega | इस समस्या का हल निकालना पड़ेगा | hal | हल | before
+maths ke saare sawal hal ho gaye | मैथ्स के सारे सवाल हल हो गए | hal | हल | before
+jhagde ka koi hal nahi mila | झगड़े का कोई हल नहीं मिला | hal | हल | before
+kisan khet mein hal chala raha hai | किसान खेत में हल चला रहा है | hal | हल | before
+pehle samajh lo, phir sawal hal karo | पहले समझ लो, फिर सवाल हल करो | hal | हल | before
+hal mil gaya, ab project time pe khatam hoga | हल मिल गया, अब प्रोजेक्ट टाइम पे खत्म होगा | hal | हल | after
+hal nikalo, warna boss naraz hoga | हल निकालो, वरना बॉस नाराज़ होगा | hal | हल | after
+kya hal hai bhai | क्या हाल है भाई | hal | हाल | before
+dadi ka hal kaisa hai ab | दादी का हाल कैसा है अब | hal | हाल | before
+baarish ke baad sadkon ka bura hal hai | बारिश के बाद सड़कों का बुरा हाल है | hal | हाल | before
+uska hal dekh kar rona aa gaya | उसका हाल देख कर रोना आ गया | hal | हाल | after
+hal chal pucho uska | हाल चाल पूछो उसका | hal | हाल | after
+hal behaal ho gaya garmi mein | हाल बेहाल हो गया गर्मी में | hal | हाल | after
+ghar ka hal batao, sab theek hai na | घर का हाल बताओ, सब ठीक है ना | hal | हाल | after
+mere desh ka hal kharab hai | मेरे देश का हाल खराब है | hal | हाल | after
+# ---- kaha: कहा (said) vs कहाँ (where)
+usne mujhse kaha ki wo aayega | उसने मुझसे कहा कि वह आएगा | kaha | कहा | before
+maine tumhe pehle hi kaha tha | मैंने तुम्हें पहले ही कहा था | kaha | कहा | before
+teacher ne kaha ki kal chutti hai | टीचर ने कहा कि कल छुट्टी है | kaha | कहा | before
+maa ne kaha tha jaldi aana | माँ ने कहा था जल्दी आना | kaha | कहा | before
+kisne kaha tumse ye sab | किसने कहा तुमसे ये सब | kaha | कहा | before
+papa ne kaha hai ghar jaldi aana | पापा ने कहा है घर जल्दी आना | kaha | कहा | before
+sach kaha tumne | सच कहा तुमने | kaha | कहा | before
+kaha tha na maine, wo nahi aayega | कहा था ना मैंने, वह नहीं आएगा | kaha | कहा | after
+pata nahi wo kaha chala gaya | पता नहीं वह कहाँ चला गया | kaha | कहाँ | before
+tumhara ghar kaha hai | तुम्हारा घर कहाँ है | kaha | कहाँ | before
+tum kaha ho abhi | तुम कहाँ हो अभी | kaha | कहाँ | after
+meri chabi kaha gayi | मेरी चाबी कहाँ गई | kaha | कहाँ | after
+kaha ja rahe ho itni raat ko | कहाँ जा रहे हो इतनी रात को | kaha | कहाँ | after
+ye dukaan kaha hai | ये दुकान कहाँ है | kaha | कहाँ | after
+kaha the tum kal raat | कहाँ थे तुम कल रात | kaha | कहाँ | after
+kaha milenge hum kal | कहाँ मिलेंगे हम कल | kaha | कहाँ | after
+# ---- chita: चिता (funeral pyre) vs चीता (cheetah)
+shamshan mein chita jal rahi thi | शमशान में चिता जल रही थी | chita | चिता | before
+dada ji ki chita ko beta aag deta hai | दादा जी की चिता को बेटा आग देता है | chita | चिता | before
+ghat par ek chita jal rahi thi | घाट पर एक चिता जल रही थी | chita | चिता | before
+antim sanskar mein chita sajayi gayi | अंतिम संस्कार में चिता सजाई गई | chita | चिता | before
+chita ki aag raat bhar jalti rahi | चिता की आग रात भर जलती रही | chita | चिता | after
+chita jal chuki thi jab hum pahunche | चिता जल चुकी थी जब हम पहुँचे | chita | चिता | after
+chita par lakdi rakhi gayi | चिता पर लकड़ी रखी गई | chita | चिता | after
+pandit ji ne chita ke paas mantra padhe | पंडित जी ने चिता के पास मंत्र पढ़े | chita | चिता | after
+zoo mein chita dekha | ज़ू में चीता देखा | chita | चीता | before
+kuno park mein chita chhoda gaya | कूनो पार्क में चीता छोड़ा गया | chita | चीता | before
+bachche ne tv par daudta hua chita dekha | बच्चे ने टीवी पर दौड़ता हुआ चीता देखा | chita | चीता | before
+chita sabse tez daudne wala janwar hai | चीता सबसे तेज़ दौड़ने वाला जानवर है | chita | चीता | after
+jungle mein chita hiran ke peeche bhaga | जंगल में चीता हिरन के पीछे भागा | chita | चीता | after
+africa se ek chita laya gaya | अफ़्रीका से एक चीता लाया गया | chita | चीता | after
+chita bahut tez bhagta hai | चीता बहुत तेज़ भागता है | chita | चीता | after
+chita sher se bhi tez hota hai | चीता शेर से भी तेज़ होता है | chita | चीता | after
+# ---- showcase pairs for the first five groups (2026-12-07, second batch)
+wo pita hai, roz raat ko bar jata hai | वह पीता है, रोज़ रात को बार जाता है | pita | पीता | after
+boss ne naya kam diya | बॉस ने नया काम दिया | kam | काम | before
+boss ne bonus kam diya | बॉस ने बोनस कम दिया | kam | कम | before
+is sawal ka hal batao | इस सवाल का हल बताओ | hal | हल | before
+apni dadi ka hal batao | अपनी दादी का हाल बताओ | hal | हाल | before
+usne kal kaha tha | उसने कल कहा था | kaha | कहा | before
+wo kal kaha tha | वह कल कहाँ था | kaha | कहाँ | before
+jungle mein ek chita dikha | जंगल में एक चीता दिखा | chita | चीता | before
+shamshan mein ek chita dikhi | शमशान में एक चिता दिखी | chita | चिता | before
+# ---- pila: पिला (give to drink) vs पीला (yellow)
+mehmaan ko chai pila do | मेहमान को चाय पिला दो | pila | पिला | before
+bachche ko doodh pila do | बच्चे को दूध पिला दो | pila | पिला | before
+maa ne mareez ko dawai pila di | माँ ने मरीज़ को दवाई पिला दी | pila | पिला | before
+pila do use thoda paani, wo behosh ho gaya hai | पिला दो उसे थोड़ा पानी, वह बेहोश हो गया है | pila | पिला | after
+pila diya maine use garam kadha | पिला दिया मैंने उसे गरम काढ़ा | pila | पिला | after
+pila do ek glass paani, bahut pyaas lagi hai | पिला दो एक गिलास पानी, बहुत प्यास लगी है | pila | पिला | after
+mehmaan ko pila gulab do | मेहमान को पीला गुलाब दो | pila | पीला | after
+haldi ka rang pila hota hai | हल्दी का रंग पीला होता है | pila | पीला | before
+sarson ka phool pila hai | सरसों का फूल पीला है | pila | पीला | before
+aam pak kar pila ho gaya | आम पक कर पीला हो गया | pila | पीला | before
+pila kurta pehen kar aana | पीला कुर्ता पहन कर आना | pila | पीला | after
+pila rang mujhe pasand hai | पीला रंग मुझे पसंद है | pila | पीला | after
+# ---- jati: जाती (goes, f.) vs जाति (caste)
+wo kis school jati hai | वह किस स्कूल जाती है | jati | जाती | before
+meri behen roz office jati hai | मेरी बहन रोज़ ऑफिस जाती है | jati | जाती | before
+didi har sunday mandir jati hai | दीदी हर संडे मंदिर जाती है | jati | जाती | before
+jati hoon, thodi der mein aati hoon | जाती हूँ, थोड़ी देर में आती हूँ | jati | जाती | after
+jati hui train ko dekhti rahi | जाती हुई ट्रेन को देखती रही | jati | जाती | after
+wo jati hai to ghar khali lagta hai | वह जाती है तो घर खाली लगता है | jati | जाती | after
+wo kis jati ki hai | वह किस जाति की है | jati | जाति | after
+naukri mein jati ke naam par bhedbhav galat hai | नौकरी में जाति के नाम पर भेदभाव गलत है | jati | जाति | after
+jati ke aadhar par aarakshan milta hai | जाति के आधार पर आरक्षण मिलता है | jati | जाति | after
+sarkar ne jati janganana karwayi | सरकार ने जाति जनगणना करवाई | jati | जाति | before
+sher billi ki jati ka janwar hai | शेर बिल्ली की जाति का जानवर है | jati | जाति | before
+unki shaadi mein jati ki deewar aa gayi | उनकी शादी में जाति की दीवार आ गई | jati | जाति | before
+# ---- har: हर (every) vs हार (defeat, lose; necklace)
+wo har baar jeet jata hai | वह हर बार जीत जाता है | har | हर | after
+har din subah yoga karta hoon | हर दिन सुबह योगा करता हूँ | har | हर | after
+har ghar mein bijli honi chahiye | हर घर में बिजली होनी चाहिए | har | हर | after
+ek nahi, har bachche ko kitaab do | एक नहीं, हर बच्चे को किताब दो | har | हर | before
+sirf aaj nahi, har roz aana | सिर्फ़ आज नहीं, हर रोज़ आना | har | हर | before
+kuch log nahi, har koi aayega | कुछ लोग नहीं, हर कोई आएगा | har | हर | before
+wo har baar har jata hai | वह हर बार हार जाता है | har | mixed | mixed
+india final match har gaya | इंडिया फ़ाइनल मैच हार गया | har | हार | before
+himmat mat har, phir se koshish kar | हिम्मत मत हार, फिर से कोशिश कर | har | हार | before
+chunav mein unki party har gayi | चुनाव में उनकी पार्टी हार गई | har | हार | before
+sone ka har gale mein pehna | सोने का हार गले में पहना | har | हार | before
+har gaye hum, ab kya karein | हार गए हम, अब क्या करें | har | हार | after
+har ke baad team bahut udaas thi | हार के बाद टीम बहुत उदास थी | har | हार | after
+har jeet to khel ka hissa hai | हार जीत तो खेल का हिस्सा है | har | हार | after
+# ---- man: मन (mind, mood) vs मान (accept, obey)
+mera man nahi kar raha | मेरा मन नहीं कर रहा | man | मन | before
+aaj padhne ka man nahi hai | आज पढ़ने का मन नहीं है | man | मन | before
+ghoomne ka man hai | घूमने का मन है | man | मन | before
+uska man bahut saaf hai | उसका मन बहुत साफ़ है | man | मन | after
+man lagakar padhai karo | मन लगाकर पढ़ाई करो | man | मन | after
+man ki baat kisi se kaho | मन की बात किसी से कहो | man | मन | after
+wo meri baat nahi man raha | वह मेरी बात नहीं मान रहा | man | मान | before
+bado ka kehna man lo | बड़ों का कहना मान लो | man | मान | before
+maine apni galti man li | मैंने अपनी गलती मान ली | man | मान | before
+man jao na, please | मान जाओ ना, प्लीज़ | man | मान | after
+man gaye ustad, kya kamaal kiya | मान गए उस्ताद, क्या कमाल किया | man | मान | after
+man liya ki tum sahi ho | मान लिया कि तुम सही हो | man | मान | after
+# ---- dal: दल (party, team) vs दाल (lentils)
+mummy ne aaj dal banayi | मम्मी ने आज दाल बनाई | dal | दाल | after
+chawal ke saath dal khao | चावल के साथ दाल खाओ | dal | दाल | before
+arhar ki dal mehngi ho gayi | अरहर की दाल महंगी हो गई | dal | दाल | before
+thali mein dal aur roti thi | थाली में दाल और रोटी थी | dal | दाल | before
+dal mein namak kam hai | दाल में नमक कम है | dal | दाल | after
+dal chawal mera favourite hai | दाल चावल मेरा फेवरेट है | dal | दाल | after
+netaji ne naya dal banaya | नेताजी ने नया दल बनाया | dal | दल | before
+chunav se pehle do dal mil gaye | चुनाव से पहले दो दल मिल गए | dal | दल | before
+vipaksh ke sabhi dal ek saath aaye | विपक्ष के सभी दल एक साथ आए | dal | दल | before
+bachav dal maukey par pahuncha | बचाव दल मौके पर पहुँचा | dal | दल | before
+dal badalne wale neta | दल बदलने वाले नेता | dal | दल | after
+dal ke neta ne bhashan diya | दल के नेता ने भाषण दिया | dal | दल | after
+# ---- mil: मिल (meet, get) vs मील (mile)
+station par mujhse mil lena | स्टेशन पर मुझसे मिल लेना | mil | मिल | before
+mujhe naukri mil gayi | मुझे नौकरी मिल गई | mil | मिल | before
+kapde ki mil band ho gayi | कपड़े की मिल बंद हो गई | mil | मिल | before
+chabi mil gayi | चाबी मिल गई | mil | मिल | after
+hum kal mil rahe hain | हम कल मिल रहे हैं | mil | मिल | after
+sab mil kar kaam karo | सब मिल कर काम करो | mil | मिल | after
+station yahan se do mil door hai | स्टेशन यहाँ से दो मील दूर है | mil | मील | before
+hum das mil paidal chale | हम दस मील पैदल चले | mil | मील | before
+gaon shehar se paanch mil ki doori par hai | गाँव शहर से पाँच मील की दूरी पर है | mil | मील | before
+kai mil tak koi ghar nahi dikha | कई मील तक कोई घर नहीं दिखा | mil | मील | before
+mil ka patthar sadak ke kinare tha | मील का पत्थर सड़क के किनारे था | mil | मील | after
+mil bhar chalne ke baad gaon aaya | मील भर चलने के बाद गाँव आया | mil | मील | after
+# ---- kala: कला (art) vs काला (black)
+uska kurta kala hai | उसका कुर्ता काला है | kala | काला | before
+mera phone kala hai | मेरा फोन काला है | kala | काला | before
+baadal kala ho gaya hai | बादल काला हो गया है | kala | काला | before
+kala kutta raste mein baitha tha | काला कुत्ता रास्ते में बैठा था | kala | काला | after
+kala chashma pehen ke aaya | काला चश्मा पहन के आया | kala | काला | after
+kala dhan desh ke liye bura hai | काला धन देश के लिए बुरा है | kala | काला | after
+uski kala sabko pasand hai | उसकी कला सबको पसंद है | kala | कला | before
+bharatnatyam ek prachin kala hai | भरतनाट्यम एक प्राचीन कला है | kala | कला | before
+use chitra kala mein ruchi hai | उसे चित्र कला में रुचि है | kala | कला | before
+khana banana bhi ek kala hai | खाना बनाना भी एक कला है | kala | कला | before
+kala aur sanskriti ka mela | कला और संस्कृति का मेला | kala | कला | after
+kala ke kshetra mein usne naam kamaya | कला के क्षेत्र में उसने नाम कमाया | kala | कला | after
+# ---- rakh: रख (put, keep) vs राख (ash)
+sab kuch yahan rakh do | सब कुछ यहाँ रख दो | rakh | रख | after
+phone mez par rakh do | फोन मेज़ पर रख दो | rakh | रख | before
+apna dhyan rakh lena | अपना ध्यान रख लेना | rakh | रख | before
+bag kahan rakh diya tumne | बैग कहाँ रख दिया तुमने | rakh | रख | before
+rakh do saman, main aata hoon | रख दो सामान, मैं आता हूँ | rakh | रख | after
+rakh lo ye paise | रख लो ये पैसे | rakh | रख | after
+sab kuch jal kar rakh ho gaya | सब कुछ जल कर राख हो गया | rakh | राख | before
+aag bujhi to sirf rakh bachi | आग बुझी तो सिर्फ़ राख बची | rakh | राख | before
+chulhe mein rakh hi rakh thi | चूल्हे में राख ही राख थी | rakh | राख | before
+jwalamukhi se rakh nikli | ज्वालामुखी से राख निकली | rakh | राख | before
+rakh se bartan saaf karte the | राख से बर्तन साफ़ करते थे | rakh | राख | after
+rakh ka dher pada tha | राख का ढेर पड़ा था | rakh | राख | after
+# ---- suna: सुना (heard) vs सूना (empty, deserted)
+maine ye gaana suna hai | मैंने ये गाना सुना है | suna | सुना | before
+tumne suna, kal chutti hai | तुमने सुना, कल छुट्टी है | suna | सुना | before
+maine uska naam suna tha | मैंने उसका नाम सुना था | suna | सुना | before
+suna hai wo shaadi kar raha hai | सुना है वह शादी कर रहा है | suna | सुना | after
+suna tumne, ram aa gaya | सुना तुमने, राम आ गया | suna | सुना | after
+suna do koi kahani | सुना दो कोई कहानी | suna | सुना | after
+uske bina ghar suna hai | उसके बिना घर सूना है | suna | सूना | before
+bachchon ke jaane ke baad ghar suna ho gaya | बच्चों के जाने के बाद घर सूना हो गया | suna | सूना | before
+raat ko ye rasta suna rehta hai | रात को ये रास्ता सूना रहता है | suna | सूना | before
+tyohar ke bina mohalla suna hai | त्योहार के बिना मोहल्ला सूना है | suna | सूना | before
+suna suna sa lag raha hai sab | सूना सूना सा लग रहा है सब | suna | सूना | after
+suna aangan dekh kar maa royi | सूना आँगन देख कर माँ रोई | suna | सूना | after
+# ---- chor: चोर (thief) vs छोड़ (leave, let go)
+police ne chor ko pakad liya | पुलिस ने चोर को पकड़ लिया | chor | चोर | after
+raat ko ghar mein chor ghus aaya | रात को घर में चोर घुस आया | chor | चोर | after
+wo chor nikla, sab paise le gaya | वह चोर निकला, सब पैसे ले गया | chor | चोर | after
+log chor chor chillane lage | लोग चोर चोर चिल्लाने लगे | chor | चोर | after
+chor ne meri ghadi chura li | चोर ने मेरी घड़ी चुरा ली | chor | चोर | after
+dukaan mein chori karte hue chor pakda gaya | दुकान में चोरी करते हुए चोर पकड़ा गया | chor | चोर | before
+police ne usko chor diya | पुलिस ने उसको छोड़ दिया | chor | छोड़ | after
+mujhe akela chor do | मुझे अकेला छोड़ दो | chor | छोड़ | before
+maine cigarette peena chor diya | मैंने सिगरेट पीना छोड़ दिया | chor | छोड़ | before
+usne naukri chor di | उसने नौकरी छोड़ दी | chor | छोड़ | before
+bus stop par chor dena mujhe | बस स्टॉप पर छोड़ देना मुझे | chor | छोड़ | before
+chor do ye sab, ghar chalo | छोड़ दो ये सब, घर चलो | chor | छोड़ | after
+# ---- dar: डर (fear) vs दर (rate)
+bachche ka dar badh gaya | बच्चे का डर बढ़ गया | dar | डर | before
+mujhe andhere se dar lagta hai | मुझे अँधेरे से डर लगता है | dar | डर | before
+use kutton se dar hai | उसे कुत्तों से डर है | dar | डर | before
+bachcha dar ke maare ro pada | बच्चा डर के मारे रो पड़ा | dar | डर | after
+dar mat, main hoon na | डर मत, मैं हूँ ना | dar | डर | after
+dar ke aage jeet hai | डर के आगे जीत है | dar | डर | after
+loan ki dar badh gayi | लोन की दर बढ़ गई | dar | दर | before
+byaj dar mein katauti hui | ब्याज दर में कटौती हुई | dar | दर | before
+berozgari ki dar chinta ki baat hai | बेरोज़गारी की दर चिंता की बात है | dar | दर | before
+bachat khaton par dar ghat gayi | बचत खातों पर दर घट गई | dar | दर | before
+dar kam hone se log khush hain | दर कम होने से लोग खुश हैं | dar | दर | after
+dar tay karegi sarkar | दर तय करेगी सरकार | dar | दर | after
+# ---- jal: जल (water; burn) vs जाल (net)
+machhli jal mein rehti hai | मछली जल में रहती है | jal | जल | after
+ganga ka jal pavitra hai | गंगा का जल पवित्र है | jal | जल | before
+roti jal gayi | रोटी जल गई | jal | जल | before
+shudh peene ka jal milna chahiye | शुद्ध पीने का जल मिलना चाहिए | jal | जल | before
+jal hi jeevan hai | जल ही जीवन है | jal | जल | after
+jal sankat se gaon pareshan hai | जल संकट से गाँव परेशान है | jal | जल | after
+machhli jal mein phans gayi | मछली जाल में फँस गई | jal | जाल | after
+machuare ne nadi mein jal phenka | मछुआरे ने नदी में जाल फेंका | jal | जाल | before
+makdi ne jal bunna shuru kiya | मकड़ी ने जाल बुनना शुरू किया | jal | जाल | before
+shikari ka jal toot gaya | शिकारी का जाल टूट गया | jal | जाल | before
+thagon ne jhooth ka jal bichha diya | ठगों ने झूठ का जाल बिछा दिया | jal | जाल | before
+jal bichha kar chidiya pakdi | जाल बिछा कर चिड़िया पकड़ी | jal | जाल | after
+# ---- chuna: चुना (chose, elected) vs चूना (lime, lime wash)
+deewar ke liye maine rang chuna | दीवार के लिए मैंने रंग चुना | chuna | चुना | before
+logon ne use sarpanch chuna | लोगों ने उसे सरपंच चुना | chuna | चुना | before
+team ka captain kisne chuna | टीम का कप्तान किसने चुना | chuna | चुना | before
+usne sabse sasta phone chuna | उसने सबसे सस्ता फोन चुना | chuna | चुना | before
+chuna hua neta kaam nahi karta | चुना हुआ नेता काम नहीं करता | chuna | चुना | after
+chuna maine hi tha ye ghar | चुना मैंने ही था ये घर | chuna | चुना | after
+deewar par maine chuna lagaya | दीवार पर मैंने चूना लगाया | chuna | चूना | before
+paan mein chuna kam dalna | पान में चूना कम डालना | chuna | चूना | before
+ghar ki safedi ke liye chuna kharida | घर की सफ़ेदी के लिए चूना खरीदा | chuna | चूना | before
+chuna lagne se haath jal gaya | चूना लगने से हाथ जल गया | chuna | चूना | after
+chuna patthar se cement banta hai | चूना पत्थर से सीमेंट बनता है | chuna | चूना | after
+usne mujhe chuna laga diya | उसने मुझे चूना लगा दिया | chuna | चूना | after
+# ---- regression: main (मैं / में) and ki (की / कि), already learned by v1
+main ghar ja raha hoon | मैं घर जा रहा हूँ | main | मैं | after
+main thak gaya hoon | मैं थक गया हूँ | main | मैं | after
+ghar main koi nahi hai | घर में कोई नहीं है | main | में | before
+kamre main kaun hai | कमरे में कौन है | main | में | before
+main office main hoon, baad main call karta hoon | मैं ऑफिस में हूँ, बाद में कॉल करता हूँ | main | mixed | mixed
+main school main padhta hoon | मैं स्कूल में पढ़ता हूँ | main | mixed | mixed
+ram ki kitaab mez par hai | राम की किताब मेज़ पर है | ki | की | before
+meri maa ki tabiyat theek nahi hai | मेरी माँ की तबीयत ठीक नहीं है | ki | की | before
+mujhe pata tha ki wo nahi aayega | मुझे पता था कि वह नहीं आएगा | ki | कि | before
+maine socha ki tum so rahe ho | मैंने सोचा कि तुम सो रहे हो | ki | कि | before
+usne kaha ki ram ki gaadi kharab hai | उसने कहा कि राम की गाड़ी खराब है | ki | mixed | mixed

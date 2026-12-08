@@ -7,7 +7,8 @@
     ... --init random (A1: no pretraining)   ... --init base --phase B (A2: no phase A)
 
 --init: base = pretrained 10,240 model resized with mean init (D9); random = fresh model at the
-extended vocab; run:<name> = final weights of an earlier run (d7/<name>/final/model.pt).
+extended vocab; run:<name> = final weights of an earlier run (d7/<name>/final/model.pt);
+run:<name>/<folder> = d7/<name>/<folder>/model.pt (Stage 7f starts from run:main/best).
 Phase A trains only the 64 new embedding rows (freeze_for_phase_a + phase_a_param_groups,
 wd 0); phase B trains everything with the pretraining param groups.
 
@@ -125,7 +126,8 @@ def build_model(init: str, phase: str, tok, cfg: dict, local_dir: Path, seed: in
         model = HindiLlama(ModelConfig(**{**mcfg.to_dict(), "vocab_size": tok.vocab_size, "expected_params": None}))
         start_id = "random_init"
     elif init.startswith("run:"):
-        remote = f"{cfg['checkpoint']['prefix_root']}{init[4:]}/final/model.pt"
+        name = init[4:]                                   # <run> = its final/ weights; <run>/<folder> = that folder
+        remote = f"{cfg['checkpoint']['prefix_root']}{name if '/' in name else name + '/final'}/model.pt"
         path = hub.download(cfg["checkpoint"]["hf_repo"], remote, local_dir / "init", repo_type="model")
         model, _ = load_finetuned(path, tok)
         start_id = f"{cfg['checkpoint']['hf_repo']}/{remote}"

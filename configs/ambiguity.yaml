@@ -1,0 +1,128 @@
+# D7 Stage 7f: ambiguity fix. data/hinglish/ambiguity.py and finetune/stage7f.py read numbers from here only.
+#
+# Problem (live probes, 2026-12-07): one Roman spelling, two Hindi words. The v1 model (d7/main/best)
+# picks the more frequent word and ignores context, above all when the clue comes AFTER the word:
+#   "wo pita hai, isliye uska liver kharab hai"  -> पिता (should be पीता, "he drinks")
+# Cause: the 600k pairs rarely show the minority word under the shared spelling (पीता is mostly "peeta").
+# Fix: mine real v2 sentences with both words, romanize both to the shared spelling, balance the senses,
+# continue fine-tuning from d7/main/best with replay of the original pairs.
+
+seed: 1337
+
+# One group = one Roman spelling shared by two Hindi words (senses). The first form of a sense is its
+# canonical form; other forms are spelling variants of the same word (कहाँ / कहां).
+groups:
+  pita:  {senses: {पिता: [पिता], पीता: [पीता]}, gloss: {पिता: father, पीता: drinks}}
+  kam:   {senses: {कम: [कम], काम: [काम]}, gloss: {कम: less, काम: work}}
+  hal:   {senses: {हल: [हल], हाल: [हाल]}, gloss: {हल: solution, हाल: condition}}
+  kaha:  {senses: {कहा: [कहा], कहाँ: [कहाँ, कहां]}, gloss: {कहा: said, कहाँ: where}}
+  chita: {senses: {चिता: [चिता], चीता: [चीता]}, gloss: {चिता: funeral pyre, चीता: cheetah}}
+  pila:  {senses: {पिला: [पिला], पीला: [पीला]}, gloss: {पिला: give to drink, पीला: yellow}}
+  jati:  {senses: {जाती: [जाती], जाति: [जाति]}, gloss: {जाती: goes, जाति: caste}}
+  har:   {senses: {हर: [हर], हार: [हार]}, gloss: {हर: every, हार: defeat}}
+  man:   {senses: {मन: [मन], मान: [मान]}, gloss: {मन: mind, मान: accept}}
+  dal:   {senses: {दल: [दल], दाल: [दाल]}, gloss: {दल: party, दाल: lentils}}
+  mil:   {senses: {मिल: [मिल], मील: [मील]}, gloss: {मिल: meet, मील: mile}}
+  kala:  {senses: {कला: [कला], काला: [काला]}, gloss: {कला: art, काला: black}}
+  rakh:  {senses: {रख: [रख], राख: [राख]}, gloss: {रख: put, राख: ash}}
+  suna:  {senses: {सुना: [सुना], सूना: [सूना]}, gloss: {सुना: heard, सूना: empty}}
+  chor:  {senses: {चोर: [चोर], छोड़: [छोड़]}, gloss: {चोर: thief, छोड़: leave}}
+  dar:   {senses: {डर: [डर], दर: [दर]}, gloss: {डर: fear, दर: rate}}
+  jal:   {senses: {जल: [जल], जाल: [जाल]}, gloss: {जल: water, जाल: net}}
+  chuna: {senses: {चुना: [चुना], चूना: [चूना]}, gloss: {चुना: chose, चूना: lime}}
+# Scored on amb_test only (already learned by v1): a fix for the groups above must not break them.
+regression_groups:
+  main:  {senses: {मैं: [मैं], में: [में]}, gloss: {मैं: I, में: in}}
+  ki:    {senses: {की: [की], कि: [कि]}, gloss: {की: of, कि: that}}
+
+romanize:
+  force_p: 0.7                # a target word is typed as the group's spelling with this p, else sampled as usual
+
+mining:
+  data_repo: Prateek-Tiwari10/hindi-lm-data
+  train_prefix: final_v2/train/
+  per_shard_cap: 120          # sentences kept per target form per shard (seeded sample); 113 shards
+  workers: 4
+
+build:
+  dev_per_sense: 50           # held-out mined sentences per sense (amb_dev, checkpoint selection)
+  min_dev_pool: 200           # a sense needs this many unique sentences to give amb_dev examples
+  cap_per_sense: 6000         # unique training sentences per sense, at most
+  min_per_sense: 2000         # a rarer sense is repeated (new romanization each time) up to this ...
+  repeat_max: 3               # ... but each sentence at most this many times
+  max_sense_ratio: 2.0        # within a group, the larger sense gets at most 2x the smaller one's draws
+  min_usable_per_sense: 100   # below this a group is dropped from training and reported
+  replay_pairs: 200000        # pairs drawn from the original 600k train (romanize-v2.1) to keep the old skill
+
+data:
+  base_path: romanize-v2.1/
+  base_revision: 74e39da0eb3c1c50a60826b78c1689b08edbb326   # the pairs Stage 7e and Step 6 used
+  out_path: romanize-v2.1-amb1/
+  amb_test: data/hinglish/amb_test.txt
+
+train:
+  init: run:main/best         # v1, the released model
+  lrs: [5.0e-5, 1.0e-4, 2.0e-4]
+  epochs: 1
+  warmup_steps: 100
+  eval_every: 2000
+  save_every: 2000
+
+# Fixed before the run.
+selection:
+  max_dev_cer_rel_increase: 0.03   # candidate's final dev_real CER (clean part) <= 1.03 x v1's on the same plan
+  objective: "amb_dev macro accuracy over the senses of `groups`; ties go to the lower dev CER"
+
+release_gate:                 # test is decoded once, for the picked candidate only
+  test_real_cer_abs_increase: 0.003   # normalized CER, all of test_real, vs v1 (Step 6 hypotheses)
+  test_chat_cer_abs_increase: 0.005
+  amb_test_must_improve: true         # macro accuracy over senses of `groups`, v2 > v1
+  regression_extra_errors: 1          # main / ki on amb_test: at most this many more errors than v1
+
+# Demo home page: minimal pairs, one Roman word, two Hindi words, shown next to the word-lookup output.
+# Every sentence is an amb_test row (never trained on). A pair is shown only if the model gets both right.
+showcase:
+  - - {rom: "machhli jal mein rehti hai", meaning: "A fish lives in water."}
+    - {rom: "machhli jal mein phans gayi", meaning: "The fish got caught in the net."}
+  - - {rom: "police ne chor ko pakad liya", meaning: "The police caught the thief."}
+    - {rom: "police ne usko chor diya", meaning: "The police let him go."}
+  - - {rom: "wo pita hai, isliye bachchon ke liye mehnat karta hai", meaning: "He is a father, so he works hard for his children."}
+    - {rom: "wo pita hai, isliye uska liver kharab hai", meaning: "He drinks, so his liver is damaged."}
+  - - {rom: "wo kis school jati hai", meaning: "Which school does she go to?"}
+    - {rom: "wo kis jati ki hai", meaning: "Which caste is she?"}
+  - - {rom: "mummy ne aaj dal banayi", meaning: "Mummy made lentils today."}
+    - {rom: "netaji ne naya dal banaya", meaning: "The politician formed a new party."}
+  - - {rom: "wo har baar jeet jata hai", meaning: "He wins every time."}
+    - {rom: "wo har baar har jata hai", meaning: "He loses every time."}
+  - - {rom: "boss ne naya kam diya", meaning: "The boss gave me new work."}
+    - {rom: "boss ne bonus kam diya", meaning: "The boss gave a smaller bonus."}
+  - - {rom: "usne kal kaha tha", meaning: "He said it yesterday."}
+    - {rom: "wo kal kaha tha", meaning: "Where was he yesterday?"}
+  - - {rom: "mehmaan ko chai pila do", meaning: "Give the guest some tea."}
+    - {rom: "mehmaan ko pila gulab do", meaning: "Give the guest a yellow rose."}
+  - - {rom: "maine ye gaana suna hai", meaning: "I have heard this song."}
+    - {rom: "uske bina ghar suna hai", meaning: "The house feels empty without her."}
+  - - {rom: "loan ki dar badh gayi", meaning: "The loan interest rate went up."}
+    - {rom: "bachche ka dar badh gaya", meaning: "The child got more scared."}
+  - - {rom: "sab kuch yahan rakh do", meaning: "Put everything here."}
+    - {rom: "sab kuch jal kar rakh ho gaya", meaning: "Everything burned to ashes."}
+  - - {rom: "mera man nahi kar raha", meaning: "I don't feel like it."}
+    - {rom: "wo meri baat nahi man raha", meaning: "He won't listen to me."}
+  - - {rom: "station par mujhse mil lena", meaning: "Meet me at the station."}
+    - {rom: "station yahan se do mil door hai", meaning: "The station is two miles from here."}
+  - - {rom: "uska kurta kala hai", meaning: "His kurta is black."}
+    - {rom: "uski kala sabko pasand hai", meaning: "Everyone likes her art."}
+  - - {rom: "deewar ke liye maine rang chuna", meaning: "I chose a colour for the wall."}
+    - {rom: "deewar par maine chuna lagaya", meaning: "I put lime wash on the wall."}
+  - - {rom: "is sawal ka hal batao", meaning: "Tell me the solution to this question."}
+    - {rom: "apni dadi ka hal batao", meaning: "Tell me how your grandmother is."}
+  - - {rom: "jungle mein ek chita dikha", meaning: "A cheetah was seen in the jungle."}
+    - {rom: "shamshan mein ek chita dikhi", meaning: "A funeral pyre was seen at the cremation ground."}
+  - - {rom: "naukri chali gayi, mujhe kam chahiye", meaning: "I lost my job, I need work."}
+    - {rom: "itna khana mat do, mujhe kam chahiye", meaning: "Don't give me so much food, I want less."}
+  - - {rom: "wo pita hai, uske do bachche hain", meaning: "He is a father, he has two children."}
+    - {rom: "wo pita hai, roz raat ko bar jata hai", meaning: "He drinks, he goes to a bar every night."}
+
+publish:
+  public_repo: Prateek-Tiwari10/hinglish-to-devanagari-61m
+  results: d7/stage7f_results
